@@ -1,6 +1,6 @@
 ---
 name: skills-60-ofertas
-description: Use as 63 skills de Walter como menu de ofertas. Escolha UMA skill, defina público/dor/mecanismo e crie UM produto. Não resolva a vida do cliente em 1 produto. Use quando Walter pedir uma oferta a partir das skills, escolher uma skill, ou transformar uma habilidade em produto.
+description: Use as 61 skills de Walter como menu de ofertas. Escolha UMA skill, defina público/dor/mecanismo e crie UM produto. Não resolva a vida do cliente em 1 produto. Use quando Walter pedir uma oferta a partir das skills, escolher uma skill, ou transformar uma habilidade em produto.
 ---
 
 # Skills — 60 Ofertas

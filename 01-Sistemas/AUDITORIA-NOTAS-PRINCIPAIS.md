@@ -43,3 +43,8 @@ Sistema executável está no repo. O que ficou de fora não é regra central, é
 2. Transcrever notas brutas principais pra `04-Copy/notas-brutas/`.
 3. Gatilhos completos do Briefing.
 4. PDF Poder da Pergunta no repo.
+
+## Fechamentos 2026-12-11 (noite)
+- Gap 5 fechado: `poder-da-pergunta-nivel6.pdf` em `04-Copy/notas-brutas/`. Junto entraram os 3 PDFs originais de Walter: Ferrari, ganchos virais, mini-advertoriais/formatos nativos.
+- Descrição Skills corrigida: 63 → 61 (repo e skill local), conforme a nota (21+20+20).
+- Pendente honesto: Lote 01 afirma Micro crenças (12), Iceberg (10 etapas) e Construção de crenças (7 etapas) "transcritas na conversa", mas o texto integral NÃO está no repo — só o resumo em LOTE-01.md. Skill micro-crencas-dtc segue com 6. Fechar transcrevendo as 12 da nota iCloud, sem reconstruir de memória.
