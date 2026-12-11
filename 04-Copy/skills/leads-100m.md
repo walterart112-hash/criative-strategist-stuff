@@ -1,49 +1,32 @@
 ---
 name: leads-100m
-description: Gera demanda por isca específica + 4 canais (audiência quente, conteúdo, prospecção fria, anúncio pago) e alavanca de parceiros/indicação. Use para planejar aquisição, isca, palavra-chave e escala de tráfego.
+description: Gera demanda por isca específica, Core Four, More/Better/New e lead getters, com números e exceções da fonte. Use para aquisição, isca, palavra-chave e escala.
 ---
-
-# Leads $100M — mecanismos executáveis
-
-Fonte: mecanismos extraídos de resumo do livro de Alex Hormozi enviado por Walter (2026-12-11), reescritos em regra própria. Arquivo é resumo, não livro integral — tratar detalhe fino como [FALTA confirmar na obra]. Sem texto copiado; livro não vai ao repo público.
-
-## Janelas
-- **Luus (Gestor de Tráfego):** dono primário — canais, orçamento, escala, corte.
-- **Meca (Minerador de Low):** isca ligada à oferta low e palavra-chave.
-- Entrega para: Diego (criativo), Derick (copy/CTA), Peter (pesquisa de dor).
-
-## Regra central
-Lead não é contato: é pessoa com problema que a oferta resolve e meio de pagar. Sem isca que resolve um pedaço estreito do problema, canal só amplifica ruído.
-
-## Ordem de execução
-1. **Isca primeiro.** Um problema estreito, resolvido de verdade, consumo rápido, nome que promete o pedaço (não o todo). Termina com próximo passo óbvio para a oferta paga. Isca genérica atrai curioso, não comprador.
-2. **Quatro canais, nesta lógica de custo/risco:**
-   a. **Audiência quente:** quem já conhece — oferta direta, sem vergonha, repetida com ângulos novos.
-   b. **Conteúdo:** unidade que prende (gancho), retém (valor) e recompensa (entrega maior que a promessa); proporção dar:pedir alta, pedido integrado, não implorado.
-   c. **Prospecção fria:** lista certa > volume; personalização mínima real; medir resposta, não envio.
-   d. **Anúncio pago:** criativo chama, página confirma a mesma promessa, CTA único. Escalar só o que já converteu; orçamento de teste é pedágio de gasto.
-3. **Economia antes da escala.** Comparar custo de aquisição com lucro bruto do cliente no período. Se a primeira compra paga a aquisição, escala acelera; se não, corrigir oferta/isca antes de pôr mais dinheiro.
-4. **Alavanca:** indicação de cliente, parceiro/afiliado e equipe multiplicam os 4 canais — só depois de um canal funcionar sozinho.
-5. **Mais do que funciona:** volume no canal vencedor antes de abrir canal novo; trocar de canal a cada semana reinicia aprendizado.
-
-## Critérios
-- Palavra-chave única por peça (aprendizado Walter: comentário vira botão; dúvida real se mede em peça sem CTA).
-- Conteúdo do dia mantém filtro exato de Walter; esta skill não altera filtro.
-- Anúncio sem página congruente não entra.
-- Métrica de decisão: custo por comprador e retorno, não curtida.
-
-## Saída
-Isca (problema estreito, nome, formato, CTA), canal escolhido e por quê, peça/roteiro, economia [FALTA se sem número], regra de escala e de corte, próximo canal só após prova.
-
-## Auditoria
-- [ ] Isca resolve pedaço real e aponta para oferta paga?
-- [ ] Canal combina com estágio (sem audiência, não fingir quente)?
-- [ ] Economia fecha ou está marcada [FALTA]?
-- [ ] Gasto passou pelo pedágio de Walter?
-- [ ] Nenhum número de conversão inventado?
-
-## Contrato epistemológico — É / NÃO É / NÃO SONHAR / NÃO TIRAR
-- **É:** sistema de aquisição por isca + canais + economia.
-- **NÃO É:** oferta (oferta-100m), copy final, nem promessa de lead barato.
-- **NÃO SONHAR:** audiência, lista, verba, conversão ou parceiro sem base; faltou, `[FALTA]`.
-- **NÃO TIRAR:** canal do mapa porque falhou uma vez; registrar teste, custo e critério de corte.
+# Leads $100M — sistema com detalhe fino
+Fonte: resumo traduzido enviado por Walter 2026-12-11 (82 págs, cópia limitada), sistema preservado, comunicação reescrita. Resumo prova arquitetura/ordem/razões principais; scripts, benchmarks de canal, comissão e checklist de 1 página NÃO estão na fonte = [FALTA confirmar na obra], não inventar. Livro não vai ao repo público.
+Janelas: Luus dono; Meca isca/oferta low; entrega Diego/Derick/Peter.
+## Arquitetura nesta ordem
+Oferta atraente (pré-requisito) → lead vs lead engajado → isca → Core Four (1 audiência quente, 2 conteúdo grátis, 3 prospecção fria, 4 anúncio pago) → amplificar More→Better→New → lead getters (indicação, funcionários, agências, afiliados/parceiros) → execução diária/roadmap. Vender = oferta + atrair + fechar. Tensão da fonte: publicidade compensa produto fraco gerando tentativas, mas indicação exige produto excepcional; não reconciliado, tratar por estágio.
+Lead = contato acessível; engajado = interesse genuíno. Sem score de qualificação na fonte [FALTA]. Isca: solução focada de 1 problema específico por contato. Caso abr/2016: webinar trabalhoso falhou, vídeo simples de caso funcionou, sem números.
+Isca em 7 passos: 1 problema específico 2 solução clara prática 3 formato software/info/serviço/físico 4 nome intrigante 5 consumo fácil 6 valor tão alto que grátis parece excepcional vs pago 7 CTA próximo passo como+por que agora. Exceção: valor alto sem canibalizar núcleo, fronteira [FALTA].
+## Core Four
+1 Quente: lista telefone/email/social, começar plataforma com mais contatos, personalizar com conhecimento real, ≥100 pessoas/dia, conversar/criar interesse, pedir introdução a amigos, aceite fácil preferir grátis, esgotou plataforma repetir próxima, cobrar após indicação/feedback, manter lista aquecida com valor. Razões fonte: ~1 em 5 engaja, ~1 em 5 engajados compra = 4/100, 4%. Origem mai/2013: 6 clientes troca treino grátis por doação/depoimento, ~US$4k/mês. Scripts/timing follow-up [FALTA].
+2 Conteúdo: ativo é audiência não post. Unidade em 3: capturar (experiência pessoal impossível copiar, tendência, insight distinto), reter (lista/passos/história), recompensar (entregar ≥ promessa, gera engajar/compartilhar). Monetizar quente: dar:pedir plataformas boas 3,5:1 ou 4:1, recomendado muito maior sem número exato [FALTA]; meta audiência pedir compra. Pedir 2 jeitos: integrado no valor; intermitente sequência valor depois promo, bom p/ curto. Pedir isca ou núcleo, relevante, cautela. Expandir: profundidade antes largura (compõe, otimiza) vs largura antes profundidade (alcance, dilui), sem limiar [FALTA]. Medir seguidores/alcance/engajamento absoluto+relativo, sem benchmark.
+3 Fria: 3 desafios ordem contatar certos → capturar atenção → volume. Lista 3 fontes software scraping critério, broker customizado, manual grupos/comunidades; fresco > velho menos concorrido, qualidade antes quantidade nesta etapa. Mensagem 2 elementos: personalização prova conhecimento específico; valor grande+rápido, serviço grátis inicial cria credibilidade. Volume: automação envio/distribuição, follow-up variado, várias interações até confiança. Meta retorno 3x custo aquisição. 7 benefícios: menos dependência conteúdo/pago, invisível concorrente, fluxo mensurável, consistente troca plataforma, compliance simples, valor sem persona, difícil copiar. Caso jul/2020: sistema frio de software US$10M/mês, meses iniciais quase zero, depois milhões/mês. Benchmarks ligação/email/DM, volume/dia, deliverability, nº follow-ups [FALTA]. Tensão qualidade vs volume 100/dia, piso qualidade [FALTA].
+4 Pago: 4 estágios plataforma onde já achou valor+audiência segmentável+pagável; segmentar começar amplo estreitar rápido (gatilho [FALTA]), demografia/interesse/lookalike; anúncio gancho identidade/dor segundos iniciais + valor + CTA único; página simples congruente mesma promessa captura contato. História: o quê resultado, quem status/identidade, quando prazo. Origem teste US$1.000 lucro dividido.
+Dinheiro pago 3 fases: rastrear antes gastar, saber limite perda; perder/investir orçamento teste definido, maioria falha um acerta; imprimir se retorno>gasto escalar agressivo gradual ajustando eficiência, orçamento por clientes desejados não verba fixa. Economia LTGP:CAC alvo 3:1, período/inclusões/atribuição [FALTA]. Aquisição financiada cliente: ofertas imediatas pós-1ª compra cobrem anúncio rápido, reciclar caixa, %/dias [FALTA]. Distinguir problema venda vs anúncio sem árvore diagnóstico [FALTA]; reusar conteúdo grátis no pago.
+More→Better→New nesta ordem, só depois: More regra 100 = ≥100 ações/dia por 100 dias, definição ação por canal [FALTA]; Better testar maior gargalo conversão, pequeno compõe; New canal/plataforma só após mais+melhor.
+## Lead getters
+Indicação: sobe LTGP baixa CAC compõe exponencial. Falha por 2 motivos: produto pior que dono pensa; não pedir. Goodwill = valor percebido − preço. Caso out/2019 anúncio suspenso 2 sem sem perceber, vendas ~US$500k/semana boca a boca. Aumentar valor 6 ordem: cliente certo que mais beneficia; expectativa realista depois exceder; probabilidade via resultado; vitória rápida; menos esforço fricção; dizer próximo passo mais valor. Pedir 7 ordem: recompensa só indicador; ambos; logo na compra engajamento máximo; alavanca negociação desconto/termo; evento prazo; programa/cultura contínua; bônus desbloqueável sem custo direto. Script/incentivo/tracking [FALTA]. Tensão pedir na compra vs dar antes pedir.
+Funcionários: treinar p/ executar Core Four, dono sai execução p/ gestão; negócio dependente dono = emprego bem pago baixo valor transferência. Não clonar dono, usar talento distinto. Recrutar pelos Core Four ordem variante fonte: quente rede, fria, conteúdo vaga, pago vaga. Treinar 3D: Documentar passos experiência, Demonstrar tempo real revisar checklist, Duplicar funcionário executa observado feedback imediato. Economia custo lead engajado = folha total ÷ leads engajados, exemplo US$100k÷1.000=US$100, comparar CAC vs LTGP; período/custo carregado [FALTA]. Caso jun/2021 meta perdida 2 trimestres, perdia 1 vendedor/mês, contratava 1 em 4, entrevista grupo, vendas prospecção dobraram 6 sem: gargalo capacidade não estratégia.
+Agências exceção: não terceirizar problema, contratar p/ aprender e internalizar; declarar meta/prazo/intenção aprendizado início. Dual: uma opera, uma treina profundo. Falha padrão promete sênior entrega júnior. Escolher 5 ordem: sucesso provado pares boca a boca; clientes alto perfil; processo/expectativa resultado-prazo realista; estratégia sustentável não atalho; insumos cliente claros. Caso verão 2016, 5 academias 6ª preparando, ensino US$750/hora. Contrato/preço/garantia/cadência/saída [FALTA].
+Afiliados: negócio independente promove por comissão, audiência engajada pronta. Construir 6 ordem: achar ideal cliente parecido; oferta como ganha; qualificar entendimento+compromisso investimento inicial/virar cliente/certificação; pagamento performance sustentável escalonado; lançar sussurro→teaser→grito; manter embutido processo venda afiliado. Maioria receita p/ afiliado sem % [FALTA]. Casos: coach oferece LLC isca p/ serviço imposto; suplemento academia; workshop quiropraxia. Prestige 1/dez/2018 >US$4M investido, apresentação 2h, 3 sem US$150k, 4ª US$450k, sem anúncio/time direto. Tratar afiliado como cliente, paciência início fraco.
+## Execução
+Roadmap 7 níveis: 1 rede quente primeiros engajados 2 expandir métodos capacidade pessoal+conteúdo cedo 3 contratar aumentar produção 4 indicação produto atende expectativa 5 diversificar pago plataformas/audiências 6 times especialistas por método sem dono 7 placeholder futuro, sem gates receita/time/verba [FALTA]. Teste: jun/2017 orçamento anúncio triplicou, receita US$400k→780k 1 mês, depois >US$1M, >US$16M/mês; % receita p/ teste [FALTA]. Volume: flyer sem lead = teste insuficiente, esforço igual ambição. Diário: blocos sem interrupção, meta diária clara, checklist 1 página itens [FALTA], sem distração accountability. Persistência dado de muitos lados, repetir até verde, desistir única perda definitiva, sem probabilidade.
+## Regras Walter integradas
+Palavra-chave única peça, comentário vira botão, dúvida real peça sem CTA; Conteúdo do dia filtro exato intocado; anúncio sem página congruente não entra; métrica custo comprador/retorno não curtida; gasto pedágio Walter.
+## Saída/auditoria
+Isca 7 passos, canal estágio, peça, economia LTGP:CAC ou [FALTA], regra More/Better/New, getter escolhido, corte/escala.
+- [ ] Engajado não só contato? 100/dia quando aplicável? Economia 3:1 ou [FALTA]? Novo canal só após mais+melhor? Nada inventado onde resumo cala?
+## Contrato
+É aquisição isca+canais+economia. NÃO É oferta/copy/promessa lead barato. NÃO SONHAR audiência/conversão/comissão sem base. NÃO TIRAR canal do mapa por 1 falha, registrar teste/custo/corte.

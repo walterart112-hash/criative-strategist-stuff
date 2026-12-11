@@ -1,47 +1,44 @@
 ---
 name: oferta-100m
-description: Constrói oferta incomparável (não-commodity) por mercado faminto, equação de valor, problemas→soluções, corte/empilhamento e amplificadores. Use para precificar, empacotar ou redesenhar oferta low/high ticket.
+description: Constrói oferta incomparável por mercado faminto, equação de valor, problemas→soluções, trim/stack e amplificadores, com números e exceções da fonte. Use para precificar, empacotar ou redesenhar oferta.
 ---
-
-# Oferta $100M — mecanismos executáveis
-
-Fonte: mecanismos extraídos de livro de Alex Hormozi enviado por Walter (2026-12-11), reescritos em regra própria. Sem texto copiado. Livro não vai ao repo público.
-
-## Janelas
-- **Meca (Minerador de Low):** dono primário — minera, empacota, precifica.
-- **Beto (Integrador):** valida coerência com marca/universo e pedágio de promessa/preço.
-- Entrega para: Derick (copy), Diego (criativo), Luus (teste), Josue (página).
-
-## Regra central
-Se o comprador compara por preço, a oferta virou commodity. Saída não é desconto: é tornar a comparação impossível — mercado certo + resultado nomeado + caminho próprio + risco removido.
-
-## Ordem de execução
-1. **Mercado antes da oferta.** Critérios: dor aguda e frequente, poder de compra, fácil de alcançar, crescendo. Sem dor aguda, persuasão não compensa. Marcar [FALTA] se sem evidência de pesquisa (Peter/Peter2).
-2. **Equação de valor (diagnóstico, não slogan).** Valor percebido sobe com: resultado desejado claro × probabilidade percebida de conseguir. Desce com: tempo até o primeiro resultado × esforço/sacrifício percebido. Toda decisão mexe numa das 4 alavancas; declarar qual.
-3. **Preço premium como ferramenta.** Preço maior financia entrega melhor, filtra cliente comprometido e sinaliza valor — só depois do passo 2. Preço sem valor percebido = rejeição; valor sem preço = margem que não paga aquisição.
-4. **Listar problemas, não features.** Mapear cada obstáculo entre compra e resultado (antes, durante, depois). Para cada um: solução nomeada. Obstáculo sem solução vira objeção na página.
-5. **Cortar e empilhar.** Cortar solução cara de entregar e de baixo valor percebido. Empilhar as de alto valor percebido e baixo custo marginal (checklist, template, mapa, roteiro). Entrega em formato que reduz esforço: feito-para-você > feito-com-você > faça-você-mesmo, conforme margem.
-6. **Amplificadores, só reais:** escassez (capacidade/vaga verdadeira), urgência (janela verdadeira), bônus que resolve o próximo obstáculo (não enfeite), garantia que inverte risco com condição clara, nome que carrega resultado+mecanismo+público.
-7. **Teste de incomparabilidade:** o prospect consegue achar "o mesmo" em outro lugar em 1 busca? Se sim, voltar ao passo 4/5.
-
-## Critérios
-- Um produto = uma transformação (regra Walter); amplificador não resolve a vida inteira.
-- Primeiro resultado rápido e visível vale mais que promessa final maior.
-- Garantia só com economia que aguenta reembolso; senão [FALTA] número.
-- Escassez/urgência inventada é proibida; sem limite real, não usar.
-
-## Saída
-Mercado+dor (fonte), resultado nomeado, tabela obstáculo→solução→formato, 4 alavancas com movimento declarado, preço+justificativa, amplificadores reais, nome da oferta, [FALTA].
-
-## Auditoria
-- [ ] Mercado tem dor aguda comprovada, não presumida?
-- [ ] Cada item empilhado mata um obstáculo nomeado?
-- [ ] Tempo/esforço percebido caiu de forma demonstrável?
-- [ ] Preço é pedágio de Walter (promessa/preço/gasto param no piloto)?
-- [ ] Nada de número, prova ou limite inventado?
-
-## Contrato epistemológico — É / NÃO É / NÃO SONHAR / NÃO TIRAR
-- **É:** engenharia de oferta e preço por valor percebido.
-- **NÃO É:** copy, tráfego, garantia milagrosa ou desconto disfarçado.
-- **NÃO SONHAR:** mercado, dor, prova, escassez, prazo ou resultado sem base; faltou, `[FALTA]`.
-- **NÃO TIRAR:** alavanca da equação ou obstáculo só porque incomoda; pular em execução com critério registrado é permitido, apagar do mapa não.
+# Oferta $100M — sistema com detalhe fino
+Fonte: livro integral traduzido enviado por Walter 2026-12-11 (156 págs), sistema preservado, comunicação reescrita. Livro não vai ao repo público. Tabelas só visuais na extração não foram inventadas.
+Janelas: Meca dono; Beto valida promessa/preço; entrega Derick/Diego/Luus/Josue.
+## Hierarquia que decide
+Mercado > força da oferta > persuasão. Mercado excelente salva oferta fraca; mercado normal + oferta excelente vence com persuasão fraca; mercado normal + oferta normal exige persuasão excepcional. Mercado em extinção invalida tudo: caso software p/ jornais, mercado caindo 25%/ano anulou produto e risco zero; pivô p/ máscaras abaixo do custo chinês fez milhões/mês em 5 meses. Não criar demanda, canalizar.
+## Mercado: 4 indicadores nesta ordem
+1 Dor massiva urgente (intensidade limita preço) 2 Poder de compra 3 Fácil de alcançar (associação/lista/grupo) 4 Crescimento. Contraexemplo: currículo p/ desempregado tem dor+alcance, sem dinheiro. Perenes: saúde, riqueza, relacionamentos; dentro, subgrupo crescente+solvente+localizável. Abaixo de US$10M/ano nicho estreito rende mais; acima depende TAM, expandir cima/baixo/adjacente. Não trocar nicho antes de testar ofertas: falha inicial = oferta fraca, trocar reinicia aprendizado. Avatar exemplo: dono microgym ~100 membros, aluguel, ≥1 funcionário; rejeitar personal/online mesmo podendo ajudar.
+Especificidade multiplica preço mesmo núcleo: gestão tempo genérico US$19 → vendas US$99 → B2B outbound US$499 (1 venda extra US$500+ justifica, ~25x) → outbound ferramentas/jardinagem US$1-2 mil (~100x). Fitness genérico US$19 vs enfermeiras turno noturno US$1.997. Fórmula: problema específico + pessoa específica + método contraintuitivo que reverte maior medo.
+## Economia base
+Lucro bruto = receita − custo direto de +1 cliente (loção US$10−2=8, 80%; agência US$1k−100=900, 90%). LTGP = lucro bruto na vida, não receita (US$1k×90%×5 meses=US$4.500; indiretos fora). Crescer: mais clientes, maior ticket, mais frequência = 2 alavancas reais. 10 clientes×US$1k LTV = teto US$10k/mês.
+Grand Slam: promoção atraente + valor incomparável + preço premium + garantia forte + pagamento que financia aquisição. Efeito em 3 multiplicadores: resposta, conversão, preço. Exemplo agência: antigo US$1k+US$1k/mês, retorno mídia 0,5:1, empata mês 2; diferenciado pagamento único, só recebe por comparecimento, garantia 20 pessoas/mês ou próximo grátis, coaching/scripts/playbook inclusos: resposta 2,5x, fechamento 2,5x, preço 4x, caixa antecipado declarado 22,4x (ressalva: 2,5×2,5×4=25, erro da fonte não vira regra).
+## Preço
+Compra quando valor percebido > preço. Baixar preço tem piso zero; subir valor teto infinito. Exceção preço baixo: só com custo revolucionário ~1/10 do concorrente. Meta perceber US$100k de valor por US$10k. Ciclo vicioso preço baixo: menos compromisso→menos valor percebido→pior resultado→cliente pior→sem margem p/ equipe/sistema. Virtuoso inverte os 5. Mesmo vinho, preço maior = qualidade percebida maior. Preço muito acima força inferir outra categoria; ligeiramente acima não. Serviço dependente do cliente: preço que dói um pouco aumenta persistência. Exige entrega provada.
+Caso: intensivo 16 sem US$16k vs concorrente premium US$5k (3x) e baratos US$500/mês (32x); 35% upsell US$42k/ano×3 anos. Pesquisa 158 academias/11 meses: receita +US$19.932/mês, recorrente +US$13.339, lucro US$2.943→8.940 (3,1x), +67 clientes, churn 10,7%→6,8%, mensalidade US$129→167.
+## Equação de valor
+Valor = (Resultado do sonho × Probabilidade percebida) ÷ (Atraso × Esforço/sacrifício). Divisão: denominador→0, valor→∞. 4 perguntas: o que ganho, como sei, quanto tempo, o que exige de mim. Iniciante infla numerador (copiável); forte ataca denominador: imediato, perfeito, sem esforço. Percepção governa: mapa tempo do próximo trem (milhões) satisfez mais que trens rápidos (bilhões); espelho no elevador. Solução lógica já tentada; psicológica ataca percepção.
+1 Sonho: não criar desejo, canalizar (beleza/respeito/poder/amor/status); mostrar como terceiros verão; status no grupo decide (minivan > Lamborghini p/ mãe). Mesmo sonho cancela, resto explica US$5 vs US$50k.
+2 Probabilidade: pagam por certeza; cirurgião no 10.000º paciente cobra mais que no 1º. Alavancas mensagem/prova/componentes/garantia.
+3 Atraso: longo motiva, vitória curta sustenta; vitória emocional perto da compra (1ª venda US$2k em 7 dias; energia/comunidade antes do corpo em 12 meses). Lipo US$25k numa tarde vs bootcamp US$100/mês espera 12-24 meses. Rápido vence grátis: US$50 furar fila, FedEx, Spotify, Uber.
+4 Esforço: tangível+intangível; cirurgia ataca dieta/tempo/disciplina; DFY > DIY em preço. Suplementos US$123bi vs academias US$62bi; US$200 suplemento mais fácil que US$29/mês academia. Monetizar o que valorizam p/ entregar o que precisam.
+## Construção em 5 etapas
+1 Resultado do sonho grande+prazo curto (perder 20 libras/6 sem); vender destino não veículo.
+2 Listar problemas antes/durante/depois, próximo obstáculo em sequência. 4 ações (comprar/cozinhar/comer/exercitar) × 4 famílias (valor/probabilidade/esforço/tempo) = 16, com subproblemas 32-64. Probabilidade é a mais específica. Baldes estimulam, não prendem.
+3 Inverter problema em solução ("como..."), nomear pacotes, resolver todos: 1 sem solução pode travar compra.
+4 Veículos divergentes p/ cada problema, agrupar atenção 1-1/pequeno grupo/1-muitos. Exemplo compras: 6 opções 1-1, 4 grupo, 6 1-muitos. 6 cheat codes: atenção; esforço DIY/DWY/DFY; meio ao vivo; formato gravado; velocidade/disponibilidade (24/7, 9-5, resposta 5min/1h/24h); teste 10x (pagassem US$100k, o que?) e 1/10 preço mais valioso. Não romantizar método: guia restaurante p/ executiva fechou venda e virou ativo.
+Continuum: facilitar cumprimento dificulta venda; fazer tudo facilita venda dificulta entrega. Ordem: criar fluxo → monetizar → adicionar atrito. Início entregar demais (DFY 21 dias, risco cliente ~zero, depósito US$500 reembolsável, ~US$100k/mês sozinho, 8 lançamentos/mês) depois ensinar a ~1/3 atendendo centenas.
+5 Trim & Stack. Trim nesta ordem: fora alto custo+baixo valor; fora baixo custo+baixo valor; fica baixo custo+alto valor; alto custo+alto valor só justificado. Julgar: vale financeiramente? aumenta crença? reduz esforço? reduz tempo? Priorizar 1-muitos alto valor: planilha ~100h construindo, >100 refeições, lista exata, plano depois em 15min; custo inicial alto+marginal zero = software/info. 1-1 reservar p/ valor desproporcional (CEOs >US$30M).
+Stack formato: problema→solução→nome→veículos→valor ancorado. Exemplo: compras US$1.000 + cozinha 5min US$600 (recupera 200h/ano) + alimentação US$500 + exercício US$699 + viagem US$199 + accountability US$1.000 + social US$349 = US$4.351 por US$599. Efeitos: resolve tudo, convicção do vendedor, impede comparação.
+## Amplificadores (5)
+Desejo nasce da ausência; satisfazer todos mata demanda futura. 80/20 fractal: 10 vagas×US$500 todos compram vs 2×US$5k, 80% fora, mais receita/menos custo/desejo reprimido; próxima rodada 3 vagas mesmo preço. Exceção: penetração massiva estratégica. Extremos: oferta zero receita zero.
+Escassez = quantidade; urgência = quando. Perda motiva mais que ganho. Tipos escassez: vagas geral/período, bônus limitados, nunca mais. Físico: lançamento limitado (100 caixas), esgotar de verdade, mensal ponto ideal, anunciar esgotamento; Chanel 1-2 peças/loja. Serviço: teto total (agência 25, lista espera, subir capacidade 10-20% e travar); taxa crescimento (5/semana, 3 ocupadas); coorte (100, 4x/ano). Manter vagas abaixo do vendável p/ esgotar. Honesta: declarar capacidade real 5/10/25, 81% ocupada. Extrema 1-1 caríssima canal tolerável, atrai 1% do 1%. Cancelou não volta: forte grupo pequeno, fraco grande.
+Urgência 4 métodos: coortes (hoje entra segunda, esperar empurra; 2 aberturas/ano > semanal; lançamento 1 sem, últimas 4h = 50-60% vendas, últimos 3% tempo maioria decisões; se começou: onboarding bônus ou vender espera como vantagem); sazonal rotativa real, renomear mensal, atualizar ~5min, nº1 local; preço/bônus gira ~4 sem, expirar desconto/onboarding/workshop US$1k sem fingir serviço some, avisar pipeline antes de subir preço nunca silencioso; oportunidade explosiva (arbitragem, plataforma nova, atraso destrói ganho).
+Bônus: dividido empilhado > único; fechar adicionando bônus nunca descontando núcleo. 1-1 ordem: pedir venda antes de revelar; aceitou revela depois reforçando; recusou adiciona bônus do obstáculo, pede de novo, repete. 11 regras: sempre bônus; nome com benefício; relação problema/origem/melhoria; ganho velocidade/facilidade/esforço; prova; vida depois; preço justificado; ferramenta/checklist > treinamento; mata obstáculo específico/próximo; valor bônus eclipsa núcleo; escassez/urgência no bônus. Terceiros adjacentes não concorrentes: clínica US$400 + massagem/quiropraxia US$100/alimento US$50/órtese US$150/treino US$100/farmácia US$100/mês; comissões extra até US$350; suplemento 30% desconto cliente, 40% comissão. Criar checklists/swipe/templates, gravar workshops, cofre de ativos. Destacar item uau que fica sozinho.
+Garantias: risco é objeção central, mudar garantia multiplicou conversão 2-4x no caso citado. 4 tipos incondicional/condicional/antigarantia/implícita-performance; declarar sempre mesmo sem garantia. Matemática: 100 vendas 5% reembolso=95; +30% vendas=130, reembolso dobra 10%=13, líquido 117, +23%. Só perde se reembolso absoluto supera venda absoluta. Custo cumprimento alto → condicional/anti. Estrutura: se X não até Y, então Z; sem Z fraca. Empilhar: 30d incondicional+90d condicional triplo. Catálogo 14: reembolso total/50%/custos/concorrente/+US$1k; satisfação a qualquer momento (2 acionamentos/4.000 vendas/3,5 anos no caso); condicional dobrar/triplicar (curso US$2.997, comprar loja US$25k, +US$3M, 10 acionamentos); serviço até resultado (favorita); período extra ≥2x duração; crédito; serviço pessoal até resultado; hotel+passagem; pagar salário (renda/1.960h); liberação contratual; 2º pagamento só após 1º resultado; pagar custos até 1º resultado (mídia se sem venda 14d); antigarantia ativo visto não desvisto; performance revshare 10% receita/20% lucro/25% crescimento, ratchets 10/20/30%, piso maior entre US$1k e 10%, transição 3 meses depois performance. Criar: maior medo pós-pagamento virar promessa específica, incluir tempo/emoção/despesa externa.
+Nome MAGIC 3-5 componentes ordem livre: Motivo magnético, Avatar específico (bairro > cidade), Objetivo, Intervalo, Container (desafio/blueprint/bootcamp/intensivo/detox/sprint/reset...). Rima/aliteração opcional. Testar 2-3, vencedor controle; nome pode dar 2/3/10x resposta. Conformidade: resultado quantificado+prazo pode ser rejeitado plataforma, preferir 1ª venda em 10 dias. Fadiga anos não meses; variar leve→pesado: criativo→copy→headline/nome→sazonalidade→duração→grátis/desconto→monetização. Repetir leves antes do núcleo.
+## Saída e auditoria
+Mercado 4 indicadores com fonte, avatar rejeitado, sonho, tabela problema→solução→veículo→custo/valor, trim justificado, stack ancorado, preço, amplificadores reais, garantia X/Y/Z, nome MAGIC, [FALTA].
+- [ ] Mercado antes persuasão? Denominador atacado? Todos obstáculos resolvidos ou registrados? Bônus em vez desconto? Escassez/urgência reais? Preço/promessa pedágio Walter?
+## Contrato
+É engenharia oferta/preço. NÃO É copy/tráfego/desconto. NÃO SONHAR mercado/prova/limite sem base, [FALTA]. NÃO TIRAR alavanca/obstáculo do mapa; pular execução com critério registrado pode.

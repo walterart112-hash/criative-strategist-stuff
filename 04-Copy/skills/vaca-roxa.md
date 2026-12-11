@@ -1,46 +1,31 @@
 ---
 name: vaca-roxa
-description: Torna produto/oferta notável e comentável para um nicho de adotantes, embutindo marketing no produto. Use para diferenciação, ângulo criativo e teste de memorabilidade.
+description: Torna oferta notável e comentável para nicho adotante embutindo marketing no produto, com números, ordem e exceções da fonte. Use diferenciação e memorabilidade.
 ---
-
-# Vaca Roxa — mecanismos executáveis
-
-Fonte: mecanismos extraídos de resumo do livro de Seth Godin enviado por Walter (2026-12-11), reescritos em regra própria. Arquivo é resumo, não livro integral — detalhe fino é [FALTA confirmar na obra]. Sem texto copiado; livro não vai ao repo público.
-
-## Janelas
-- **Diego (Creative Strategist):** dono primário — ângulo, conceito, memorabilidade.
-- **Beto (Integrador):** valida se o notável combina com assinatura/universo (ser bom não faz ser escolhido).
-- Entrega para: Derick (gancho/copy), Jean (design), Albert/Rafaela (execução visual).
-
-## Regra central
-"Muito bom" é invisível: ninguém comenta o esperado. Notável é o desvio seguro o bastante para usar e estranho o bastante para contar a outra pessoa. Marketing nasce no produto, não no anúncio depois.
-
-## Ordem de execução
-1. **Escolher quem nota primeiro.** Nicho estreito de adotantes/inovadores que ganha status ao descobrir e contar. Massa vem depois, se vier; mirar todos apaga o desvio.
-2. **Achar o eixo de desvio.** Uma dimensão só: formato, ritual, velocidade, preço extremo, design, nome, canal, garantia, público excluído. Desvio em tudo = confusão; em nada = commodity.
-3. **Teste do comentário:** a pessoa consegue descrever a diferença numa frase para um amigo, sem explicar o produto inteiro? Se precisa de parágrafo, não espalha.
-4. **Embutir no produto.** O desvio precisa estar na entrega/embalagem/processo, não só na promessa do criativo. Promessa notável com entrega comum gera ceticismo (medir separado, regra Walter).
-5. **Aceitar o risco calculado.** Notável divide: alguns amam, alguns estranham. Se ninguém estranha, provavelmente é só "muito bom". Estranhamento sem uso real é só choque — ponte choque→mecanismo obrigatória (ganchos de Walter).
-6. **Ciclo curto:** lançar para o nicho, ouvir adotante, ajustar desvio, só então ampliar. Notável envelhece: quando todos copiam, vira o novo comum e pede novo desvio.
-
-## Critérios
-- Diferente por motivo ligado à dor/identidade, não aleatório.
-- Polarização como filtro (Walter), nunca ofensa gratuita.
-- Um desvio principal por oferta/peça; resto sustenta.
-- Se o desvio não reduz esforço/tempo ou não aumenta identidade/status, questionar.
-
-## Saída
-Nicho adotante, eixo de desvio único, frase-comentário de uma linha, onde o desvio vive no produto, risco/estranhamento esperado, teste pequeno e critério de ampliar/matar.
-
-## Auditoria
-- [ ] Dá para contar em uma frase?
-- [ ] Desvio está no produto, não só no anúncio?
-- [ ] Nicho inicial nomeado, não "todo mundo"?
-- [ ] Choque tem ponte para mecanismo?
-- [ ] Nenhuma prova ou reação inventada?
-
-## Contrato epistemológico — É / NÃO É / NÃO SONHAR / NÃO TIRAR
-- **É:** diferenciação notável e espalhável para nicho adotante.
-- **NÃO É:** esquisitice, clickbait, rebranding cosmético ou mídia de massa.
-- **NÃO SONHAR:** reação do público, viralização ou status sem teste; faltou, `[FALTA]`.
-- **NÃO TIRAR:** o desvio só porque estranhou; estranhamento registrado é dado, apagar sem teste não.
+# Vaca Roxa — sistema com detalhe fino
+Fonte: resumo Bookey enviado por Walter 2026-12-11 (109 págs, 8 capítulos+citações+Q&A), sistema preservado, comunicação reescrita. Exemplos inventados pelo resumidor e inserts críticos NÃO são do autor, marcados. Capítulos 3 e 6 truncados no resumo; detalhe ausente [FALTA confirmar na obra]. Livro não vai ao repo público.
+Janelas: Diego dono; Beto valida assinatura/universo; entrega Derick/Jean/Albert/Rafaela.
+## Lógica
+Escolha expandiu, atenção contraiu, anúncio indiferenciado é ignorado. Sequência velha: produto comum amplo → comprar atenção massa. Nova: notável embutido na oferta → irresistível grupo estreito alcançável → conversa → espalhadores influentes → maioria. Notável = vale comentar, perceptível/incomum/interessante/excepcional; falha é invisível não só qualidade baixa. Conformidade parece segura e invisível; distinção arrisca crítica e é rota crescimento. Sem fórmula, processo explorar bordas/testar. Toda vaca decai: extrair atual e criar substituta ao mesmo tempo.
+## Ordem fina por capítulo
+1 Ps: Produto, Preço, Promoção, Posicionamento, Publicidade (5, publicidade separada) + novo P Vaca Roxa no produto. 3 eras: antes anúncio reputação; durante massa/consumismo; depois boca a boca amplificado tecnologia. Pão fatiado falhou sozinho, promoção tornou inovação legível: novidade ainda precisa comunicação. Exemplo chocolate sabores locais é do resumidor, não autor.
+2 Complexo TV-industrial velho loop: nicho amplo→fabricar→TV→marca/distribuição→lucro→mais TV, visto na TV = credibilidade. Quebra: consumidor seletivo, atenção não vira confiança/venda. Novo alvo grupo específico adotante inicial. Antes produto médio+anúncio massa+estabilidade longa; depois notável+nicho+ciclo curto/mudança maior. Fusca original anúncio/ícone vs Novo Fusca design/boca a boca, mesmo nome motor oposto. Otis painel destino pré-selecionado elevador, inovação uso/interface. Insert crítico resumidor: tática tradicional ainda pode funcionar nicho/digital, qualifica não é autor.
+3 Incumbente/difusão: Tide excelente inovação pesada dependente TV/distribuidor forte; opção colher/cortar P&D maduro e redirecionar lucro p/ radical novo. Difusão ordem inovadores→adotantes iniciais→maiorias inicial/tardia; ganhar esquerda primeiro, maioria espera prova pares/segurança. Ideavírus ideia desenhada espalhar; espirrador espalhador crível motivado; qualidade espalhar = ressonância comunidade × credibilidade fonte × facilidade adotar/compartilhar. Nicho estreito > massa porque valor específico ativa adotante. Viral não acidente, engenharia p/ conversa/adoção fácil, sorte ainda conta. Atravessar p/ cauteloso exige segurança embutida. Capítulo truncado [FALTA].
+4 Quem escuta: anúncio NÃO morto, exceção contextual/busca p/ quem já procura funciona; genérico barulhento/banner falha, muitas impressões poucas vendas lei grandes números. Consumidor escolhe escutar, achar predisposto. JetBlue/Starbucks/Amazon quebraram regra, mecanismo quase ausente [FALTA]. Melhoria modesta p/ todos fraca; construir p/ influente que se importa intensamente. Clientes desiguais segmentar lucro/engajamento/defesa, servir nicho valioso. Motel negligenciado virou retiro temático rock nicho ignorando massa, nome/métrica ausentes. Medo crítica+recompensa social conformidade suprimem; crítica acompanha notabilidade.
+5 Seguir líder: imitar reduz risco, seguidor nunca aprende liderar, anônimo/substituível, exposto quando líder/mercado muda. Aeron US$750 design incomum/status, investimento design > promoção convencional. Orçamento gigante exige retorno imediato previsível→produto insosso apelo máximo→perde adotante→mediocridade. Blair Witch notável boca a boca sem orçamento grande, números ausentes. Poilâne obsessão fermentação natural/orgânico/artesanal recusar convencional, restaurantes mundo. Medir: direto mede/otimiza, massa resiste medir expõe papel; Zara adapta rápido sem métrica. Logitech moda+tecnologia design/experiência > especificação. Grande burocracia/medo desvantagem não condenação; médio/pequeno ágil. Kiwi dourado degustação loja em vez anúncio, sem venda/share/prazo. Benefício lucro/reconhecimento + decaimento próxima vaca. Açougueiro teatro/comentário virou experiência. Pós-IPO parar inovar estagna.
+6 Oposto notável é "muito bom", não ruim: cumpre expectativa ninguém comenta. Departure significativo norma, excelente inesperado, resumo sugere até excepcionalmente ruim comentável sem resolver quando destrói confiança [FALTA]. Prell anúncio memorável produto comum temporário vs Dr Bronner sem anúncio produto/embalagem curiosidade/defesa usuário. Catálogo excêntrico paródia aumentou proeminência/venda, ridículo ativo. Pearl Jam relação fã núcleo > hit, 72 álbuns ao vivo site 2001-2002. Bandagem personagens desafiou líder commodity, desfecho truncado. Otaku paixão profunda específica, alto otaku defensor prime. Embalagem/usabilidade redefine, conveniência > marketing superfície. Donut grátis abertura+parceria local+entusiasta expansão.
+7 Processo sem plano: explorar franjas/bordas, força distinta, sem complacência sucesso. Slogan roteiro repetível preciso carrega valor verdadeiro recomendação. Dono loja premium contato pessoal aberto feedback, acesso/serviço notável. Vender o que já compram demanda existente/emergente não fabricar do nada; extensão comum erra, produto notável necessidade emergente acerta detalhe ausente. Compromisso comitê neutraliza extremo nicho amaria. Saturação celular incumbente dificuldade excitar, nova categoria. Ciclo mágico ordem comportamento consumidor→permissão engajar→feedback adotante/espirrador→continuar inovar persistir falha. Espirrador 4 passos Q&A: permissão impressionado→colaborar facilitar compartilhar→virar negócio lucrativo→reinvestir notáveis. Marketer vira designer produto desde concepção, marketing embutido organização inteira. Paixão insider facilita, não requisito cap8. Extravagância NÃO exigida, sutil distinto qualifica, choque sem propósito prejudica. Honestidade limitar consumo fast-food diferencia confiança longo prazo. Barato atrai mas preguiçoso guerra preço; valor combinação qualidade+acessível exceção não barato sozinho. Emprego notável gera indicação > currículo. Especializar estreito profissão única diferencia. Varejo design/exclusivo sem depender anúncio tradicional. Sucesso popularidade apaga brilho, renovar.
+8 Paixão/criatividade não pré-requisito, insight método velho não funciona sem alternativa. Portfólio vários lançamentos orçamento menor > 1 caro; Q&A US$10M em 10 lançamentos vs US$100M em 1, aritmética não neutra registrar. Focus group favorece convencional, aprovação sinal alerta provavelmente errado notável; rejeição ampla pode coexistir sucesso nicho intenso caso animação adolescente. Interbrand 2002 marcas topo anúncio passado, novas valor oferta única/boca a boca; Q&A só 6% mais valiosas estratégia lembrete obsoleta sem denominador/método [FALTA]. Recombinar ideia existente: durabilidade, simplicidade, modelo serviço distinto só rótulos. 80 maneiras título só 4 listadas: mercado pequeno, terceirizar criatividade, permissão, perguntar por que não; resto [FALTA].
+## Números fonte
+5 Ps+1; 3 eras; 20 anos emergência; Aeron US$750; próximos 3 produtos orçamento marketing p/ designers; 72 álbuns 2001-2002; Interbrand 2002; 6% sem método; 10 lançamentos/US$10M vs 1/US$100M; 4 passos espirrador; 80 maneiras não enumeradas. Quase nenhuma métrica venda/share/conversão/margem/base: não inventar.
+## Mecanismos
+Novo P design; loop TV vs loop nicho otaku→notável→conversa→prova pares→maioria→permissão→próximo; difusão/abismo; ideavírus espirrador; segmentar desigual; grandes números alcance sem predisposição conversão ínfima; seguro arriscado; orçamento pressão insosso; medição refina; muito bom armadilha; paródia amplifica; franja testa; slogan roteiro; compromisso apaga extremo; marketer-designer; otaku alvo; ordenhar+substituir; portfólio experimento, must-work raramente funciona; permissão reengajar.
+## Exceções
+Anúncio contextual/busca funciona. Atenção não objetivo, pessoa certa+conversa+adoção+lucro. Notável ≠ ultrajante/esquisito. Paixão ajuda não exige. Qualidade esperada voo seguro ninguém conta. Barato sozinho não notável. Grande desvantagem não destino, realocar colheita. Focus group inverte. Sucesso/IPO/maturidade/saturação decaem. Produto vs comunicação ambos podem carregar, inovação pode precisar comunicação. Insert resumidor prática/mercado qualifica absolutismo, não integrar como autor.
+## Regras Walter
+Um eixo desvio principal, frase comentário 1 linha, desvio produto não só anúncio, polarização filtro sem ofensa gratuita, choque ponte mecanismo, ceticismo separado, ser bom não escolhido.
+## Saída/auditoria
+Nicho adotante/otaku, eixo único, frase repetível, onde vive produto, espirrador/permissão, risco crítica, teste portfólio pequeno, critério ampliar/matar/renovar, [FALTA].
+- [ ] Conta 1 frase? Nicho nomeado não todos? Desvio embutido? Anúncio só contextual? Decaimento planejado? Exemplo resumidor não atribuído autor?
+## Contrato
+É diferenciação notável espalhável nicho. NÃO É esquisitice/clickbait/rebranding/massa. NÃO SONHAR viral/status/métrica sem teste. NÃO TIRAR desvio porque estranhou, registrar dado testar.
