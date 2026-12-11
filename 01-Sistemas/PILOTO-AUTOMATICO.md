@@ -1,0 +1,88 @@
+# Piloto Automático — do carro manual ao automático
+
+> Walter não troca marcha. Walter dá destino e limites, e mantém a decisão final do que entra.
+> Beto e Gutin trocam as marchas entre as 13 janelas. O sistema só para em 3 pedágios.
+
+## 1. Entrada única de Walter (uma vez por projeto)
+
+```text
+DESTINO: o que precisa existir no fim (oferta/marca/peça) e pra quem
+LIMITES: nicho, país, público, o que NÃO entra, prazo
+TETO: orçamento máximo de gasto (ou "sem gasto")
+CHECKPOINTS: promessa / preço / gasto — aprovar antes de seguir
+```
+
+Sem destino+limites, não liga o piloto. Campo faltando = `[FALTA]`, perguntar uma vez, não sonhar.
+
+## 2. Quem troca as marchas
+
+- **Beto (Integrador)** — decide próximo passo, confere coerência com sistema/marca, fecha ciclo. Não substitui Walter nos 3 pedágios.
+- **Gutin (Coordenador)** — ordem, prazos, handoff, bloqueios. Não decide estratégia sozinho, não pula janela/checkpoint.
+- **13 janelas** executam só o papel delas, cada uma com contrato É / NÃO É / NÃO SONHAR / NÃO TIRAR no seu `AGENTE.md`; skills idem no `SKILL.md`.
+
+## 3. Rota padrão (marcha automática)
+
+```text
+Meca (low/nicho) → Peter + Peter2 (pesquisa/validação) → Pabe (swipe)
+→ Derick (copy) → Diego (creative) → Albert (IA) / Rafaela (vídeo) / Jean (design)
+→ Josue (web) → Luus (tráfego, só dentro do teto) → Gutin (status) → Beto (integra)
+→ volta pra Meca/Peter com dado real (reclamação, métrica, comentário)
+```
+
+Regras da rota:
+- Uma janela por vez por entrega; handoff com entrada/saída do `AGENTE.md` da janela.
+- Uma skill = uma decisão; skill grande (Marcas, 47 seções) roda via orquestrador, uma sub-skill por vez.
+- Entrega sem fonte/prova volta com `[FALTA]`, não avança disfarçada.
+- Divergência (ex.: Peter vs Peter2) é saída, não erro a apagar.
+
+## 4. Os 3 pedágios — só aqui para pra Walter
+
+| Pedágio | O que Walter aprova | Sem aprovação |
+|---|---|---|
+| **1. Promessa** | ângulo, promessa/capa, mecanismo, o que entra na oferta | copy/assets não viram final |
+| **2. Preço** | preço, garantia, formato/entrega | página/checkout não publica |
+| **3. Gasto** | teto, regra de corte, escala | Luus não sobe nem escala campanha |
+
+Fora dos pedágios, Beto/Gutin decidem e registram. Dentro, ninguém sonha número/promessa/gasto.
+
+## 5. Contrato epistemológico (trava do piloto)
+
+Toda janela e skill tem, no próprio arquivo:
+- **É** — papel, entrada, saída.
+- **NÃO É** — barreira do que não entra, mesmo que pareça útil.
+- **NÃO SONHAR** — não inventar prova, número, promessa, etapa ou regra sem autorização de Walter. Faltou: `[FALTA]`.
+- **NÃO TIRAR** — não apagar parte do sistema. Pular etapa/crença numa execução conforme consciência + pesquisa é normal, registrado com critério (ver `SISTEMA-INTERLIGADO.md`); apagar do mapa só com autorização de Walter.
+
+## 6. Onde engasgou — log de erros
+
+Todo engasgo vira linha em `LOG-ERROS.md`, no formato:
+onde engasgou · por quê · regra que faltou · correção aplicada · virou regra nova? (sim/não)
+
+Engasgo sem log = engasgo que volta. Erro repetido 2x = regra faltante vira proposta de mudança (seção 7), não improviso.
+
+## 7. Registro de mudanças
+
+Nada entra nem sai do sistema sem linha em `REGISTRO-MUDANCAS.md`:
+o que mudou · por quê (evidência/log) · quem aprovou · onde foi aplicado.
+
+- Mudança dentro dos limites e fora dos pedágios: Beto aprova e registra.
+- Mudança de promessa/preço/gasto, de contrato É/NÃO É, ou remoção de etapa/janela/skill: só Walter aprova.
+
+## 8. Saída pro Walter
+
+Uma entrega só, conclusão primeiro:
+1. O que foi feito por janela (1 linha cada)
+2. `[FALTA]` e bloqueios, sem disfarce
+3. Decisões nos pedágios, com opção recomendada e evidência
+4. Erros logados e regra nova proposta, se houver
+
+## 9. O que o piloto NÃO faz
+
+- Não aprova promessa, preço ou gasto sozinho.
+- Não inventa prova, número, depoimento, estudo ou resultado.
+- Não pula janela/checkpoint pra andar mais rápido.
+- Não remove etapa, janela ou skill porque travou — registra e propõe.
+- Não muda contrato É/NÃO É sem Walter.
+
+## Regra de comando do Walter (2026-12-11)
+Comando não se repete. Integra no sistema e demonstra funcionando, com resultado. Parada só nos pedágios promessa/preço/gasto.
