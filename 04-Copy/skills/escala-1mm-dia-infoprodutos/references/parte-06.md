@@ -1,0 +1,841 @@
+# Parte 06 — Extração integral (linhas 2681–3214)
+
+> Fonte: transcrição Nathan Fuchs, trecho final aproximado de 02:43:42 a 03:23:40.
+> Forma: checklist em pt-BR, com palavras próprias.
+> Regra de leitura: preservar números, nomes, ressalvas, dúvidas e limites ditos.
+> Não transformar hipótese em fato.
+> Não apagar contradição, procrastinação ou teste não feito.
+> Marcar mentalmente: fato relatado, opinião, crença, plano e piada de podcast.
+
+## 1. Separar a comunicação por cliente: teste já feito
+
+- [ ] Eles já testaram separar a linha de comunicação do cliente.
+- [ ] Nesse desenho, a pessoa entrava em um grupo.
+- [ ] Depois ela era movida para outro grupo.
+- [ ] A oferta antecipada mudava conforme a etapa.
+- [ ] A diferença de conversão observada foi muito pequena.
+- [ ] Foi pequena a ponto de não compensar o esforço operacional.
+- [ ] Conclusão prática: não sofisticar a segmentação da comunicação só por elegância.
+- [ ] Se o ganho é mínimo, manter o fluxo simples.
+- [ ] Priorizar volume de entrada em vez de micro-otimização do caminho.
+- [ ] O foco declarado é trazer o máximo de clientes pela frente.
+- [ ] Depois, empurrar esses clientes para dentro do funil de webinar.
+- [ ] Esse funil performaria de forma bonita e repetível.
+- [ ] Ele funcionaria igual todos os dias.
+- [ ] A comparação feita é com uma VSL validada.
+- [ ] A diferença é que esse webinar seria a “VSL que nunca morre”.
+- [ ] Numa VSL comum, quem assiste várias vezes e não compra exige renovação.
+- [ ] É preciso refrescar a VSL para vender para quem já viu e recusou.
+- [ ] No webinar diário, a lógica seria outra.
+- [ ] Cada cliente estaria, em tese, comprando pela primeira vez.
+- [ ] Por isso a peça não saturaria do mesmo jeito para a base nova.
+- [ ] A saturação existiria no nível individual, não no nível do funil.
+- [ ] Para cada cliente, o webinar pode “morrer” depois de três ou quatro exposições.
+- [ ] Há pessoas que assistem quatro vezes.
+- [ ] Só na quarta percebem que é gravado.
+- [ ] Elas comentam no chat algo como: “isso é gravado, né?”.
+- [ ] A surpresa dos apresentadores é com a repetição em si.
+- [ ] Assistir quatro vezes é tratado como algo impressionante.
+- [ ] Algumas pessoas compram na terceira vez.
+- [ ] A terceira exposição ainda pode converter.
+- [ ] A partir da quarta, o cenário fica mais difícil.
+- [ ] A partir da quarta, também aparecem pedidos de reembolso.
+- [ ] O motivo alegado é perceber que é a mesma coisa todos os dias.
+- [ ] Nesse ponto entra o suporte.
+- [ ] O suporte tenta reter a pessoa.
+- [ ] A retenção pode envolver desconto em algum produto.
+- [ ] A mentoria não é descontada nessa retenção.
+- [ ] O desconto da mentoria fica reservado para empurrões de venda.
+- [ ] Um upsell de seiscentos reais pode ser oferecido por quatrocentos.
+- [ ] Em alguns casos, pode cair para trezentos.
+- [ ] Se a reclamação é muito intensa, eles cedem.
+- [ ] O objetivo é reverter churn/reembolso.
+- [ ] Resumo do bloco: simplicidade operacional vence separação fina.
+- [ ] O motor é entrada constante de gente nova.
+- [ ] A repetição ajuda até certo ponto.
+- [ ] Repetição excessiva vira prova de gravação e gera atrito.
+
+## 2. Pontos de contato: espalhar ao máximo
+
+- [ ] A ideia central é espalhar os pontos de contato o máximo possível.
+- [ ] Quanto mais contato o cliente tem, melhor, na visão deles.
+- [ ] Algumas operações usam SMS.
+- [ ] Jeiel foi citado como alguém para quem SMS performa bem.
+- [ ] Eles testaram SMS por um tempo.
+- [ ] Nathan não gostou muito do resultado.
+- [ ] Para eles, SMS não funcionou tão bem.
+- [ ] Mesmo assim, eles testam tudo.
+- [ ] A previsão dita é testar SMS de novo naquela mesma semana.
+- [ ] Não há número de performance de SMS nesse trecho.
+- [ ] Não há promessa de que SMS funcione para todo mundo.
+- [ ] O princípio é maximizar touchpoints.
+- [ ] A execução de cada canal precisa ser testada na própria operação.
+- [ ] Canal bom para outro operador pode ser fraco aqui.
+- [ ] Re-testar faz parte do método.
+- [ ] Não confundir “mais contato” com “mais complexidade sem retorno”.
+- [ ] O teste de separar comunicação mostrou limite dessa lógica.
+- [ ] Contato a mais precisa gerar presença, lembrança ou conversão.
+- [ ] Se só gera trabalho, deve ser cortado.
+
+## 3. Hammer Ads: anunciar para quem já entrou
+
+- [ ] Surge a pergunta: rodar anúncio para quem entrou, para levar ao grupo ou à área de membros?
+- [ ] A ideia inclui extrair leads/compradores.
+- [ ] Inclui subir lista de compradores para o Facebook.
+- [ ] Elida vinha falando disso há meses.
+- [ ] Eles nunca executaram.
+- [ ] Nathan não pegou a tarefa.
+- [ ] Elida também não executou.
+- [ ] Quem mencionou isso no podcast foi Rodrigo Krueger.
+- [ ] Há brincadeira com a pronúncia de Krueger e de Elida.
+- [ ] Não se sabe exatamente como Rodrigo faz.
+- [ ] Não se sabe se ele usa base de leads.
+- [ ] Não se sabe se ele usa eventos de Pixel.
+- [ ] O nome que ele dá é Hammer Ads.
+- [ ] A lógica é “martelar” quem entra com anúncios.
+- [ ] O objetivo é fazer a pessoa aparecer no webinar.
+- [ ] A avaliação é que isso é muito bom.
+- [ ] Eles dizem que testaram, mas corrigem: na verdade não testaram.
+- [ ] Eles pensaram em fazer.
+- [ ] Pensaram inclusive em usar a base orgânica de seguidores às vezes.
+- [ ] O perfil da Elida tinha caído um tempo antes.
+- [ ] Mesmo com a ideia da base orgânica, nunca avançaram.
+- [ ] A explicação assumida é procrastinação.
+- [ ] Elida empurrou a ideia por um tempo.
+- [ ] Nem ela nem Nathan executaram.
+- [ ] Eles até criaram um grupo para isso.
+- [ ] Adicionaram pessoas para rodar algo ali.
+- [ ] Aquilo nunca decolou de verdade.
+- [ ] Ainda assim, é algo testável.
+- [ ] Pode ser interessante.
+- [ ] Não tratar Hammer Ads como validado por Nathan.
+- [ ] Tratar como ideia de terceiro, plausível e pendente.
+- [ ] A lacuna é execução, não falta de ideia.
+
+## 4. Página de inscrição, WhatsApp e diferença de modelo
+
+- [ ] Outra coisa boa citada por Rodrigo envolveria página.
+- [ ] Mas, no modelo de Nathan, não há página de inscrição do webinar.
+- [ ] A pessoa vai direto para o grupo de WhatsApp.
+- [ ] O grupo é o destino imediato.
+- [ ] Rodrigo seria afiliado com time de vendas, se a memória estiver certa.
+- [ ] O negócio dele é diferente.
+- [ ] Portanto, a tática dele não se transfere automaticamente.
+- [ ] Há anúncios vistos por aí que levam direto para webinar.
+- [ ] Eles nunca testaram anúncio direto para webinar como aquisição.
+- [ ] Nathan pensou nisso por um tempo.
+- [ ] Ele se descreve como lento para executar algumas ideias.
+- [ ] A ideia seria ter mais um funil de aquisição para público frio.
+- [ ] Seria aquisição e conversão por webinar, além da VSL.
+- [ ] A VSL atual roda e performa bem.
+- [ ] A pergunta é: e se um webinar também rodar e performar bem?
+- [ ] Seria “cravar” um funil de webinar para frio.
+- [ ] Ao mesmo tempo, ele questiona o custo de oportunidade.
+- [ ] Não seria mais fácil fazer dez criativos novos para a VSL?
+- [ ] Dez criativos não escalariam mais?
+- [ ] Pode haver preguiça.
+- [ ] Pode haver procrastinação.
+- [ ] Pode haver crença de que o esforço não traria muito resultado.
+- [ ] Como nunca testou, ele não pode afirmar como seria.
+- [ ] Ele acredita que funcionaria.
+- [ ] Continua procrastinando mesmo acreditando.
+- [ ] O interlocutor também acha que funcionaria.
+- [ ] O motivo é Rodrigo ter dito.
+- [ ] Rodrigo é considerado muito inteligente.
+- [ ] Rodrigo é considerado muito bom.
+- [ ] Rodrigo esteve envolvido no lançamento do Finch.
+- [ ] Se ele está dizendo, em princípio deve ser bom.
+- [ ] Não transformar autoridade de terceiro em prova própria.
+- [ ] Registrar como hipótese forte, ainda não testada na operação.
+
+## 5. Opção dois, ticket maior e narrativa do webinar
+
+- [ ] Com o expert, existe a opção número dois.
+- [ ] Com a opção dois, vende-se o produto mais caro.
+- [ ] Isso permite elevar o ticket médio.
+- [ ] Depois que a pessoa vira cliente, criam-se vários pontos de contato.
+- [ ] Entram área de membros e e-mail, entre outros.
+- [ ] O 80/20 citado é a API empurrar a pessoa para o grupo.
+- [ ] Entrando no grupo, ela entra no processo do webinar.
+- [ ] A partir daí, recebe o webinar recorrente.
+- [ ] Pergunta-se o que maximiza a conversão desse processo.
+- [ ] Exemplos levantados: horário específico.
+- [ ] Exemplos levantados: ponto a partir do qual para de funcionar.
+- [ ] Exemplos levantados: recuperação de vendas de quem chegou a certo ponto.
+- [ ] A resposta é que não há esse rastreamento fino.
+- [ ] Não estão rastreando quem está assistindo dessa forma.
+- [ ] O webinar simplesmente roda todos os dias.
+- [ ] Não há time dedicado a essa recuperação.
+- [ ] Nathan conversou com o sócio do interlocutor sobre isso.
+- [ ] Numa reunião, o sócio perguntou o que exatamente eles fazem ali.
+- [ ] Nathan respondeu que não sabe bem; o webinar só roda diariamente.
+- [ ] O sócio questionou se não estão perdendo um pouco.
+- [ ] Nathan concordou que sim, estão perdendo um pouco.
+- [ ] A defesa é de prioridade.
+- [ ] Às vezes esses ajustes são importantes.
+- [ ] Mas, às vezes, importa mais ter uma máquina industrial produzindo muito.
+- [ ] Desmontar a máquina para ganhar um ou dois por cento pode ser pior.
+- [ ] Às vezes é melhor alimentar a máquina com mais matéria-prima.
+- [ ] Matéria-prima aqui significa mais clientes entrando pela frente.
+- [ ] Há pontos importantes que não podem ser negligenciados.
+- [ ] A estrutura do webinar é importante.
+- [ ] O tipo de oferta antecipada é importante.
+- [ ] Seguindo isso à risca, não há muita necessidade de girar/trocar.
+- [ ] “Girar” significa mudar, variar a peça.
+- [ ] A estrutura que performa muito bem é a de Russell Brunson.
+- [ ] É o Perfect Webinar.
+- [ ] São três segredos e um pitch no final.
+- [ ] As ofertas antecipadas são carregadas de depoimentos.
+- [ ] A promessa do webinar é forte.
+- [ ] A promessa envolve copiar os produtos que eles vendem.
+- [ ] Eles entregam algo pronto também no webinar.
+- [ ] Eles mostram algo pronto.
+- [ ] A ideia é que o webinar seja sempre o passo número dois.
+- [ ] A pessoa recebe suporte mais algo pronto e validado.
+- [ ] Essa é a narrativa.
+- [ ] Vale mais gastar energia na narrativa que faz sentido com a frente.
+- [ ] Vale menos gastar energia em recuperação ponto a ponto.
+- [ ] Vale menos, nesse contexto, montar time de vendas para resgatar quem caiu.
+- [ ] Isso não significa que recuperação não funcione.
+- [ ] Funciona e é bom, segundo eles.
+- [ ] Mas narrativa alinhada e conversão alinhada geram performance muito boa.
+- [ ] Estratégia boa abre margem.
+- [ ] Ticket médio saudável abre margem.
+- [ ] Com margem, dá para ser um pouco descuidado em detalhes.
+- [ ] Sem margem, cada vazamento vira problema.
+- [ ] A ordem é: primeiro arquitetura e narrativa; depois otimização fina.
+
+## 6. Perfect Webinar, Expert Secrets e a fonte real do aprendizado
+
+- [ ] Para quem quiser saber mais do formato de Russell Brunson, indica-se o livro Expert Secrets.
+- [ ] O livro apareceria na tela do podcast.
+- [ ] A recomendação é conferir o livro.
+- [ ] A fórmula é considerada muito boa.
+- [ ] Nathan conta outra fonte: um brasileiro no YouTube.
+- [ ] A busca sugerida é pela estrutura de webinar de Russell Brunson.
+- [ ] Esse brasileiro desenha a estrutura em quinze minutos.
+- [ ] Nathan não sabe quem ele é.
+- [ ] Não sabe se ele está no mercado.
+- [ ] O vídeo teria alguns anos, talvez quatro.
+- [ ] Ele expõe a estrutura perfeitamente, na avaliação de Nathan.
+- [ ] Nathan não leu o livro.
+- [ ] Ele pegou a estrutura desse vídeo do YouTube.
+- [ ] Ele agradece ao autor desconhecido.
+- [ ] Diz que esse vídeo colocou dinheiro no bolso deles.
+- [ ] Diz que o vídeo realmente importou.
+- [ ] O interlocutor supõe que o autor esteja no mercado.
+- [ ] Brasileiros são elogiados como muito bons em marketing digital.
+- [ ] Eles teriam aprendido muito ao longo dos anos.
+- [ ] Não inventar nome do autor do vídeo.
+- [ ] Não atribuir a Nathan leitura do livro.
+- [ ] A fonte operacional foi o vídeo curto que desenhava a estrutura.
+
+## 7. Nome do funil: Hammer WhatsApp
+
+- [ ] Recapitula-se: adicionou-se o upsell número dois.
+- [ ] Adicionou-se o webinar.
+- [ ] Fala-se da ascensão via webinar e da forma de promovê-lo.
+- [ ] Basicamente: API para o grupo.
+- [ ] Muitas mensagens.
+- [ ] Webinar diário.
+- [ ] Todo mundo em um único grupo.
+- [ ] Isso resume o funil.
+- [ ] Krueger chamou a ideia dele de Hammer, ligada a tráfego/anúncios.
+- [ ] O nome escolhido na conversa é Hammer WhatsApp.
+- [ ] Há piada de que hoje tudo é em inglês.
+- [ ] Piada com pronúncia de Claude como “Clawd”.
+- [ ] O nome é brincadeira de rotulagem, não prova de método novo.
+- [ ] O mecanismo continua sendo grupo único, mensagens e webinar diário.
+
+## 8. Software no backend com expert: quando faz sentido
+
+- [ ] Pergunta-se como funciona a parte de software.
+- [ ] Já foi explicado o software no order bump para quem não tem expert.
+- [ ] A nova pergunta é com expert.
+- [ ] Como adicionar software para monetizar?
+- [ ] Como vender software no backend tendo expert?
+- [ ] Primeira regra: o software precisa ser essencial na jornada do aluno.
+- [ ] Se não for essencial, precisa ser muito importante.
+- [ ] Não pode ser algo irrelevante.
+- [ ] Exemplo negativo: vender algo de TikTok Shop só para ver vídeos virais num cartãozinho.
+- [ ] Isso não é importante.
+- [ ] Isso não é essencial.
+- [ ] Exemplo positivo: ensinar a construir produto digital, mas o software faz tudo.
+- [ ] A pessoa pensa: como dizer não?
+- [ ] Precisa ser muito sexy logo de cara.
+- [ ] Segunda regra: há vários lugares onde pode encaixar.
+- [ ] O melhor lugar é dentro do próprio curso.
+- [ ] Constrói-se o curso em torno da ideia de assinar o software.
+- [ ] Cuidado para não fazer venda casada.
+- [ ] Venda casada seria ruim.
+- [ ] Poderia gerar processo.
+- [ ] É preciso mostrar que o software acelera o resultado.
+- [ ] Também é preciso deixar claro que dá para chegar lá sem ele.
+- [ ] Ao mesmo tempo, precisa ser sexy o bastante para a pessoa pegar.
+- [ ] Analogia: batata frita do McDonald’s por um real a mais.
+- [ ] A oferta é construída dentro do curso.
+- [ ] É construída dentro da área de membros.
+- [ ] Eles têm uma aula só sobre isso.
+- [ ] O foco é levar o máximo de pessoas para essa aula.
+- [ ] A tese é que o melhor canal para convencer alguém é quando a guarda está baixa.
+- [ ] A pessoa não espera um pitch.
+- [ ] Ninguém espera uma venda dentro de uma aula.
+- [ ] Dentro da aula, aquilo parece uma dica.
+- [ ] Exemplo hiperbólico: de mil espectadores, novecentos e noventa colocam o cartão.
+- [ ] Não tratar esse número como métrica medida.
+- [ ] É ilustração da força do contexto.
+- [ ] A barreira real é a pessoa assistir.
+- [ ] A barreira é fazer a pessoa entrar no curso e avançar.
+- [ ] Isso é o oposto do que a maioria do mercado pensa.
+- [ ] A maioria pensa em vender e fazer o cliente esquecer que comprou.
+- [ ] O objetivo dessa maioria seria evitar reembolso pelo esquecimento.
+- [ ] A abordagem deles é inversa.
+- [ ] Eles fazem tudo para a pessoa passar pelo segundo módulo.
+- [ ] Há um sistema estilo Duolingo.
+- [ ] As pessoas ganham pontos conforme progridem rumo ao segundo módulo.
+- [ ] Querem que ela chegue lá com o nível certo de consciência.
+- [ ] Consciência certa para colocar o cartão de crédito no software.
+- [ ] Portanto, consumo do curso não é custo; é preparação para monetização.
+- [ ] Engajamento vira funil de backend.
+
+## 9. Construir produto em torno do software, sem precisar de uma VTurb
+
+- [ ] Constrói-se o produto digital em torno do software.
+- [ ] Idealmente, o software é essencial para executar o produto digital.
+- [ ] Isso é reconhecido como difícil.
+- [ ] Em teoria, precisa-se de um método que funciona.
+- [ ] E de um software para aquele método específico.
+- [ ] Pergunta-se se isso é fácil.
+- [ ] A dificuldade é justamente acoplar método e ferramenta.
+- [ ] Falar “software” soa como mercado de tecnologia.
+- [ ] Construir algo como a VTurb exigiria ultra-otimização.
+- [ ] O ponto desse software não é, necessariamente, gerar equity.
+- [ ] Poderia gerar, mas não é o centro.
+- [ ] O ponto é monetizar.
+- [ ] É gerar receita recorrente.
+- [ ] Receita recorrente ajuda a tocar a empresa melhor.
+- [ ] Melhora o fluxo de caixa.
+- [ ] Coloca mais dinheiro no banco.
+- [ ] Não precisa ser uma ferramenta insana e ultracomplexa.
+- [ ] Não precisa ser uma Netflix.
+- [ ] Não precisa ser uma VTurb.
+- [ ] Precisa ser básico e sexy o bastante para a pessoa usar pelo menos uma vez.
+- [ ] O modelo mental é mais Smart Fit do que plataforma de pagamento.
+- [ ] Também é diferente de VTurb, onde se paga pelo uso.
+- [ ] Na Smart Fit, paga-se mesmo se não for.
+- [ ] Isso é melhor para a academia.
+- [ ] Com software de backend, a lógica buscada é parecida.
+- [ ] Com o tempo, eles tentam mudar/melhorar isso.
+- [ ] Estão reconstruindo o software.
+- [ ] Estão melhorando toda a experiência do usuário.
+- [ ] Perceberam que querem focar nisso.
+- [ ] Ou seja: nasce simples para monetizar; depois vira produto melhor.
+- [ ] Há interrupção cômica: algo caiu por hiperatividade ao levantar o microfone.
+- [ ] Brinca-se que Will é mais tranquilo.
+- [ ] Will estaria vendo torneio de Dota no celular, na piada.
+- [ ] Depois se revela que Will estava trabalhando.
+- [ ] Um olho no desktop e outro no celular.
+- [ ] Ele controla som, câmera e enquadramento ao mesmo tempo.
+- [ ] É chamado de fera/besta pelo desempenho.
+- [ ] Anderson é provocado na brincadeira.
+- [ ] Esse trecho é bastidor de podcast, sem tese de negócio.
+- [ ] Registrar só como contexto humano, não como instrução.
+
+## 10. Frankenstein aceitável, LTV e melhoria gradual
+
+- [ ] Recapitula-se: construir software mais simples.
+- [ ] Enfiar algo no curso e na metodologia.
+- [ ] Pode virar um Frankenstein.
+- [ ] Pode ficar meio maluco.
+- [ ] Tudo bem, segundo a conversa.
+- [ ] O objetivo do negócio é monetizar a base.
+- [ ] O objetivo é elevar o LTV.
+- [ ] Depois, continua-se melhorando.
+- [ ] A ideia é construir algo mais saudável ao longo do tempo.
+- [ ] Não é lançar e abandonar.
+- [ ] É lançar, melhorar e ir devagar.
+- [ ] No mercado deles, precisa-se de muita explosão do zero ao um.
+- [ ] Ao escalar, constrói-se algo mais bonito e sólido.
+- [ ] Trazem-se pessoas boas.
+- [ ] Estar num mercado que não morre amanhã permite calma.
+- [ ] Não fazer algo super errado que logo bate em compliance e derruba a operação.
+- [ ] Com calma, adiciona-se o software e melhora-se.
+- [ ] Faz-se vibe coding.
+- [ ] Coloca-se no ar.
+- [ ] Vê-se o que os alunos acham.
+- [ ] Abre-se chamada com a comunidade.
+- [ ] As pessoas dão sugestões.
+- [ ] Adiciona-se aos poucos.
+- [ ] Sequência: monetizar cedo, validar uso, melhorar experiência, reduzir risco.
+- [ ] Não esperar perfeição técnica para começar a recorrência.
+- [ ] Também não usar simplicidade como desculpa para compliance ruim.
+
+## 11. Depois de webinar e software: parceiros e afiliados
+
+- [ ] Pergunta-se se há mais algo bom para plugar no funil com expert.
+- [ ] A resposta seguinte não é canal principal de receita.
+- [ ] Mas, se há dinheiro para fazer ali, é bom.
+- [ ] Entram os programas de parceiros.
+- [ ] Programas de parceiros são considerados muito bons.
+- [ ] Monta-se programa de parceiro com uma ferramenta do setor.
+- [ ] Exemplo: vender usando algo como Atomicat.
+- [ ] Ganha-se indicação sobre a plataforma de pagamento utilizada.
+- [ ] Isso também é bom.
+- [ ] Afiliados também entram.
+- [ ] Dependendo do que se vende, constrói-se um funil de afiliado bem feito.
+- [ ] O cliente vira outro revendedor.
+- [ ] Isso gera GMV muito alto.
+- [ ] Gera boa margem.
+- [ ] O custo de manter o afiliado é quase zero.
+- [ ] Basicamente entrega-se a ele o que já está funcionando.
+- [ ] Ser afiliado vira outra fonte de receita.
+- [ ] Criam-se muitas fontes de receita ao mesmo tempo.
+- [ ] Elas não são tão relevantes quanto webinar, recorrência e frente.
+- [ ] A estrutura principal é um tripé.
+- [ ] Parceiros e afiliados são complemento, não centro.
+
+## 12. O tripé da empresa e a divisão aproximada do caixa
+
+- [ ] Tripé, primeiro pé: colocar alunos pela frente.
+- [ ] Diversificar canais de aquisição.
+- [ ] Quando um canal cai, existe outro.
+- [ ] Nem sempre é substituto perfeito, mas funciona bem.
+- [ ] Tripé, segundo pé: software trazendo receita recorrente.
+- [ ] No médio ou longo prazo, isso constrói reserva de caixa maior.
+- [ ] Melhora margem.
+- [ ] Melhora geração de caixa.
+- [ ] Tripé, terceiro pé: webinar.
+- [ ] O webinar é o funil que mais coloca dinheiro no bolso.
+- [ ] É o funil mais importante.
+- [ ] É o maior gerador de lucro.
+- [ ] É o principal funil de lucratividade.
+- [ ] Naquele ano, foi assim.
+- [ ] Nathan não revela o total de caixa gerado.
+- [ ] Em proporção aproximada, sessenta por cento veio do webinar.
+- [ ] Cerca de trinta por cento veio do software.
+- [ ] Cerca de dez por cento veio dos funis de direct response/frente.
+- [ ] São estimativas faladas com “provavelmente”.
+- [ ] Não tratar como contabilidade auditada.
+- [ ] O webinar é o 80/20 da monetização.
+- [ ] Mas, se a frente não roda, o webinar não existe.
+- [ ] Sem entrada, não há base para ascender.
+- [ ] Por isso VSL continua crucial.
+- [ ] Engenharia de criativos continua crucial.
+- [ ] Baixar CPA continua crucial.
+- [ ] Melhorar AOV continua crucial.
+- [ ] Elevar ticket médio continua crucial.
+- [ ] Isso é descrito como ainda o mais importante.
+- [ ] O sistema funciona porque o webinar é bem alinhado.
+- [ ] O webinar converte bem.
+- [ ] Com isso constrói-se a arquitetura.
+- [ ] Frente alimenta; webinar lucra; software recorrente estabiliza.
+
+## 13. Lucro na frente versus escala: soltar o CPA
+
+- [ ] Há algo que deixaria a operação mais saudável, mas é muito difícil.
+- [ ] Seria ter lucro grande na frente e também no webinar.
+- [ ] Exemplo: cem mil em tráfego e trezentos de volta.
+- [ ] Nathan diz nunca ter visto alguém fazer isso.
+- [ ] Alguns têm tese mais protetiva/protecionista.
+- [ ] Tentam maximizar ROI em cada peça separadamente.
+- [ ] Na visão dele, isso queima muita escala.
+- [ ] Às vezes empata-se na frente.
+- [ ] O webinar coloca muito mais dinheiro no bolso.
+- [ ] Essas pessoas poderiam soltar um pouco mais no tráfego.
+- [ ] Poderiam rodar com CPA um pouco mais estourado.
+- [ ] Ferramentas de anúncio funcionam por teoria de leilão.
+- [ ] São leilões.
+- [ ] Quanto mais se investe, melhor se sai, nessa leitura.
+- [ ] Campanha muito boa recebe muito dinheiro.
+- [ ] O CPA sobe.
+- [ ] Depois estabiliza.
+- [ ] Às vezes até cai.
+- [ ] Isso ocorreria por pegar fatia maior da audiência.
+- [ ] Existe margem de escala.
+- [ ] Ninguém teria encontrado o teto de escala de uma plataforma.
+- [ ] Um diz que fez um milhão por dia.
+- [ ] Outro diz quatro ou cinco milhões por dia.
+- [ ] Logo alguém fará vinte milhões por dia.
+- [ ] É difícil acreditar num teto de escala.
+- [ ] Exemplo extremo: eleição presidencial.
+- [ ] Gastaram duzentos e trinta e oito milhões em anúncios.
+- [ ] Isso seria de um partido só.
+- [ ] É tratado como bizarro.
+- [ ] Conclusão: provavelmente não há teto prático próximo.
+- [ ] Não confundir ausência de teto com CPA infinito aceitável.
+- [ ] O backend precisa pagar a conta da frente mais solta.
+
+## 14. Montanha e colchão: Facebook, caixa e não vender a empresa
+
+- [ ] A tese da empresa é resumida como montanha.
+- [ ] A montanha é o Facebook.
+- [ ] Pergunta-se se é só Facebook.
+- [ ] Sim: tentaram outras redes e não funcionou.
+- [ ] Eles são especialistas em Facebook.
+- [ ] Estão cem por cento ali.
+- [ ] Despejam dinheiro no Facebook.
+- [ ] Escalam, escalam, escalam.
+- [ ] Quando a montanha vai mal, caem no colchão.
+- [ ] O colchão mantém o fluxo de caixa da empresa.
+- [ ] Conseguem lucrar no período ruim.
+- [ ] Logo voltam a escalar.
+- [ ] Mantêm a empresa saudável assim.
+- [ ] Não é empresa para vender.
+- [ ] Nathan não planeja vender.
+- [ ] Nem sabe como venderia.
+- [ ] Não acha que dá para vender a imagem da Elida.
+- [ ] Isso seria muito difícil.
+- [ ] Sobre o software, dizem que dá para vender.
+- [ ] Ele também não pensa nisso.
+- [ ] A ideia é fluxo de caixa e amortecer quedas.
+- [ ] Montanha = aquisição agressiva concentrada.
+- [ ] Colchão = backend/recorrência que sustenta a queda.
+- [ ] Especialização vence dispersão, nesse caso relatado.
+- [ ] Outras redes foram testadas e não funcionaram para eles.
+- [ ] Não generalizar para toda operação.
+
+## 15. Podcast como organização do pensamento
+
+- [ ] Pergunta-se o que Nathan achou do podcast.
+- [ ] Ele achou muito bom.
+- [ ] Elogia as perguntas do apresentador.
+- [ ] O apresentador estudou o mercado.
+- [ ] Ele guia a conversa.
+- [ ] Consegue extrair do convidado com precisão cirúrgica.
+- [ ] Nathan diz já ter tido muitas ideias para o negócio só conversando.
+- [ ] O apresentador também teve ideias.
+- [ ] Ele tem ideias para a VTurb ao forçar-se a dizer logicamente o que está na cabeça.
+- [ ] Ao verbalizar, fica mais inteligente sobre o assunto.
+- [ ] Cita-se uma frase atribuída a Warren Buffett.
+- [ ] Se colocar um humano numa sala com um macaco, falando em voz alta, ele organiza os pensamentos.
+- [ ] Ele percebe: isso é real, é assim que funciona.
+- [ ] Ou percebe: isso é o que preciso fazer.
+- [ ] Brinca-se que não são macacos, mas macacos evoluídos/babuínos evoluídos.
+- [ ] Expressar pensamentos logicamente os organiza.
+- [ ] Explicar para alguém obriga organização.
+- [ ] Ideias soltas na cabeça são digeridas.
+- [ ] São dispostas logicamente.
+- [ ] Começam a aparecer lacunas no pensamento.
+- [ ] Aparece o que foi esquecido.
+- [ ] Surge: preciso fazer isso.
+- [ ] Surge: preciso estudar isso.
+- [ ] A pessoa fica cada vez mais inteligente.
+- [ ] Vira também uma sessão de consultoria.
+- [ ] O apresentador pergunta “e isso? e aquilo?”.
+- [ ] Nathan pensa por que não fez isso ou aquilo.
+- [ ] Naturalmente surge uma curva de evolução.
+- [ ] Isso é considerado interessante.
+- [ ] O estúdio é elogiado como maravilhoso e bonito.
+- [ ] Brinca-se sobre mostrar o que montaram atrás deles.
+- [ ] Pedem para Anderson tirar foto e colocar na tela.
+- [ ] Aparece tela grande com boas-vindas a Nathan.
+- [ ] Piada: seja cliente VTurb e isso pode acontecer com você um dia.
+- [ ] Café do local também é elogiado.
+- [ ] Anderson é provocado por não ter aquilo no estúdio anterior.
+- [ ] No estúdio antigo, a câmera tremia quando pessoas andavam no andar de cima.
+- [ ] Era agonizante.
+- [ ] Havia um timer útil para acompanhar o tempo.
+- [ ] Agora o apresentador acompanha por outro lugar.
+- [ ] Tempo de gravação: fala-se em quatro horas brutas.
+- [ ] Gravação efetiva: cerca de três horas e meia.
+- [ ] Com pausas de banheiro, mais de três horas.
+- [ ] Estimativa de três horas e quinze de conteúdo.
+- [ ] É acima da média.
+- [ ] Episódios recentes estão longos.
+- [ ] Hipótese cômica: ego dos convidados.
+- [ ] Ou eles sabem que dura quatro horas e falam mais.
+- [ ] Antes podcasts eram de umas duas horas.
+- [ ] Piada: Will é tão legal que as pessoas ficam mais.
+- [ ] Na época de Anderson, queriam ir embora cedo.
+- [ ] Quatro horas é muito para assistir sentado.
+- [ ] A audiência da VTurb não assiste olhando fixo para a tela.
+- [ ] Assiste fazendo coisas, como lavar louça.
+- [ ] Levaria uma semana para assistir ao podcast inteiro.
+- [ ] Assistem poucas horas por dia.
+- [ ] Assistem em velocidade um e meio.
+- [ ] Pulam partes.
+- [ ] Usam capítulos.
+- [ ] Escolhem a parte que querem.
+- [ ] Dá para extrair muito.
+- [ ] Não entraram muito na história pessoal.
+- [ ] Houve conteúdo técnico e financeiro.
+- [ ] Houve cultura de prosperidade em massa.
+- [ ] Houve lei da atração.
+- [ ] Houve quando surfar ondas, ser surfista.
+- [ ] Houve se vale saber copy ou não.
+- [ ] O apresentador gosta de podcast assim: falar do que tem curiosidade.
+- [ ] O podcast é expressão da curiosidade dele.
+- [ ] Se é interessante para ele, fala; se não, não.
+- [ ] É chamado de expressão artística.
+- [ ] Há licença poética para dizer o que quiser.
+- [ ] Ele pensa em como fazer conteúdo para as pessoas.
+- [ ] Mas aposta que o que ele quer saber, o público também quer.
+- [ ] Até aqui funciona.
+- [ ] Pretende continuar assim.
+- [ ] É um papel que não dá para delegar.
+- [ ] É bem incopiável.
+- [ ] Envolve custo de oportunidade.
+- [ ] Anderson foi trazido do estúdio antigo para o novo.
+- [ ] O novo estúdio é bem melhor, não só um pouco.
+- [ ] Gab ficou no estúdio antigo.
+- [ ] Gab faria o trabalho de Will lá.
+- [ ] Gab continua firme e é bom rapaz.
+- [ ] Gab é muito bom em Rainbow Six e Counter-Strike.
+- [ ] Piada de que Gab pesa vinte e cinco quilos.
+- [ ] Gab ouviu muitos multimilionários falando.
+- [ ] Toda semana entrava um figurão.
+- [ ] O apresentador tentou trazer Gab para o mercado.
+- [ ] Gab não quer.
+- [ ] Ele tem vontade de trazer pessoas para dentro.
+- [ ] Mas não força mais ninguém.
+- [ ] Se quer, ótimo, vamos.
+- [ ] Se não quer, tudo bem, viva sua vida.
+
+## 16. Desejo não se força: Samuel, primos, Barba e Schwartz
+
+- [ ] Há primos que não querem ganhar dinheiro.
+- [ ] Querem fazer suas coisas, jogar videogame, jogar League.
+- [ ] Samuel é citado algumas vezes.
+- [ ] Nathan já ouviu falar de Samuel.
+- [ ] Samuel estudou copy.
+- [ ] É descrito como cara maluco, sempre aprontando algo.
+- [ ] Estudou copy e virou copywriter de anúncios.
+- [ ] Fez coisas e ganhou dinheiro.
+- [ ] Agora roda low ticket.
+- [ ] Quer ter a própria operação.
+- [ ] Diz que queimou todo o caixa.
+- [ ] Quer prestar serviços de novo.
+- [ ] Se alguém quiser contratar Samuel, ele está nesse modo.
+- [ ] Ele quer ganhar dinheiro.
+- [ ] Ajudar dez pessoas e uma dar certo já vale.
+- [ ] Essa pessoa levanta a família.
+- [ ] Você impacta a vida dela.
+- [ ] Isso faria um Brasil melhor.
+- [ ] O apresentador diz que tenta.
+- [ ] Cada um faz o que quer.
+- [ ] Antes ele insistia: faz isso, você tem que fazer aquilo.
+- [ ] Depois passou a pensar que é como comprar.
+- [ ] Algumas pessoas não querem.
+- [ ] Se a pessoa quer comprar, dá para direcionar o desejo para o seu produto.
+- [ ] Se o desejo não existe, acabou.
+- [ ] Cita-se Eugene Schwartz nessa lógica do desejo preexistente.
+- [ ] Algumas pessoas querem dinheiro; outras não.
+- [ ] Quem prefere viver sua vida, tudo bem.
+- [ ] Essa pessoa pode ser muito mais feliz que você.
+- [ ] Conta-se história de cafeteria com Fernandinho.
+- [ ] Há um morador de rua conhecido como Barba.
+- [ ] Barba é ícone local.
+- [ ] Pedem ao editor imagem de barbudo estilo Náufrago, filme do Wilson.
+- [ ] Barba contou a Fernandinho que é morador de rua.
+- [ ] A família dele seria razoavelmente bem de vida.
+- [ ] Ele recebe Bolsa Família.
+- [ ] Brinca-se que é bom receber, pois ajuda negócios locais.
+- [ ] Perguntaram por que ele não trabalha.
+- [ ] Ele disse que foi traído uma vez e não consegue mais trabalhar.
+- [ ] Tentou trabalhar uma vez e as pessoas ficavam no pé dele.
+- [ ] Fernandinho, dono da cafeteria, às vezes acha que Barba está certo.
+- [ ] Acha que “nós é que estamos errados”.
+- [ ] Isso é tratado como loucura e, ao mesmo tempo, reflexão.
+- [ ] Dando um passo atrás, ele tem razão em algumas coisas.
+- [ ] Pensar demais nisso poderia virar comunista, na piada.
+- [ ] Um se diz comunista reformado, comunista de direita.
+- [ ] Na escola, era comunista de verdade.
+- [ ] Outro também foi.
+- [ ] Hoje um se diz mais de esquerda que de direita.
+- [ ] Houve redação sobre Marx no ensino médio.
+- [ ] Mencionou-se O Manifesto Comunista.
+- [ ] O aluno disse o que precisava fazer.
+- [ ] A professora perguntou se tinha lido o livro.
+- [ ] Ele não tinha lido.
+- [ ] Isso é tratado como normal.
+- [ ] Analogia com cristianismo: a Bíblia rege vidas, mas muitos não leram.
+- [ ] Não há tempo; é muito grande.
+- [ ] Esse bloco é filosofia de vida e humor, não tática de funil.
+- [ ] A lição transferível é só: desejo não se implanta à força.
+
+## 17. Instagram, não vender mentoria e público de topo de funil
+
+- [ ] Pergunta-se o Instagram de Nathan.
+- [ ] Ele muda sempre.
+- [ ] No momento citado: @nathanfuchss2.
+- [ ] Muda porque às vezes precisa rodar anúncios da Elida e troca para o dela.
+- [ ] Ele não usa muito Instagram.
+- [ ] Tem conta, mas não é canal ativo dele.
+- [ ] Pergunta-se se vende mentoria.
+- [ ] Não vende.
+- [ ] Não vende nada pessoalmente.
+- [ ] Os produtos são pela Elida.
+- [ ] Eles não focam muito no fundo do funil.
+- [ ] Grande parte da audiência do podcast é meio e fundo de funil.
+- [ ] Às vezes nem é meio/fundo; é alguém que acha que é.
+- [ ] Existe narrativa de quem aprende um pouco de direct response.
+- [ ] Essa pessoa acha que é especialista de meio/fundo.
+- [ ] Começa a falar mal de marketing de topo de funil.
+- [ ] Isso é considerado loucura.
+- [ ] Ninguém tem os mesmos resultados que outro.
+- [ ] Basta olhar os grupos para ver a insanidade.
+- [ ] Eles não vendem muito para essa audiência.
+- [ ] A audiência deles é mais de topo.
+- [ ] Topo de funil de verdade.
+- [ ] Trazem muita gente que fez faculdade.
+- [ ] Gente procurando ganhar dinheiro extra online.
+- [ ] Público descrito: trinta e cinco anos ou mais.
+- [ ] Millennials e boomers.
+- [ ] Jovens também entram e às vezes decolam muito.
+- [ ] Tornam-se bem-sucedidos.
+- [ ] Sem mentoria à venda nesse momento.
+- [ ] Quem quiser dizer oi, pode procurar no Instagram.
+- [ ] Nathan diz não ter Instagram porque é viciado em Reels.
+- [ ] Há conta fake só para ver Reels, na brincadeira/ressalva.
+- [ ] Fica desinstalado.
+- [ ] Sem YouTube e sem Instagram no celular.
+- [ ] É viciante.
+- [ ] Sem TikTok.
+- [ ] Entra e, de repente, seis horas se foram.
+- [ ] Pior: Reels do Twitter/X, que ele acha ainda mais interessante.
+- [ ] Ele sempre teve preconceito contra o Twitter.
+- [ ] Acha o Twitter muito bom.
+- [ ] Considera a melhor rede social, de longe.
+- [ ] Há muita gente inteligente no Twitter.
+- [ ] O feed dele é só conversa direta e boa.
+- [ ] Gente inteligente está em todo lugar, pondera o outro.
+- [ ] Instagram seria cheio de memes e lixo.
+- [ ] TikTok também apodreceria o cérebro.
+- [ ] TikTok virou rede de compras.
+- [ ] Isso é considerado genial.
+- [ ] Repete-se o handle @nathanfuchss2.
+- [ ] É o handle por enquanto.
+- [ ] Buscar Nathan Fuchs encontra alguma coisa.
+- [ ] Há muitos Nathan Fuchs por aí.
+- [ ] Por enquanto, sem mentoria.
+- [ ] Isso pode mudar no futuro.
+- [ ] Se o dinheiro for bom, por que não?
+- [ ] Quem duvida é louco, na piada.
+- [ ] O Instagram apareceria na tela.
+
+## 18. Pergunta final: jantar com quem, vivo ou morto
+
+- [ ] Agradecem o tempo e a presença de Nathan.
+- [ ] Normalmente pedem uma mensagem para quem assiste em casa.
+- [ ] Desta vez, pergunta diferente.
+- [ ] A pergunta foi ideia de Will, descrito ironicamente como grande falador.
+- [ ] É pergunta mais filosófica.
+- [ ] Alguém vivo ou morto, da história.
+- [ ] Com quem gostaria de jantar ou almoçar?
+- [ ] Quem e por quê?
+- [ ] Nathan escolhe alguém vivo: seu professor de geografia.
+- [ ] Nome: Fernando dos Anjos.
+- [ ] Ele poderia realmente falar com ele.
+- [ ] Manda um salve para Fernando dos Anjos.
+- [ ] Gostaria muito de conversar com ele.
+- [ ] Professor muito inteligente.
+- [ ] Tinha visão.
+- [ ] Previu muita coisa.
+- [ ] Na escola, já falava da bolha de IA há uns dez anos.
+- [ ] A resposta surpreende o apresentador.
+- [ ] Ele não esperava “meu professor de geografia”.
+- [ ] Há outras pessoas possíveis.
+- [ ] Steve Jobs é citado como possibilidade óbvia.
+- [ ] Nathan quer ver como a vida do professor se desenrolou.
+- [ ] Grande parte do que fez na vida veio das aulas dele na escola.
+- [ ] Isso é considerado maluco e bonito.
+- [ ] Deve ser um grande professor.
+- [ ] Ainda dá aula hoje.
+- [ ] Repete-se o nome Fernando dos Anjos.
+- [ ] Apelido citado: Bigodão.
+- [ ] Mandam abraço para Fernando dos Anjos, o famoso Bigodão.
+- [ ] É tocar vidas.
+- [ ] Fernando é incrível.
+- [ ] Outros nomes clássicos: Jesus e Senna.
+- [ ] Nathan não os mencionou por serem escolhas clássicas demais.
+- [ ] Pensando fora da caixa, fica com o professor.
+- [ ] A escolha é elogiada como incrível e legal.
+
+## 19. Encerramento do podcast e chamadas finais
+
+- [ ] Agradecem novamente o tempo de Nathan.
+- [ ] Pedem para compartilhar com alguém, se puder ajudar.
+- [ ] Pedem like e inscrição.
+- [ ] Assim o podcast cresce.
+- [ ] Piada recorrente: se o podcast crescer, finalmente poderão demitir Anderson.
+- [ ] Anderson estaria louco para ser demitido, na brincadeira invertida.
+- [ ] Pedem para usar VTurb.
+- [ ] Talvez um dia apareça algo.
+- [ ] Brinca-se que não há como surgir rival competitivo da VTurb.
+- [ ] Rival com experiência melhor seria impossível.
+- [ ] É difícil competir.
+- [ ] Há longa história de mercado.
+- [ ] Há muitas barreiras competitivas.
+- [ ] Mercado grande torna a briga dura.
+- [ ] Não morder a mão que alimenta.
+- [ ] VTurb é negócio matador/killer.
+- [ ] O apresentador relativiza: não é tão bom assim, mas ele gosta.
+- [ ] Diz que explicaria depois.
+- [ ] Perguntam se venderia uma participação na VTurb agora.
+- [ ] Se pagar bem, sim.
+- [ ] Pagando bem, tudo se conversa.
+- [ ] Seria caro.
+- [ ] Provavelmente Nathan não pode pagar.
+- [ ] Agradecem a todos que assistiram.
+- [ ] Pedem like e compartilhamento.
+- [ ] Repetem o Instagram @nathanfuchss2 na tela.
+- [ ] Há também o podcast da Elida, já gravado.
+- [ ] Ele apareceria na tela.
+- [ ] Nathan trabalha com Elida e é marido dela.
+- [ ] Ele cuida dos bastidores.
+- [ ] Encerram desejando cuidado a todos.
+- [ ] Próximo episódio na terça seguinte, às dezessete horas.
+- [ ] Agradecem por assistir a mais um episódio de Scaling Secrets.
+- [ ] Pedem like no episódio.
+- [ ] Pedem inscrição no canal da VTurb.
+- [ ] Assim novos episódios chegam à caixa de entrada.
+- [ ] Isso é importante para eles.
+- [ ] Prometem trazer os melhores convidados para compartilhar conteúdo.
+- [ ] Deixam dois outros episódios de Scaling Secrets na tela.
+- [ ] Convidam a clicar e assistir.
+- [ ] Valeria muito a pena.
+- [ ] Despedida final: cuidem-se, até a próxima.
+
+## 20. Síntese operacional sem perder as ressalvas
+
+- [ ] Não separar comunicação se o ganho de conversão é mínimo.
+- [ ] Alimentar a frente com o máximo de clientes novos.
+- [ ] Empurrar cliente novo para grupo único de WhatsApp via API.
+- [ ] Rodar webinar diário gravado como peça que não morre para quem chega.
+- [ ] Aceitar que, para o indivíduo, três exposições podem converter e quatro podem gerar reembolso.
+- [ ] Ter suporte pronto para reter sem descontar a mentoria.
+- [ ] Descontar upsell na retenção quando necessário, por exemplo de seiscentos para quatrocentos ou trezentos.
+- [ ] Espalhar touchpoints, testando canal a canal.
+- [ ] SMS: bom para Jeiel, fraco no teste deles, reteste planejado.
+- [ ] Hammer Ads: ideia de Rodrigo Krueger, elogiada, não executada por Nathan e Elida.
+- [ ] Anúncio direto para webinar frio: acreditam que funciona, nunca testaram.
+- [ ] Custo de oportunidade real: dez criativos novos para VSL podem escalar mais fácil.
+- [ ] Não desmontar máquina industrial por um ou dois por cento.
+- [ ] Priorizar estrutura Perfect Webinar: três segredos e pitch final.
+- [ ] Ofertas antecipadas cheias de depoimentos.
+- [ ] Promessa de copiar produtos e receber algo pronto/validado.
+- [ ] Webinar como passo dois, narrativamente colado na frente.
+- [ ] Margem e ticket saudável permitem imperfeição operacional.
+- [ ] Software de backend precisa ser essencial ou muito importante e sexy.
+- [ ] Melhor encaixe: dentro do curso, com aula própria e guarda baixa.
+- [ ] Evitar venda casada; mostrar aceleração sem obrigatoriedade.
+- [ ] Fazer o aluno avançar ao segundo módulo com pontos estilo Duolingo.
+- [ ] Não esperar software perfeito; básico, sexy e usável uma vez já monetiza.
+- [ ] Modelo Smart Fit: recorrência mesmo com uso baixo, melhorando depois.
+- [ ] Lançar Frankenstein aceitável, ouvir comunidade, reconstruir experiência.
+- [ ] Cuidar de compliance para não derrubar a operação.
+- [ ] Complementar com parceiros e afiliados de alta margem e baixo custo.
+- [ ] Tripé: frente diversificada, software recorrente, webinar lucrativo.
+- [ ] Divisão aproximada relatada: sessenta por cento webinar, trinta software, dez direct response.
+- [ ] Sem frente, não há webinar; VSL, criativo, CPA, AOV e ticket seguem centrais.
+- [ ] Soltar CPA na frente pode ser racional se o backend paga.
+- [ ] Leilão de anúncios premia investimento e escala; teto prático não foi encontrado por eles.
+- [ ] Montanha é Facebook especializado; colchão é backend que sustenta queda.
+- [ ] Empresa feita para fluxo de caixa, não para venda; imagem da Elida não é vendável facilmente.
+- [ ] Público é topo de funil real, trinta e cinco ou mais, buscando renda extra online.
+- [ ] Sem mentoria à venda naquele momento; produtos são pela Elida.
+- [ ] Desejo não se força; direciona-se desejo existente, na linha de Schwartz.
+- [ ] Falar em voz alta organiza pensamento e revela lacunas e próximos testes.
+- [ ] Pendências assumidas: Hammer Ads, anúncio direto ao webinar, reteste de SMS.
+- [ ] Procrastinação reconhecida não deve ser reescrita como estratégia.
+- [ ] Autoridade de Rodrigo e do vídeo de quinze minutos não substitui teste próprio.
