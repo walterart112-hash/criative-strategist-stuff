@@ -22,6 +22,7 @@ Classificação de repetição aprovada 12/12: HOT = 2, SUPER HOT = 3–5, ULTRA
 - Gatilho outlier/comentário: 03-Conteudo/ANALISE-OUTLIERS-LIMPEZA, conteudo-do-dia do dia, % palavra-chave vs fora, HOT/SUPER/ULTRA com contagem bruta
 - Gatilho público parecido swipe: micro-crencas-memoria-escala (5 pré-requisitos), copywriting-canalizar-desejo (desejo preexistente)
 - Gatilho oferta nova: skills-60-ofertas, oferta-100m (mercado dor aguda)
+- Gatilho anúncio escalando/keyword: keyword-ads-scaling (50 keywords 6 categorias, Ad Library/GetHookd, 90+ dias, mesmo ângulo marcas independentes = HOT, landing/oferta)
 
 ### Pabe — Swipe file
 - Sempre: ontologia/crenca-gancho, engenharia-reversa-crencas, micro-crencas-dtc, iceberg-advertorial
@@ -56,10 +57,12 @@ Classificação de repetição aprovada 12/12: HOT = 2, SUPER HOT = 3–5, ULTRA
 - Sempre: ontologia/pesquisa-hot, ontologia/oferta-vsl-funil, micro-crencas-dtc diagnóstico, modo-compra, leads-100m
 - Gatilho escala/leilão: escala-1mm-dia-infoprodutos, escala-infoproduto-1-expert, funil-inevitavel-vsl (matemática gargalo)
 - Gatilho criativo vencedor: copywriting-canalizar-desejo, micro-crencas-memoria-escala
+- Gatilho anúncio escalando/keyword: keyword-ads-scaling (dias ativos 90+, ângulo repetido, landing metade do produto)
 
 ### Meca — Minerador de Low
 - Sempre: ontologia/pesquisa-hot, ontologia/oferta-vsl-funil, skills-60-ofertas, low_ticket_audience_research, modo-compra, oferta-100m
 - Gatilho infoproduto/escala: escala-1mm-dia-infoprodutos, escala-infoproduto-1-expert, funil-inevitavel-vsl, leads-100m, vaca-roxa
+- Gatilho minerar produto/ângulo escalando: keyword-ads-scaling (keyword search > product search, 50 keywords, exemplo limpeza 50 com links)
 
 ### Jean — Designer
 - Sempre: ontologia/criacao-universo, marcas-universo, marcas-fundamentos, marcas-prova, vaca-roxa
@@ -77,3 +80,4 @@ Classificação de repetição aprovada 12/12: HOT = 2, SUPER HOT = 3–5, ULTRA
 - Marca: marcas-* (7), cofre-de-insights
 - Conteúdo/vídeo: ontologia/conteudo-video, model_winning_reels_and_write_dtc_copy, editor-ninja, 03-Conteudo/conteudo-do-dia
 - Entrega/web app: web-app-seguro-vercel (Vercel, entitlement, webhook, secrets, rate limit, headers, deploy/rollback)
+- Ads escalando/keyword: keyword-ads-scaling (Peter/Meca/Luus; 50 keywords 6 categorias, Ad Library/GetHookd winning-optimized, 90+ dias, mesmo ângulo = HOT, landing/oferta)

@@ -22,3 +22,4 @@ Cópia integral de cada SKILL.md, sem resumo. Fonte viva: ~/workspace/custom-ski
 - [[skills/skills-60-ofertas]] — `04-Copy/skills/skills-60-ofertas.md` — origem `~/workspace/custom-skills/skills-60-ofertas/SKILL.md`
 - [[skills/tomada-decisao-gancho]] — `04-Copy/skills/tomada-decisao-gancho.md` — origem `~/workspace/custom-skills/tomada-decisao-gancho/SKILL.md`
 - [[skills/web-app-seguro-vercel]] — `04-Copy/skills/web-app-seguro-vercel.md` — origem `~/workspace/custom-skills/web-app-seguro-vercel/SKILL.md`
+- [[skills/keyword-ads-scaling]] — `04-Copy/skills/keyword-ads-scaling.md` + `04-Copy/skills/keyword-ads-scaling/referencias/exemplo-limpeza-50.md` — origem `~/workspace/custom-skills/keyword-ads-scaling/SKILL.md`
