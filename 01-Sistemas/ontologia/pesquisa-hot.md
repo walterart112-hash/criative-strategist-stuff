@@ -26,7 +26,7 @@ Fontes: `03-Conteudo/ANALISE-OUTLIERS-LIMPEZA.md`, `03-Conteudo/conteudo-do-dia/
 - **[SUPER HOT 3]** Ceticismo "é IA/fake" 12/12: Tom Anderson, Grace Phillips, Donna Miller.
 - **[SUPER HOT 3]** Dúvida real de uso 12/12: Tom Anderson, Mary Yoder, Malik.
 - **[SUPER HOT 3–5]** Emoção overwhelmed/behind/reset/catch-up em títulos YT/FB.
-- **[HOT 2]** Parede/marca de mão (Cida IG 4,97x + FB 4,80x crosspost = 1 canal, sinal pelo dado repetido em plataformas; amostra PAREDE 93,9% IG, 88,9% FB).
+- **[1 canal — ainda não HOT]** Parede/marca de mão (Cida IG 4,97x + FB 4,80x crosspost = 1 canal independente; captura forte, amostra PAREDE 93,9% IG, 88,9% FB — vira HOT só com 2º canal/dado independente).
 - **[HOT 2]** Ralo/filtro como dor nomeada; atalho comprável; manutenção 15 min.
 
 Melhor 12/12: @tomandersoncleans 467 mil ≈9,25x; James Brown 5,47x; Donna Miller 4,23x; Grace Phillips 3,65x MOLD; Malik 3,29x stove. Fronteira não confirmada: @lydia_fisher_cleaning 193 mil.
