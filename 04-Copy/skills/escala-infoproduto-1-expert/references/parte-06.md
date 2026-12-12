@@ -1,0 +1,1137 @@
+# Parte 06 — Extração integral (linhas 4101–4897)
+
+> Fonte: transcrição do podcast, trecho final aproximado de 04:02:56 a 04:50:51.
+> Forma: checklist em pt-BR, com palavras próprias.
+> Regra de leitura: preservar números, nomes, ressalvas, dúvidas, contradições e limites ditos.
+> Não transformar hipótese, piada ou crença pessoal em fato comprovado.
+> Quando os falantes corrigem um número ou admitem não lembrar, as duas versões ficam registradas.
+
+## 1. Transição: custo do front-end e entrada no back-end
+
+- [ ] O trecho começa no meio de uma frase sobre custo.
+- [ ] Esse custo representaria cerca de 50% da receita.
+- [ ] Por isso, ele é descrito como um dos maiores custos da operação.
+- [ ] O custo citado é o de vender o produto front-end.
+- [ ] Depois do front-end, a conversa muda para o back-end.
+- [ ] Na parte da oferta, já tinha sido mencionado um bônus.
+- [ ] Esse bônus é um ingresso para a pessoa participar de uma aula.
+- [ ] O entrevistador supõe que dentro dessa aula existe um pitch.
+- [ ] Nesse desenho, a aula funcionaria como um webinar.
+- [ ] A pergunta é dirigida a quem já tem uma VSL rodando.
+- [ ] Também a quem já está escalando essa VSL.
+- [ ] O objetivo dessa pessoa seria maximizar o lucro.
+- [ ] Como vender, então, o produto back-end que foi criado?
+- [ ] Seria por webinar?
+- [ ] Seria por outro funil?
+- [ ] Como esse back-end deveria ser desenhado?
+- [ ] O pedido é explorar essa parte do negócio a partir daí.
+
+## 2. As duas vias principais: webinar e time de vendas
+
+- [ ] Existem algumas formas de vender o back-end.
+- [ ] As duas principais seriam o webinar e o time de vendas.
+- [ ] O webinar é apontado como a principal delas.
+- [ ] Um time de vendas também é considerado bom.
+- [ ] Outras vias existem.
+- [ ] Dá para fazer lançamentos meteóricos.
+- [ ] Dá para levar essa base para dentro de um lançamento.
+- [ ] Dá para fazer “um monte de coisas”.
+- [ ] Mesmo assim, para o convidado, a melhor via é o webinar.
+- [ ] O entrevistador pergunta por que justamente essas duas são as principais.
+- [ ] Para quem vem de lançamentos, o movimento natural seria fazer um lançamento.
+- [ ] O que o webinar e o time de vendas têm de diferente?
+- [ ] E por que o webinar, especificamente?
+- [ ] Resposta: o webinar é mais fácil do que um lançamento.
+- [ ] O convidado diz ter rodado inúmeros testes A/B sobre isso.
+- [ ] Convidar alunos do front-end para um lançamento que já aconteceria é pior.
+- [ ] Ou, no máximo, é muito parecido com o webinar.
+- [ ] Criar um lançamento novo para esses alunos também não supera o webinar.
+- [ ] Convidar para uma aula feita para alunos vence o lançamento que já existia.
+- [ ] Um lançamento só para alunos é, na prática, o próprio webinar.
+- [ ] A diferença é ser uma aula só, em vez de três aulas.
+- [ ] Conclusão dele: o webinar é, honestamente, o melhor que existe para isso.
+
+## 3. Preço da ascensão e cashback do que já foi pago
+
+- [ ] O webinar é descrito como o melhor funil de ascensão deles.
+- [ ] Nele, vende-se um produto de R$ 1.000.
+- [ ] O preço cheio desse produto é R$ 1.500.
+- [ ] Como o aluno já pagou R$ 300 no front-end, ele recebe R$ 500 de desconto.
+- [ ] Com esse desconto, o valor cai para R$ 1.000.
+- [ ] Se ele também pagou o upsell, soma-se o cashback do upsell.
+- [ ] É nesse funil que a maioria sobe para o programa principal.
+- [ ] O entrevistador interrompe para recuperar uma dúvida anterior.
+- [ ] A dúvida é justamente sobre esse mecanismo de cashback.
+- [ ] Como isso é administrado na prática?
+- [ ] Seria algo como “entre com seu e-mail e ganhe o desconto”?
+- [ ] Que tecnologia gera esses descontos automáticos?
+- [ ] Como funciona?
+
+## 4. Como o cashback é entregue na prática
+
+- [ ] A resposta é que o processo é bem simples.
+- [ ] O próprio convidado chama o método de meio arcaico.
+- [ ] Provavelmente existe um jeito mais fácil.
+- [ ] Mas o jeito atual funciona.
+- [ ] O pitch é feito dentro da aula, no webinar.
+- [ ] O preço apresentado é o cheio: R$ 1.000, na fala dele nesse momento.
+- [ ] Antes de abrir as inscrições, eles avisam os alunos do upsell.
+- [ ] O aviso é para ficar de olho no WhatsApp.
+- [ ] Eles receberão uma mensagem privada com o link de cashback.
+- [ ] Esse link devolve, em desconto, o que já foi pago.
+- [ ] Esse aviso é dito explicitamente durante a aula.
+- [ ] Operacionalmente, eles cruzam dois conjuntos de dados.
+- [ ] Um é o de todos que estão no grupo do lançamento/webinar.
+- [ ] O outro é o de quem comprou o upsell.
+- [ ] Assim identificam quem está no grupo e comprou o upsell.
+- [ ] Essas pessoas estão participando do webinar.
+- [ ] No momento do pitch, enviam a mensagem pela API oficial para todos eles.
+- [ ] A mensagem diz, em essência: “seu cashback está aqui”.
+- [ ] A pessoa está assistindo ao webinar.
+- [ ] A mensagem de WhatsApp aparece bem quando falam do cashback.
+- [ ] Cerca de 5% erram e compram pelo preço cheio, na primeira estimativa.
+- [ ] Nesse caso, eles simplesmente reembolsam o upsell.
+- [ ] Assim a conta fecha, porque o reembolso equivale ao cashback.
+- [ ] Não vira um problema.
+- [ ] O entrevistador acha isso maluco e pergunta o motivo.
+- [ ] Seria só empolgação?
+- [ ] O convidado corrige a própria estimativa.
+- [ ] Ele foi generoso ao dizer 5%.
+- [ ] Na verdade, seria mais perto de 20%.
+- [ ] O entrevistador chama isso de bizarro.
+- [ ] Registra que entendeu.
+- [ ] E retoma: o webinar vence o lançamento.
+- [ ] É melhor levar os alunos para a aula-webinar.
+- [ ] Pede então mais detalhes de como esse webinar funciona.
+
+## 5. Convidar imediatamente depois da compra do front-end
+
+- [ ] O entrevistador diz já ter percebido algumas coisas sobre webinars.
+- [ ] A primeira é considerada superimportante.
+- [ ] Assim que alguém entra no front-end, deve receber o convite.
+- [ ] Quanto mais se espera para convidar para a aula, pior.
+- [ ] A taxa de presença cai.
+- [ ] A conversão também cai.
+- [ ] Há um detalhe prático importante nessa automação.
+- [ ] Ao montar a automação da API oficial do WhatsApp, é preciso um timer.
+- [ ] O convite automático após a compra do front-end deve esperar 20 minutos.
+- [ ] Vinte minutos é a duração da VSL do upsell.
+- [ ] Assim, a pessoa não recebe o convite do webinar durante o upsell.
+- [ ] Isso evita que ela saia do vídeo do upsell por causa da mensagem.
+- [ ] É um cuidado necessário.
+- [ ] Se o upsell dura 20 minutos, enviar aos 25 minutos, por segurança.
+- [ ] Feito isso, a pessoa recebe a mensagem pela API oficial do WhatsApp.
+- [ ] A mensagem dá boas-vindas ao produto.
+- [ ] Diz que ali está o ingresso para a tal aula.
+- [ ] Reforça que ela ganhou um ingresso gratuito para a aula.
+- [ ] Apresenta a promessa do que será obtido nela.
+- [ ] Pede o clique logo abaixo para se inscrever.
+
+## 6. Métricas do convite e fluxo todo no WhatsApp
+
+- [ ] Na primeira mensagem, o CTR é de 78%.
+- [ ] Arredondando para baixo: três quartos das pessoas.
+- [ ] Três quartos clicam para entrar e saber mais.
+- [ ] Existe um pequeno fluxo de mensagens depois do clique.
+- [ ] Esse fluxo mostra a data do próximo webinar.
+- [ ] Eles rodam webinar toda semana.
+- [ ] O fluxo traz a data do próximo webinar.
+- [ ] Traz também o que a pessoa vai aprender, em tópicos.
+- [ ] A explicação é descrita como superdidática.
+- [ ] Na quarta mensagem, vai o link para entrar no grupo de alunos.
+- [ ] O grupo é montado como grupo de lançamento.
+- [ ] Tem a data do lançamento/webinar e o nome do evento.
+- [ ] Então a pessoa entra no grupo.
+- [ ] 88% de quem clicou na primeira mensagem clica para entrar no grupo.
+- [ ] Na prática, basicamente todo mundo que clicou segue até o grupo.
+- [ ] O entrevistador confirma o entendimento.
+- [ ] Envia-se a API oficial com botão no WhatsApp para entrar no grupo.
+- [ ] Ele pergunta se a primeira mensagem já é a do grupo.
+- [ ] Não é.
+- [ ] A primeira mensagem é para clicar e saber mais.
+- [ ] Depois descrevem o evento.
+- [ ] Na quarta mensagem, convidam para o grupo.
+- [ ] Não há landing page nesse caminho.
+- [ ] É tudo pelo WhatsApp.
+- [ ] Inclusive a explicação do evento.
+- [ ] Depois, o grupo.
+- [ ] Em seguida há um follow-up do tipo “você conseguiu entrar?”.
+- [ ] Se entrou, a orientação é marcar no calendário e guardar o horário.
+- [ ] Se não entrou, a pessoa é direcionada ao suporte.
+- [ ] O suporte verifica por que ela não conseguiu entrar.
+- [ ] Mas, normalmente, as pessoas conseguem.
+- [ ] A taxa citada nesse momento é de 98%.
+- [ ] Atenção: 88% e 98% aparecem em falas diferentes do mesmo fluxo.
+- [ ] As duas cifras ficam registradas, sem forçar uma reconciliação.
+- [ ] O número do grupo é considerado muito relevante.
+- [ ] Três quartos clicam na primeira mensagem.
+- [ ] Depois, quase todo mundo entra no grupo.
+
+## 7. Agenda: segunda e quinta, às 20h
+
+- [ ] Depois de levar as pessoas ao grupo, vem a pergunta: o que fazer?
+- [ ] No dia anterior ao webinar começa a sequência de aquecimento.
+- [ ] O webinar roda duas vezes por semana.
+- [ ] Os dias são segunda-feira e quinta-feira.
+- [ ] O horário é às 20h.
+- [ ] Quem entra na terça, na quarta ou na quinta até as 19h vai para a quinta.
+- [ ] Essa pessoa recebe automaticamente a mensagem do webinar de quinta.
+- [ ] Quem entra na quinta depois desse webinar vai para a segunda.
+- [ ] O mesmo vale para quem entra de sexta até segunda.
+- [ ] O trabalho operacional é basicamente trocar a data na automação da API.
+- [ ] E criar um novo grupo com a nova data.
+- [ ] Isso é descrito como super-fácil.
+- [ ] As mensagens já estão prontas.
+- [ ] São sempre as mesmas.
+- [ ] Isso funciona porque os alunos são sempre novos.
+- [ ] Um dia antes, enviam uma mensagem de boas-vindas ao grupo/evento.
+- [ ] Avisam que é amanhã.
+- [ ] No dia da aula, constroem a antecipação.
+- [ ] As mensagens dizem que é hoje.
+- [ ] Dizem quantas horas faltam.
+- [ ] Dizem que falta uma hora.
+- [ ] Perguntam onde a pessoa está.
+- [ ] Nesse ponto é dito que o carrinho fica aberto por um dia.
+- [ ] O detalhamento exato da janela do carrinho vem mais adiante.
+
+## 8. Quem entra tarde e recuperação de quem ficou fora do grupo
+
+- [ ] O entrevistador pergunta se as mensagens dependem do tempo até o webinar.
+- [ ] Se faltam três dias, avisam que o webinar é em três dias?
+- [ ] Se a pessoa entra no dia do webinar, ela não recebe as mensagens anteriores.
+- [ ] Recebe só as mensagens daquele dia.
+- [ ] Se entra faltando uma hora, recebe só a mensagem de uma hora.
+- [ ] Isso é confirmado.
+- [ ] Ela só estará no grupo por aquela hora.
+- [ ] Não voltará para ver o restante das mensagens antigas.
+- [ ] É por isso que essas mensagens ficam nos grupos.
+- [ ] Além disso, existe um follow-up ativo.
+- [ ] Ele mira quem não entrou automaticamente no grupo.
+- [ ] Cerca de 30% não entram no grupo.
+- [ ] Cerca de 25% não abrem a primeira mensagem.
+- [ ] Logo, aproximadamente 30% ficam fora do grupo.
+- [ ] Para esses 30%, cruzam a lista de alunos com a lista do grupo.
+- [ ] Identificam quem ainda não entrou no grupo naquela semana.
+- [ ] Enviam mais um convite para essas pessoas.
+- [ ] O envio é pela API oficial.
+- [ ] Na verdade, são dois convites adicionais.
+- [ ] Um no dia anterior.
+- [ ] Outro no próprio dia.
+- [ ] Também enviam um lembrete no dia, pela API oficial.
+- [ ] São as mesmas mensagens do grupo.
+- [ ] Assim, existem dois canais alcançando a pessoa.
+- [ ] Um é o grupo.
+- [ ] O outro é a API oficial.
+- [ ] São só esses dois canais.
+
+## 9. Presença ao vivo: 45% a 55% do grupo
+
+- [ ] A métrica seguinte é a de presença.
+- [ ] Metade das pessoas do grupo entra ao vivo.
+- [ ] A faixa citada é de 45% a 55%, dependendo do dia.
+- [ ] Segunda-feira traz mais gente.
+- [ ] O motivo disso é desconhecido para eles.
+- [ ] A presença gira em torno dessa porcentagem do grupo.
+- [ ] Depois vêm as métricas da aula em si.
+
+## 10. Estrutura da aula em três momentos
+
+- [ ] A aula é dividida em três momentos.
+- [ ] É a mesma lógica da VSL, o que é tratado como coincidência.
+- [ ] O primeiro momento é a aula propriamente dita.
+- [ ] Ela dura cerca de uma hora, ou uma hora e quinze.
+- [ ] É uma hora a 1h15 de conteúdo.
+- [ ] O conteúdo é muito prático.
+- [ ] Isso é considerado realmente importante.
+- [ ] É conteúdo mão na massa, de arregaçar as mangas.
+- [ ] A métrica acompanhada na aula é a retenção.
+- [ ] A retenção é a métrica de sucesso de uma boa aula.
+- [ ] Ela é medida a partir do pico de alunos ao vivo.
+- [ ] Exemplo: pico de 1.500 pessoas ao vivo.
+- [ ] Para simplificar, usa-se o exemplo de 1.000 pessoas no pico.
+- [ ] Mede-se do pico até a introdução do pitch.
+- [ ] Ou seja, até começar a apresentar o programa principal.
+- [ ] A pergunta é: que porcentagem caiu nesse intervalo?
+- [ ] Quando começaram os webinars, perdiam de 25% a 30%.
+- [ ] Hoje, eles dominam a aula.
+- [ ] O domínio veio de observar onde as pessoas saíam.
+- [ ] E de ler as perguntas no chat.
+- [ ] Muitas perguntas sobre um tema indicavam tema difícil demais.
+- [ ] Tema difícil demais fazia as pessoas saírem.
+- [ ] Hoje a queda é de 5%.
+- [ ] Com 1.000 no pico, chegam cerca de 950 ao pitch.
+- [ ] Algo como 930, variando.
+- [ ] A faixa fica entre 90% e 95% de retenção até o pitch.
+- [ ] O pitch dura cerca de 15 minutos.
+- [ ] Depois do pitch, há uma sessão de perguntas e respostas de uma hora.
+- [ ] Quem conduz o Q&A é o convidado, não o expert.
+- [ ] Isso dá um descanso ao expert.
+- [ ] E traz um rosto novo para a tela.
+- [ ] Isso é considerado interessante.
+- [ ] A audiência já viu o expert por cerca de 1h30.
+- [ ] Então o convidado entra.
+- [ ] Ele responde às perguntas principais e mais frequentes.
+- [ ] Exemplos de dúvidas recorrentes são listados.
+- [ ] Qual é a diferença entre o front-end e este produto?
+- [ ] E entre o upsell e este produto?
+- [ ] Quem comprou o front-end tem desconto neste produto?
+- [ ] E quanto ao upsell, há desconto?
+- [ ] Também entram as dúvidas mais universais.
+- [ ] “Não tenho tempo.”
+- [ ] “Tenho tal idade.”
+- [ ] “Sou de tal lugar.”
+- [ ] É ali que quebram essas objeções.
+- [ ] “Tem garantia?”
+- [ ] “Posso pagar no cartão?”
+- [ ] Ele esclarece todas as dúvidas.
+- [ ] Gasta uma hora nisso.
+- [ ] Essa hora é considerada muito importante.
+- [ ] Essa é, basicamente, a estrutura completa.
+
+## 11. Conversão do webinar
+
+- [ ] A conversão é medida sobre o pico de alunos.
+- [ ] Não é medida sobre quem restou no pitch.
+- [ ] É sobre o pico.
+- [ ] A conversão fica entre 20% e 25% do pico.
+- [ ] Isso para um ticket de R$ 1.000.
+- [ ] É considerado bastante alto.
+- [ ] Como aproximadamente metade dos alunos entra ao vivo, um pouco menos da metade, a conversão geral fica entre 10% e 12%.
+- [ ] Essa conversão geral é sobre o total de alunos.
+- [ ] O entrevistador reage: é bem bom.
+- [ ] O convidado confirma e segue para a janela de venda.
+
+## 12. Janela do carrinho: da meia-noite às cerca de 26 horas
+
+- [ ] Na aula, dizem que a condição vale só até a meia-noite.
+- [ ] Frequentemente há casos de gente tentando pagar à noite.
+- [ ] O banco estranha a transação e bloqueia ou dificulta.
+- [ ] Por isso, criaram o hábito de deixar aberto até o dia seguinte.
+- [ ] Deixam aberto o dia inteiro seguinte.
+- [ ] Tecnicamente, o carrinho fica aberto por cerca de 26 horas.
+- [ ] Ele abre tarde da noite, por volta das 21h30.
+- [ ] Fecha à meia-noite do dia seguinte.
+- [ ] Fica aberto por aproximadamente 26 horas e meia.
+- [ ] Depois o carrinho fecha.
+- [ ] E é isso, para aquela turma.
+- [ ] Atenção: antes foi dito “carrinho aberto por um dia”.
+- [ ] O detalhamento posterior é o das 26 a 26,5 horas.
+
+## 13. Reaproveitar a audiência em webinars de outros temas
+
+- [ ] Vem então um insight considerado muito bom.
+- [ ] Quem assistiu a essa aula, chamada de aula um, tema um, não precisa ficar abandonado.
+- [ ] Dá para convidar essas pessoas para webinars de outros temas de que gostem.
+- [ ] É o que eles vêm fazendo.
+- [ ] A mesma pessoa já entrou em dois ou três webinars diferentes.
+- [ ] No fim, vende-se a mesma coisa, na primeira formulação.
+- [ ] O entrevistador pondera: pode ser o mesmo produto ou outro.
+- [ ] Na verdade, ele sugere outro produto.
+- [ ] A experiência deles é que as pessoas continuam entrando.
+- [ ] Mas, com o mesmo pitch, elas saem na hora do pitch.
+- [ ] E quase não convertem.
+- [ ] Por isso, um produto diferente é melhor.
+- [ ] Pode ser até o upsell de novo.
+- [ ] Dá para trabalhar com isso.
+- [ ] O convidado registra que entendeu.
+- [ ] O tempo de tela acumulado dessa pessoa é descrito como absurdo.
+- [ ] Com esse tempo de tela, conseguiriam vender o que quisessem para ela.
+- [ ] Isso está funcionando muito bem.
+- [ ] O time de vendas também entra nesse desenho.
+- [ ] O time recupera quem assistiu ao webinar e não comprou.
+- [ ] Também recupera quem está no grupo e não comprou.
+- [ ] Basicamente, é isso.
+
+## 14. Webinar gravado em vez de ao vivo
+
+- [ ] O entrevistador pergunta por que rodam webinars “ao vivo” e não gravados.
+- [ ] A correção vem na hora: eles são pré-gravados.
+- [ ] O webinar atual é pré-gravado.
+- [ ] Quando o convidado diz que “entra” no Q&A, é a gravação dele que roda.
+- [ ] Antes, era ao vivo.
+- [ ] Era ao vivo até pouco tempo atrás.
+- [ ] Por que mudaram?
+- [ ] Dependendo de como se faz, o gravado converte até melhor.
+- [ ] E com muito menos esforço.
+- [ ] O entrevistador concorda: sem dúvida, muito menos esforço.
+- [ ] Quando faziam ao vivo, mesmo sendo uma ascensão que não dependia daquilo para a operação ser lucrativa, ainda havia uma ansiedade.
+- [ ] Contexto de rentabilidade dado nesse momento.
+- [ ] Somando front-end e upsells, costumam fechar o mês com ROI em torno de 3 nessa escala.
+- [ ] Front-end e upsells sozinhos dão ROI em torno de 2 a 2,2.
+- [ ] Com o webinar, sobe para 3.
+- [ ] Front-end e upsells já são bem lucrativos.
+- [ ] Mas o webinar é importante.
+- [ ] Mesmo ao vivo, sem precisar daquilo para lucrar, havia tensão.
+- [ ] Duas mil pessoas apareciam.
+- [ ] A pessoa ficava pensando: “nossa, 2.000 pessoas”.
+- [ ] Alguém podia mandar algo no chat.
+- [ ] A internet podia cair.
+- [ ] O expert podia estar num dia ruim.
+- [ ] Ele começou a rodar gravado quando o expert precisou viajar.
+- [ ] A viagem era de duas semanas.
+- [ ] Ele pensou que perderia duas semanas de ascensão.
+- [ ] Pegou a gravação do webinar ao vivo e rodou como replay.
+- [ ] Converteu tão bem quanto o ao vivo.
+
+## 15. A experiência do entrevistador com webinars ao vivo
+
+- [ ] O entrevistador conta que fez muitos webinars ao vivo.
+- [ ] Era para vender o produto que o convidado comprou dele.
+- [ ] O convidado pergunta se eram ao vivo mesmo, pois não sabia.
+- [ ] Eram ao vivo.
+- [ ] As pessoas não acreditam.
+- [ ] A regra dele: se diz que é ao vivo, é ao vivo.
+- [ ] Se diz que não é, não é.
+- [ ] Exemplo dado: este podcast não é ao vivo.
+- [ ] É gravado.
+- [ ] E editado.
+- [ ] As besteiras que falaram, o público não faz ideia.
+- [ ] Ele brinca com Will, que está atrás das câmeras.
+- [ ] Especialmente o Will.
+- [ ] Nos webinars dele, tudo era ao vivo.
+- [ ] Ele entrava ao vivo e falava um monte de coisas.
+- [ ] Cumprimentava todo mundo e improvisava.
+- [ ] Todo dia alguém dizia que aquilo não era ao vivo de verdade.
+- [ ] Ele respondia que era, e mostrava.
+- [ ] A pessoa insistia que era impossível.
+- [ ] Ele fez isso toda quinta-feira.
+- [ ] Por uns cinco meses, pelo que lembra.
+- [ ] Toda quinta, João entrava.
+- [ ] Ficou claro para ele que a energia que colocava no webinar impactava totalmente a conversão.
+- [ ] Ele não lembra a conversão exata.
+- [ ] Acha que era algo como 10%.
+- [ ] Media contra os inscritos, ou algo assim.
+- [ ] Ou contra o número de pessoas que apareceram.
+- [ ] Não lembra direito, e isso fica registrado como incerteza.
+- [ ] Alguns dias ele estava “pegando fogo” e vendia muito.
+- [ ] Outros dias, não.
+- [ ] Por que ele começou a fazer ao vivo?
+- [ ] Para ler o chat.
+- [ ] Depois baixar o chat com as coisas que disse.
+- [ ] E assim mudar o conteúdo facilmente.
+- [ ] Adicionar mais slides na apresentação seguinte.
+- [ ] E matar as objeções que apareciam.
+- [ ] Isso é algo que Russell Brunson recomenda fazer, segundo ele.
+- [ ] Por isso ele fez assim.
+- [ ] Mas é muito trabalho.
+- [ ] Honestamente, é intenso.
+- [ ] É complicado.
+
+## 16. Frequência das mensagens: martelar é necessário
+
+- [ ] O entrevistador volta ao fluxo de mensagens.
+- [ ] Há mensagens para convidar a pessoa ao webinar.
+- [ ] Há o envio pela API oficial do WhatsApp.
+- [ ] Há um monte de lembretes para levar a pessoa ao webinar.
+- [ ] Depois há as recuperações.
+- [ ] Recuperação para quem ainda não foi ao webinar, para que vá.
+- [ ] Recuperação para quem foi, para que compre.
+- [ ] Pelo que entendeu, essas mensagens são enviadas em frequência bem alta.
+- [ ] “O webinar é hoje”, “faltam tantas horas”, “falta uma hora”.
+- [ ] É martelar, incomodar a pessoa, para levá-la ao webinar.
+- [ ] Esse fluxo de mensagens é considerado importante.
+- [ ] Se fosse uma mensagem só, do tipo “o webinar é hoje”, o desempenho seria pior.
+- [ ] Seria pior do que com esse monte de mensagens.
+- [ ] Ele pede mais detalhes dessas mensagens.
+- [ ] Ou onde o convidado aprendeu isso.
+- [ ] Quer que quem assiste entenda a importância dessa comunicação de lembrete.
+- [ ] Às vezes a gente acha que está incomodando.
+- [ ] Mas é necessário dar esse empurrãozinho na pessoa.
+- [ ] Sempre achamos: “eu disse aquilo e a pessoa entendeu”.
+- [ ] Não, as pessoas não entendem.
+- [ ] Exemplo: Lucas dizia no webinar que um link de cashback chegaria no WhatsApp.
+- [ ] Mesmo assim, a pessoa compra pelo link bem na frente dela.
+- [ ] As pessoas não entendem, é bizarro.
+- [ ] A pessoa pode não estar prestando atenção.
+- [ ] A pessoa funciona como um filtro.
+- [ ] Você manda a mensagem.
+- [ ] Ela precisa ver o que você disse.
+- [ ] Precisa entender.
+- [ ] Só então consegue agir.
+- [ ] Essa parte da comunicação é difícil.
+- [ ] Há muita fricção nela.
+- [ ] Ele pede mais detalhes sobre o volume dessas mensagens.
+- [ ] A hipótese dele é que isso vem do Lançamento Meteórico.
+- [ ] Lá, estão sempre martelando mensagens.
+- [ ] Ele não sabe quem criou isso.
+- [ ] Não sabe se é um curso.
+- [ ] Sabe que ficou famoso no mercado digital.
+- [ ] Quem criou, parabéns, fez algo legal.
+- [ ] Pede então mais sobre a frequência das mensagens.
+- [ ] Depois perguntará sobre a aula em si.
+
+## 17. Cadência exata das mensagens e ausência de e-mail
+
+- [ ] Sobre as mensagens, aprenderam com lançamentos, o padrão.
+- [ ] No dia anterior são duas mensagens.
+- [ ] Uma de boas-vindas.
+- [ ] Outra avisando que é amanhã à noite.
+- [ ] A de boas-vindas sai de manhã.
+- [ ] No dia do webinar, a sequência é maior.
+- [ ] “É hoje”, pela manhã.
+- [ ] “Faltam quatro horas”.
+- [ ] “Falta uma hora”.
+- [ ] “Faltam 15 minutos”.
+- [ ] “Estamos ao vivo agora”.
+- [ ] Depois as mensagens de “onde você está?”.
+- [ ] São uma, duas, três mensagens de “onde você está?”.
+- [ ] O entrevistador se surpreende: três mensagens assim?
+- [ ] Sim, três.
+- [ ] Cada uma com cinco a sete minutos de intervalo.
+- [ ] Isso termina por volta das 20h20.
+- [ ] Por volta das 21h30, o carrinho abre.
+- [ ] No dia seguinte, enviam cerca de sete mensagens de venda.
+- [ ] De manhã, anunciam que prorrogaram o carrinho.
+- [ ] O carrinho deveria ter fechado no dia anterior.
+- [ ] O restante é basicamente depoimentos.
+- [ ] Quebra de objeções.
+- [ ] E encaminhamento para o time de vendas, entre outras coisas.
+- [ ] Tudo pelo WhatsApp?
+- [ ] Tudo no WhatsApp, pelo grupo e também pela API oficial.
+- [ ] Não há e-mail?
+- [ ] Não, nenhuma plataforma de e-mail.
+- [ ] O entrevistador se espanta.
+- [ ] Acha isso maluco.
+- [ ] Pergunta-se se e-mail funciona ou não.
+- [ ] Muita gente diz que não funciona.
+- [ ] A explicação do convidado é o volume enorme da operação.
+- [ ] Só o front-end tem 150.000 alunos.
+- [ ] A taxa de abertura da API oficial é tão alta que as aberturas extras do e-mail não compensariam nesse volume.
+- [ ] Pelo menos, é o que ele acha.
+- [ ] Ele não imagina alguém checando e-mail e não WhatsApp.
+- [ ] Não sabe ao certo.
+- [ ] Ele mesmo não usa e-mail.
+- [ ] O entrevistador também não usa.
+- [ ] Mas as pessoas são realmente malucas, então não dá para saber.
+- [ ] Como é um sistema que só precisa ser montado uma vez, o entrevistador acha que vale testar.
+- [ ] Pode funcionar muito bem.
+- [ ] Fica registrado como sugestão não testada nessa operação.
+
+## 18. Psicologia da aula versus psicologia da VSL
+
+- [ ] O entrevistador muda para a aula em si.
+- [ ] A aula dura de uma hora a 1h15.
+- [ ] Precisa ter conteúdo prático.
+- [ ] Na VSL, ele entende a estrutura já conversada.
+- [ ] Há uma lead.
+- [ ] Depois fala-se de um problema.
+- [ ] Depois, do que fazer para resolver esse problema.
+- [ ] Depois mostra-se o produto que resolve o problema.
+- [ ] Tudo faz sentido.
+- [ ] Nessa aula, porém, ele não enxerga de imediato o sentido da venda.
+- [ ] Não enxerga a parte psicológica.
+- [ ] Ele conta como fazia o webinar dele, aquele que o convidado comprou.
+- [ ] Começava com uma lead.
+- [ ] “Vou te ensinar isso e aquilo.”
+- [ ] “Haverá três formas de fazer tal coisa.”
+- [ ] Depois dizia o que a pessoa precisava fazer.
+- [ ] Por exemplo: rodar testes A/B.
+- [ ] E como fazer isso, passo a passo.
+- [ ] No fim, dizia: “entenderam? É assim que se faz”.
+- [ ] Mas aquilo era só um pouco do que ele podia ensinar.
+- [ ] Havia muito mais que ele poderia ensinar.
+- [ ] Então perguntava se podia fazer uma oferta.
+- [ ] “Vocês me permitem?”
+- [ ] Pedia permissão.
+- [ ] De onde ele tirou isso?
+- [ ] Do livro Perfect Webinar, na primeira lembrança.
+- [ ] Na verdade, Perfect Webinar é a fórmula.
+- [ ] Há o livro Expert Secrets.
+- [ ] Expert Secrets, de Russell Brunson, aparece na tela.
+- [ ] Há também One To Many, livro de Jason Fladlien, também na tela.
+- [ ] Jason Fladlien é descrito como o maior nome de webinars.
+- [ ] Curiosamente, o entrevistador gravou um podcast sobre webinars com Jason Fladlien na VTurb.
+- [ ] Esse podcast aparecerá na tela para o público.
+- [ ] O convidado não sabia disso.
+- [ ] Jason já foi rapper.
+- [ ] O entrevistador também já fez rap.
+- [ ] Têm isso em comum.
+- [ ] Atualmente, Jason está rodando o webinar de Iman Gadzhi.
+- [ ] Jason é descrito como um cara muito legal.
+- [ ] Voltando ao método do entrevistador: a lógica do pitch era entregar o que a pessoa queria.
+- [ ] E dizer: “quer muito mais do que isso? Posso te dar também”.
+- [ ] Então fazia a oferta que o convidado comprou.
+- [ ] Com toda a ancoragem e o empilhamento de valor.
+- [ ] Isso é parecido com o fechamento da VSL deles.
+- [ ] A dúvida permanece.
+- [ ] Nessa aula de uma hora a 1h15, com conteúdo prático, como funciona a persuasão?
+- [ ] Como estruturar um webinar assim para quem assiste de casa?
+- [ ] Parece diferente de uma VSL.
+- [ ] Na VSL não há esse conteúdo prático.
+- [ ] As pessoas podem ficar confusas.
+- [ ] Que dica dar para criar esse conteúdo?
+- [ ] Não o conteúdo em si, mas o webinar, a mensagem de venda.
+- [ ] Para que seja persuasivo.
+- [ ] E destrave o back-end.
+
+## 19. A aula é literalmente uma aula; a venda é semeada no fim
+
+- [ ] O convidado responde com uma ressalva bem-humorada.
+- [ ] Ele não sabe se está fazendo errado.
+- [ ] Mas o deles é literalmente uma aula.
+- [ ] O entrevistador rebate: não há como ele estar fazendo errado.
+- [ ] Se há algo que ele não está fazendo errado, é isso.
+- [ ] Porque está gerando muito dinheiro.
+- [ ] É totalmente uma aula.
+- [ ] Não contam a história do expert durante a aula.
+- [ ] Não há depoimentos durante a aula.
+- [ ] Não há promessas durante a aula.
+- [ ] É uma aula.
+- [ ] Provavelmente é por isso que a retenção é tão alta.
+- [ ] O ponto-chave está no finalzinho.
+- [ ] Cerca de 10 minutos antes de a aula acabar e o pitch começar, o conteúdo fica um pouco mais denso.
+- [ ] Ali começam muitas semeaduras do produto.
+- [ ] Falam bastante do produto já nessa fase.
+- [ ] Apresentam algo um pouco mais difícil.
+- [ ] Algo um pouco mais complexo.
+- [ ] E dizem para relaxar.
+- [ ] Dentro do back-end, aquilo será entregue pronto para usar.
+- [ ] Dentro do back-end, haverá suporte para fazer junto.
+- [ ] Dentro do back-end, há uma imersão sobre aquilo.
+- [ ] Dentro do back-end, há aulas ao vivo para construir aquilo junto.
+- [ ] Eles antecipam o produto nos últimos 15 minutos.
+- [ ] É quando a aula fica um pouco mais complexa.
+- [ ] Atenção aos dois números ditos: cerca de 10 minutos e últimos 15 minutos.
+- [ ] Isso ajuda de duas formas.
+- [ ] Melhora a conversão depois.
+- [ ] Porque as pessoas já sabem o que é o produto.
+- [ ] E melhora a retenção.
+- [ ] Antes, sem dizer isso, as pessoas saíam.
+- [ ] Agora dizem: “relaxa, logo mostro como faremos isso juntos”.
+- [ ] Então as pessoas ficam.
+- [ ] Mesmo sem acompanhar tão bem aquela parte.
+- [ ] Funciona porque, por uma hora, elas entendem tudo.
+- [ ] É conteúdo bem básico nessa primeira hora.
+- [ ] Nos últimos 15 minutos, fica mais complicado.
+- [ ] Elas se perdem um pouco.
+- [ ] E pensam: “ok, mas espera, ele vai me ajudar logo”.
+- [ ] Isso abre a porta para vender o produto principal depois.
+
+## 20. Transição para o pitch: dois acordos no chat
+
+- [ ] Como fazem a transição da aula para o pitch?
+- [ ] É parecido com o que o entrevistador descreveu.
+- [ ] Fazem dois acordos com a audiência.
+- [ ] Pedem resposta no chat duas vezes.
+- [ ] Primeiro acordo: perguntam se valeu o tempo até ali.
+- [ ] Reconhecem que a aula é gratuita.
+- [ ] Mas perguntam se valeu o tempo e se estão gostando da aula.
+- [ ] O chat explode de “sim, sim, sim”.
+- [ ] A partir daí, ninguém pode reclamar que ele só quer vender algo.
+- [ ] E realmente não reclamam.
+- [ ] O segundo acordo é considerado muito importante.
+- [ ] Ele vem antes da sessão de perguntas e respostas.
+- [ ] As pessoas adoram o Q&A.
+- [ ] E vem antes de enviar o material montado durante a aula.
+- [ ] Esse material é algo que elas querem muito também.
+- [ ] Ele já avisa que isso virá.
+- [ ] Assim, as pessoas ficam.
+- [ ] Então diz que pediram muito para ele apresentar o programa.
+- [ ] Pergunta se pode mostrar um programa mais completo.
+- [ ] “Posso?”
+- [ ] Elas respondem “sim, sim, por favor, por favor”.
+- [ ] Isso é chamado de permissão para vender.
+- [ ] É o mesmo que o entrevistador fazia.
+- [ ] A partir daí, a pessoa não pode reclamar.
+- [ ] Ela viu o chat encher de “sim”.
+- [ ] Então ela aceita assistir ao pitch.
+- [ ] E eles começam o pitch.
+- [ ] O pitch é basicamente apresentar tudo que há dentro do programa principal.
+- [ ] Os bônus.
+- [ ] A ancoragem.
+- [ ] As garantias.
+- [ ] É parecido com a VSL.
+- [ ] Fecham no final.
+- [ ] Venda feita, botão liberado.
+- [ ] Então o convidado entra.
+- [ ] Ele faz um repitch bem rápido, com mais energia.
+- [ ] Como escreve a copy, tem a grande ideia do produto mais fresca na cabeça.
+- [ ] Sabe como o produto foi construído.
+- [ ] Sabe como funciona.
+- [ ] Consegue explicar de forma muito clara.
+- [ ] O repitch dura cerca de cinco minutos.
+- [ ] Depois ele responde perguntas sem parar.
+
+## 21. Q&A repetitivo e longo: não sair primeiro
+
+- [ ] As perguntas mais comuns são repetidas muitas vezes no Q&A.
+- [ ] Diferença entre um produto e outro.
+- [ ] Se há cashback.
+- [ ] Ele repete essas respostas umas seis vezes durante o Q&A.
+- [ ] Tem que ser assim.
+- [ ] Talvez até mais.
+- [ ] É uma loucura, segundo ele.
+- [ ] Quando fazia ao vivo, as pessoas escreviam no chat que sentiam pena dele.
+- [ ] Ele já tinha respondido a mesma coisa pelo menos 15 vezes.
+- [ ] Respondia, e vinha uma pergunta idêntica.
+- [ ] Então precisa ser repetitivo mesmo.
+- [ ] É como uma VSL: quanto mais tempo ficam, melhor.
+- [ ] O Q&A deles é de uma hora.
+- [ ] Mas, quando ele termina, ainda há umas 400 pessoas ao vivo.
+- [ ] Então ele adiciona mais uma sessão de uma hora.
+- [ ] Passa cerca de duas horas no Q&A.
+- [ ] O raciocínio é econômico.
+- [ ] Ele grava uma vez.
+- [ ] Se saírem duas vendas extras do webinar, são R$ 2.000 a mais por webinar.
+- [ ] Isso já ajuda.
+- [ ] Com certeza ajuda.
+- [ ] Jason Fladlien diz que, enquanto houver gente ali, continua-se o pitch.
+- [ ] Não dá para ser o primeiro a sair.
+- [ ] O entrevistador concorda.
+- [ ] Diz que vai refazer o webinar dele quando chegar em casa.
+- [ ] Mais uma inserção no próprio processo.
+- [ ] Brinca: fazer umas sete horas, para cansar a audiência.
+- [ ] Em algum momento, elas acabam saindo.
+- [ ] Ninguém assiste para sempre.
+- [ ] No webinar dele, quem cansava primeiro era ele.
+- [ ] Ele cansava mais rápido que a audiência, sem dúvida.
+- [ ] Era bizarro.
+
+## 22. A psicologia resumida pelo entrevistador
+
+- [ ] O entrevistador diz ter entendido a psicologia da mensagem de venda.
+- [ ] Trazem as pessoas e dão uma aula.
+- [ ] Na aula, mostram autoridade séria.
+- [ ] As pessoas confiam ainda mais.
+- [ ] A confiança sobe.
+- [ ] Elas pensam: “quero mais”.
+- [ ] No finalzinho, começam coisas mais complexas.
+- [ ] Isso cria dúvida na cabeça delas.
+- [ ] Junto vem a semeadura.
+- [ ] “Há esta coisa extra, mas eu te ajudo.”
+- [ ] “Há outra coisa extra, eu te ajudo.”
+- [ ] Depois pedem permissão para vender.
+- [ ] E fazem o pitch.
+- [ ] Psicologicamente, tudo faz sentido.
+- [ ] É bem legal.
+
+## 23. A fórmula é replicável para mentorados e outros nichos?
+
+- [ ] Isso é o que ele faz para si e para os experts dele.
+- [ ] Ele tem muitos mentorados.
+- [ ] A fórmula que passa para eles executarem é exatamente a mesma?
+- [ ] Esse desenho de webinar é replicável?
+- [ ] Ele diz aos mentorados para fazer uma aula?
+- [ ] No fim, falar coisas mais complexas e semear o que será resolvido?
+- [ ] Pedir permissão para vender?
+- [ ] Prometer responder perguntas e enviar o material?
+- [ ] Essa promessa seria o motivo de a pessoa aguentar o pitch.
+- [ ] Seria uma forma de reter a pessoa durante o pitch.
+- [ ] Depois fazer o pitch, e pronto?
+- [ ] Ele já viu essa mesma formulazinha funcionar para outras pessoas?
+- [ ] Ou depende de cada pessoa e de cada aluno?
+- [ ] Cada um usaria fórmulas próprias, específicas do negócio e do nicho?
+- [ ] VSLs parecem muito parecidas entre si para o entrevistador.
+- [ ] Lead, mecanismo do problema e assim por diante.
+- [ ] Webinars podem ser feitos de muitos jeitos.
+- [ ] Ele descreveu um jeito; o convidado descreveu outro.
+- [ ] Psicologicamente, talvez seja a mesma coisa.
+- [ ] Mas a comunicação muda muito.
+- [ ] Muda como fazem os pitches e o restante.
+- [ ] Então, webinars para outros nichos: é a mesma coisa ou diferente?
+- [ ] O que ele vê?
+- [ ] Resposta: é a mesma coisa.
+- [ ] A estrutura é a mesma.
+- [ ] Só o conteúdo muda conforme o nicho.
+- [ ] Outro caminho seria um webinar com mais copy e menos conteúdo.
+- [ ] Falando mais da história e dos resultados, por exemplo.
+- [ ] Ele não foi por esse caminho.
+- [ ] Porque já faz muito disso na VSL.
+- [ ] Foi de conteúdo realmente prático.
+- [ ] Converteu muito bem logo de cara.
+- [ ] Ele nunca viu um webinar com métricas melhores.
+- [ ] Pelo menos entre os que conheceu.
+- [ ] Então ficou com esse formato.
+- [ ] Nunca testou história, depoimentos e esse caminho.
+- [ ] Faz de forma muito prática.
+- [ ] Mas quem quiser testar, pode.
+- [ ] Esse formato está validado.
+- [ ] O entrevistador acha legal.
+
+## 24. Escolher o tema da aula
+
+- [ ] Nesse formato, o pitch do produto back-end não está necessariamente conectado à tese do webinar.
+- [ ] Obviamente há conexão, pois falam daquele assunto.
+- [ ] Mas não é 100% conectado ao argumento de marketing do webinar.
+- [ ] Dá para ter temas diferentes de webinar levando ao mesmo produto.
+- [ ] Há alguma dica para escolher esse tema?
+- [ ] A dica é para quem assiste e tem um infoproduto.
+- [ ] Para criar essa aula.
+- [ ] Pelo entendimento do entrevistador, quanto mais valor a aula gera, melhor.
+- [ ] Não exatamente valor.
+- [ ] Mais a sensação do cliente de “nossa, estou aprendendo”.
+- [ ] “Nossa, esse cara é incrível.”
+- [ ] Isso não significa mais conteúdo.
+- [ ] Jogar conteúdo demais pode gerar outra sensação.
+- [ ] A pessoa acha o expert um monstro.
+- [ ] Mas sente que não está aprendendo nada.
+- [ ] É complexo demais.
+- [ ] O papel da aula seria elevar a autoridade do expert.
+- [ ] E mostrar ao cliente que ele consegue aprender mais.
+- [ ] A escolha do tema parece uma variável muito importante.
+- [ ] Tão importante quanto o mecanismo único na VSL.
+- [ ] Que dica dar para escolher o tema da aula, com tantos nichos?
+- [ ] Há o pessoal do crochê.
+- [ ] O pessoal de lava-carro.
+- [ ] E assim por diante.
+- [ ] O que ele diz sobre isso?
+
+## 25. Dois caminhos: Docs prático ou demonstração visual
+
+- [ ] Ele acha que há dois caminhos.
+- [ ] Se o nicho é mais teórico, um caminho funciona.
+- [ ] Nichos mais teóricos: vendas e empreendedorismo, por exemplo.
+- [ ] Renda extra, ele acha que não entra tanto nisso.
+- [ ] Organização financeira entra nessa linha.
+- [ ] Coisas desse tipo.
+- [ ] Nesses casos, a aula funciona bem no Google Docs.
+- [ ] É assim que eles fazem nesses casos.
+- [ ] Vai escrevendo enquanto ensina.
+- [ ] Ensina a aula de forma muito prática e fácil de acompanhar.
+- [ ] De forma bem direta.
+- [ ] Ele nem usa slides nesses casos.
+- [ ] Em nichos com algo mais visual, fazem uma aula mais visual.
+- [ ] Exemplo: crochê.
+- [ ] A diferença de presença entre uma aula teórica e didática e uma em que mostram as peças é brutal.
+- [ ] A aula que mostra as peças traz muito mais gente.
+- [ ] Ele viu o mesmo em confeitaria.
+- [ ] E em emagrecimento.
+- [ ] Em emagrecimento, é muito melhor montar uma dieta de verdade.
+- [ ] Ter coisas físicas.
+- [ ] Ou mostrar um treino real.
+- [ ] Do que abrir um Docs e falar, por exemplo, de periodização de treino.
+- [ ] É um teste, mas há esses dois caminhos.
+- [ ] Ou demonstração superprática, mão na massa.
+- [ ] Ou um Docs, fazendo ao vivo de forma muito prática.
+- [ ] O entrevistador acha interessante e muito bom.
+- [ ] O elemento de demonstração parece superlegal.
+- [ ] Faz total sentido.
+- [ ] Vale também para VSL.
+- [ ] Sem dúvida.
+- [ ] No nicho de confeitaria, foi brutal.
+- [ ] Ele viu isso na prática.
+- [ ] Os leads não passavam de 45% no primeiro minuto.
+- [ ] Colocaram o material de forma prática.
+- [ ] E subiu para 75%.
+- [ ] Atenção: esse número é de retenção de lead no primeiro minuto, no contexto de VSL/material prático.
+- [ ] O entrevistador acha muito bom.
+
+## 26. Fim das perguntas e agradecimento
+
+- [ ] O entrevistador diz que, bizarramente, curiosamente, incrivelmente, ficou sem perguntas.
+- [ ] Agradece o tempo do convidado no podcast.
+- [ ] Agradece a generosidade de compartilhar esse conteúdo.
+- [ ] Ele sabe que paga um monte de coisas para o convidado.
+- [ ] Hotel, almoço e outras coisas.
+- [ ] Mas a realidade é que o convidado é a estrela ali.
+- [ ] Sem ele, e sem os convidados em geral, como continuaria inventando coisas da própria cabeça?
+- [ ] Poderia inventar.
+- [ ] Mas seria tudo uma grande besteira.
+- [ ] Agradece muito pelo tempo.
+- [ ] Pergunta qual é o Instagram dele de novo.
+- [ ] É @lucasramos1_.
+- [ ] Não é o melhor nome de usuário.
+- [ ] Ele demorou para criar uma conta.
+- [ ] Quer pegar só “Lucas Ramos” puro.
+- [ ] Se já estiver ocupado, paciência.
+- [ ] Por enquanto, é @lucasramos1_.
+- [ ] Pegar “João Campos” vai ser difícil para o entrevistador.
+- [ ] João Campos é o prefeito do Recife.
+- [ ] É complicado conseguir esse Instagram.
+- [ ] O Instagram do convidado aparecerá na tela.
+- [ ] @lucasramos1_.
+- [ ] O podcast anterior dele foi super bem.
+- [ ] O entrevistador gosta quando o convidado ajuda a educar a audiência da VTurb.
+- [ ] Isso acontece de duas formas.
+- [ ] A parte gratuita, que foi o que fizeram ali.
+- [ ] Foram mais de quatro horas conversando.
+- [ ] E a parte paga.
+- [ ] A parte paga não é com o entrevistador, é com o convidado.
+- [ ] Se ele tiver uma parte paga.
+- [ ] No caso dele, o entrevistador sabe que ele pelo menos tinha mentoria.
+- [ ] Hoje, acha que ainda tem mentorias.
+- [ ] É verdade?
+
+## 27. Mentoria: 3% da receita, feita mais para ajudar
+
+- [ ] Sim, ele ainda tem mentorias.
+- [ ] Como essas mentorias funcionam?
+- [ ] Quem pode se candidatar?
+- [ ] Como se candidatar?
+- [ ] Ele pode fazer um pequeno pitch de si mesmo?
+- [ ] Isso ajudaria o entrevistador a reduzir o churn da audiência da VTurb.
+- [ ] O convidado lembra uma conversa anterior.
+- [ ] O entrevistador tinha perguntado por que ele vende mentorias se já ganha tanto dinheiro.
+- [ ] É verdade que ele vende bem pouco de mentoria.
+- [ ] A receita de mentoria é só 3% da receita do projeto.
+- [ ] Ele faz mais para ajudar.
+- [ ] Pega vários nichos de que gosta.
+- [ ] Pega pessoas boas.
+- [ ] Praticamente todos os experts católicos estão na mentoria dele, segundo ele.
+- [ ] Faz mais para ajudar, de verdade.
+- [ ] Não tem muito um pitch.
+- [ ] Quem quiser pode chamar.
+- [ ] As pessoas têm ótimos resultados.
+- [ ] É bom.
+- [ ] Quem quiser, manda uma DM.
+- [ ] Ele mostra como funciona.
+- [ ] A mentoria é sobre uma parte específica ou sobre tudo o que conversaram?
+- [ ] É sobre tudo.
+- [ ] É o ecossistema inteiro.
+- [ ] Ele pegaria um expert que não sabe necessariamente o que está fazendo?
+- [ ] Ou que sabe um pouco?
+- [ ] E implementaria o sistema para ele?
+- [ ] Como funciona: ele implementa ou ajuda a implementar?
+- [ ] Ele ajuda a implementar.
+- [ ] Há a mentoria em grupo, que funciona muito bem.
+- [ ] E há a consultoria individual, para players maiores.
+- [ ] Há muita gente da Galaxy e da Hotmart.
+- [ ] Possivelmente os maiores estão na consultoria individual.
+- [ ] Eles constroem o funil inteiro.
+- [ ] A estrutura de tráfego.
+- [ ] A escada de produtos.
+- [ ] Constroem os criativos.
+- [ ] A VSL.
+- [ ] O upsell.
+- [ ] As ascensões.
+- [ ] Tudo isso.
+- [ ] O entrevistador acha legal.
+
+## 28. Recomendação final do entrevistador e prova social esperada
+
+- [ ] O Instagram do Lucas está na tela.
+- [ ] Quem quiser aprender com ele, vale a pena olhar.
+- [ ] Dá para aprender tudo o que conversaram sobre VSL e webinars.
+- [ ] Aplicar no próprio negócio.
+- [ ] Ganhar algum dinheiro.
+- [ ] Viver a vida dos sonhos.
+- [ ] Isso é muito legal.
+- [ ] Se não quiser, tudo bem também.
+- [ ] Há o treinamento gratuito que acabaram de fazer.
+- [ ] Há também o outro podcast do Lucas, que aparecerá na tela.
+- [ ] A pessoa pode pensar que não quer entrar.
+- [ ] Mesmo assim, deve usar esse conteúdo.
+- [ ] Fazer o primeiro dinheiro online.
+- [ ] O primeiro milhão, ou o segundo milhão.
+- [ ] Ganhar algum dinheiro, de qualquer forma.
+- [ ] Depois, eventualmente, virar cliente do Lucas.
+- [ ] Ou de outra pessoa.
+- [ ] Mas fazer alguma coisa, dar um jeito.
+- [ ] Senão, não vai conseguir realizar os sonhos.
+- [ ] Se a pessoa não desistir, há duas opções.
+- [ ] Ou ela morre.
+- [ ] Ou consegue o que quer, porque não desistiu.
+- [ ] É mais provável conseguir o que quer do que morrer.
+- [ ] A menos que haja algum caso especial, que ele não conhece.
+- [ ] Agradece de novo ao Lucas pelo tempo.
+- [ ] O Instagram do Lucas aparecerá na tela mais uma vez.
+- [ ] O entrevistador ficou muito feliz com uma notícia.
+- [ ] A de que o pessoal da Galaxy está fazendo consultoria com o Lucas.
+- [ ] Porque, eventualmente, eles virarão clientes dele também.
+- [ ] O convidado concorda.
+- [ ] Se o pessoal da Galaxy começar a virar cliente da VTurb, os iniciantes verão o que estão fazendo.
+- [ ] Vão querer copiar.
+- [ ] Porque pensarão: se alguém tão grande está fazendo isso, eu deveria fazer também.
+- [ ] Isso é uma ótima notícia.
+- [ ] Ele está ainda mais animado.
+- [ ] Coisas boas vêm aí para a VTurb.
+- [ ] O convidado responde: da sua boca para os ouvidos de Deus.
+- [ ] Pede ajuda para pagar as contas.
+- [ ] Para continuar fazendo o que fazem ali.
+- [ ] Inclusive pagar o Will.
+- [ ] O Will já estava enchendo, dizendo que o tempo do podcast acabou.
+- [ ] O entrevistador brinca para ele relaxar.
+- [ ] Diz que está só brincando.
+- [ ] Que ele é um cara legal.
+
+## 29. Mensagem final: religião como centro da vida
+
+- [ ] Para encerrar o podcast, o convidado deixará uma mensagem.
+- [ ] A mensagem é para a audiência da VTurb.
+- [ ] Na vez anterior, ele também deixou uma mensagem.
+- [ ] É o mesmo esquema.
+- [ ] Olhar para a câmera dele.
+- [ ] Dizer algo que ache legal.
+- [ ] Reforçar alguma coisa, se quiser.
+- [ ] Compartilhar um dos valores dele.
+- [ ] Qualquer coisa que ache interessante.
+- [ ] Usar o tempo como quiser.
+- [ ] Ele diz basicamente o que disse no podcast anterior.
+- [ ] O centro da vida dele é a religião.
+- [ ] Não parece, porque ele fala de marketing e quase não menciona religião.
+- [ ] Nem no Instagram dele.
+- [ ] Mas é a grande verdade.
+- [ ] É o que ele busca no trabalho e em tudo na vida.
+- [ ] É o principal valor dele, por assim dizer.
+- [ ] O sentido da vida está muito na moda hoje.
+- [ ] Sentido da vida, propósito, essas coisas.
+- [ ] Isso porque nos afastamos muito de Deus.
+- [ ] Essa é a verdade real, na visão dele.
+- [ ] Houve inúmeros movimentos anticatólicos em geral.
+- [ ] Música, filmes, mídia, escolas e universidades.
+- [ ] Fizeram uma campanha contra isso.
+- [ ] Ao estudar, entende-se que nem tudo é físico.
+- [ ] Nem tudo é material.
+- [ ] Há uma realidade metafísica que governa este mundo.
+- [ ] Não é ele quem diz isso.
+- [ ] Os gregos já sabiam disso, antes mesmo de Cristo.
+- [ ] Percebe-se que não dá para ser ateu, na conclusão dele.
+- [ ] Há realidades imateriais governando as coisas.
+- [ ] Exemplo: um triângulo precisa do teorema de Pitágoras para existir.
+- [ ] O teorema de Pitágoras sempre existiu e nunca deixará de existir.
+- [ ] Na transcrição, a frase seguinte sai como “realidade material”.
+- [ ] Pelo contexto do argumento, trata-se de realidade imaterial; o deslize fica registrado.
+- [ ] Há realidades desse tipo governando este mundo.
+- [ ] A grande realidade criadora de tudo é o próprio Deus.
+- [ ] A maioria das pessoas será agnóstica, na avaliação dele.
+- [ ] Acreditará em algo maior.
+- [ ] Talvez uma energia, uma força, um Deus.
+- [ ] A pergunta é qual Deus é esse.
+- [ ] O convite dele não é como apologista católico.
+- [ ] É como um garoto de 22 anos que descobriu isso também.
+- [ ] Graças a Deus e a alguns ótimos exemplos.
+- [ ] O convite é tentar entender sem preconceito.
+- [ ] Ele tinha um preconceito enorme.
+- [ ] Achava que igreja era para gente meio louca e crédula.
+- [ ] Gente que acreditava em qualquer coisa.
+- [ ] Ou pessoas intelectualmente inferiores.
+- [ ] Que precisavam acreditar em algo maior.
+- [ ] E não acreditavam em ciência, e assim por diante.
+- [ ] Depois ele viu que os maiores cientistas eram católicos.
+- [ ] Ou pelo menos cristãos.
+- [ ] As melhores pessoas que conheceu, com quem passou o tempo mais generoso e gentil, eram católicas.
+- [ ] Talvez a maior referência dele, sem dúvida, na internet, seja Italo Marsili.
+- [ ] Italo Marsili é católico.
+- [ ] Ele é o motivo da conversão do convidado.
+- [ ] A conversão aconteceu durante uma live que Italo fez no dia em que o pai dele faleceu.
+- [ ] Há um comentário nessa live que vale a pena ver.
+- [ ] Alguém diz não saber muito sobre catolicismo.
+- [ ] Não entender nada daquilo.
+- [ ] Mas, depois de assistir à live, vai pesquisar.
+- [ ] Porque aquilo o tocou muito.
+- [ ] Pelo jeito como Italo lidou com a situação.
+- [ ] Pela força que mostrou.
+- [ ] Pela esperança que tinha.
+- [ ] Basicamente, o convite é olhar para isso e aprender mais.
+- [ ] Ele não está dizendo que é melhor que ninguém.
+- [ ] É só um garoto de 22 anos que teve a sorte de ser exposto a isso.
+- [ ] Graças a Deus.
+- [ ] E encontrou a verdade.
+- [ ] Entendendo que há algo superior, anterior a Cristo, resta saber qual religião é a verdadeira.
+- [ ] Temos muita sorte, uma providência talvez, de ter nascido no Brasil.
+- [ ] Um país majoritariamente católico.
+- [ ] Fomos expostos à religião verdadeira desde crianças, na visão dele.
+- [ ] Ela está bem na frente de todos.
+- [ ] Olhando a história do país, ele foi fundado e moldado pela Igreja Católica.
+- [ ] Ele não compra os mitos bobos que espalham sobre a Igreja.
+- [ ] Há uma campanha enorme contra a Igreja.
+- [ ] Basta estudar a própria História.
+- [ ] É fato que Jesus existiu, segundo ele.
+- [ ] Eles já falaram disso uma vez.
+- [ ] Há inúmeros historiadores romanos da época que mostram isso.
+- [ ] Talvez o maior ateu, um estudioso bíblico ateu do século XX, tenha escrito sobre isso.
+- [ ] Ele esqueceu o nome agora.
+- [ ] Acha que é algo como “Bart”.
+- [ ] Esse autor escreveu um livro chamado, em inglês, “Did Jesus Exist?”.
+- [ ] Sobre se Jesus realmente existiu.
+- [ ] O autor é agnóstico.
+- [ ] No livro, diz que as evidências mostram que Jesus realmente existiu como pessoa.
+- [ ] Não que ele seja Deus, claro, pois o autor é agnóstico.
+- [ ] Mas que Jesus realmente existiu.
+
+## 30. Argumento da ressurreição, milagres e trilema de C. S. Lewis
+
+- [ ] Se Jesus existiu, há algumas possibilidades.
+- [ ] Se Jesus existiu e foi crucificado, há relatos disso.
+- [ ] Relatos de Josefo e de vários outros historiadores.
+- [ ] Dizem que ele foi realmente crucificado e sepultado.
+- [ ] E realmente ressuscitou no terceiro dia.
+- [ ] Ou ele saiu por conta própria.
+- [ ] Isso seria muito difícil, coberto de feridas e hematomas.
+- [ ] Ou os soldados romanos o soltaram.
+- [ ] Isso não seria plausível, pois seriam responsabilizados nominalmente.
+- [ ] Ou os apóstolos o tiraram de lá.
+- [ ] Isso seria ainda mais impossível.
+- [ ] Eles estavam cheios de medo e aterrorizados.
+- [ ] Trancados.
+- [ ] Não conseguiriam fazer isso sem os soldados verem.
+- [ ] É muito estranho sabermos que Jesus existiu.
+- [ ] Que morreu.
+- [ ] Que afirmou ser Deus.
+- [ ] E não há corpo, nenhum vestígio, nada.
+- [ ] Nunca foi encontrado.
+- [ ] É algo para pensar.
+- [ ] Somam-se inúmeros milagres conhecidos.
+- [ ] Milagres que existem até hoje.
+- [ ] Milagres eucarísticos.
+- [ ] Aparições marianas.
+- [ ] Somam-se 12 homens muito simples.
+- [ ] Eles construíram e fundaram, por ordem de Cristo, uma religião que venceu o Império Romano.
+- [ ] O grande império da época.
+- [ ] Mesmo com 300 anos de perseguição.
+- [ ] Imaginar uma aposta dessas: quem venceria, o Império ou 12 apóstolos?
+- [ ] Apóstolos que eram completos ninguéns.
+- [ ] Mas tinham a força do Espírito Santo.
+- [ ] Eles venceram e tornaram o Império Romano cristão.
+- [ ] Basicamente todo o Ocidente tem valores cristãos.
+- [ ] Basta comparar valores ocidentais com valores orientais para ver qual é melhor, na visão dele.
+- [ ] O chamado dele é estudar essas coisas.
+- [ ] Aprender mais sobre elas.
+- [ ] Porque é isso que dá sentido à vida.
+- [ ] Tudo passa.
+- [ ] Estão ali falando de dinheiro e negócios.
+- [ ] Mas a verdade é que a felicidade neste mundo é parcial e finita.
+- [ ] É muito triste envelhecer sem fé.
+- [ ] Fé é basicamente confiança em uma pessoa.
+- [ ] A pessoa que venceu a morte: Cristo.
+- [ ] Esse é o chamado dele.
+- [ ] Para fechar essa parte, ele gosta muito do trilema de C. S. Lewis.
+- [ ] C. S. Lewis escreveu As Crônicas de Nárnia.
+- [ ] Era anglicano, um cristão.
+- [ ] O que o converteu foi esse trilema.
+- [ ] Ou Cristo estava fora de si, louco.
+- [ ] Isso é difícil, porque ele disse coisas bonitas.
+- [ ] Amar os inimigos, por exemplo.
+- [ ] Parecia uma pessoa muito sã.
+- [ ] Ou ele era um mentiroso.
+- [ ] Ou ele era o próprio Deus.
+- [ ] Está na moda dizer que gosta de Jesus como grande sábio.
+- [ ] Que ele disse coisas interessantes, mas não era Deus.
+- [ ] “Não sou cristão, mas Jesus era um cara sábio.”
+- [ ] Ele rejeita essa saída.
+- [ ] Se ele mesmo dissesse no podcast que é o caminho, a verdade e a vida, que ninguém vem ao Pai senão por ele, que é a lei de Moisés e assim por diante, o chamariam de louco.
+- [ ] Porque ele não é Deus.
+- [ ] Mas Cristo era, na convicção dele.
+- [ ] Tudo aponta para isso.
+- [ ] Vemos milagres até hoje.
+- [ ] É a maior religião do mundo.
+- [ ] Isso, por si, não é razão para acreditar ou não.
+- [ ] O que resta é o empurrão, o chamado, para estudar.
+- [ ] Olhando as melhores e mais inteligentes pessoas que ele conheceu, dentro e fora desse mercado, a maioria é católica, segundo a experiência dele.
+- [ ] O entrevistador reage positivamente: “muito bom”.
+
+## 31. Encerramento do episódio
+
+- [ ] Esse foi mais um episódio do podcast Scaling Secrets.
+- [ ] Quem gostou, deve deixar um like, se possível.
+- [ ] O Instagram do Lucas aparecerá na tela de novo.
+- [ ] O entrevistador não vai nem perguntar sobre o que ele disse.
+- [ ] Honestamente, o podcast duraria mais três horas.
+- [ ] Mas ele anotou algumas coisas para pesquisar.
+- [ ] Pede que todos se cuidem.
+- [ ] Agradece.
+- [ ] Até a próxima.
+- [ ] Segue um encerramento adicional, em tom de outro episódio ou chamada.
+- [ ] Agradecimento por assistir a mais um episódio de Scaling Secrets.
+- [ ] Quem gostou, não deve esquecer de deixar o like.
+- [ ] E de se inscrever no canal da VTurb.
+- [ ] Assim, futuros episódios chegam ao feed.
+- [ ] Isso significa muito para eles.
+- [ ] Se a pessoa se inscrever, ele promete continuar trazendo os maiores líderes do setor.
+- [ ] Compartilhando insights de alto nível, como os daquele episódio.
+- [ ] Quem procura mais episódios pode ver dois episódios linkados na tela.
+- [ ] São episódios de Scaling Secrets para conferir.
+- [ ] Basta clicar neles e assistir.
+- [ ] Vale a pena.
+- [ ] Um grande abraço.
+- [ ] Até a próxima.
