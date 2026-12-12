@@ -21,3 +21,4 @@ Cópia integral de cada SKILL.md, sem resumo. Fonte viva: ~/workspace/custom-ski
 - [[skills/poder_pergunta_nivel6]] — `04-Copy/skills/poder_pergunta_nivel6.md` — origem `~/workspace/custom-skills/poder_pergunta_nivel6/SKILL.md`
 - [[skills/skills-60-ofertas]] — `04-Copy/skills/skills-60-ofertas.md` — origem `~/workspace/custom-skills/skills-60-ofertas/SKILL.md`
 - [[skills/tomada-decisao-gancho]] — `04-Copy/skills/tomada-decisao-gancho.md` — origem `~/workspace/custom-skills/tomada-decisao-gancho/SKILL.md`
+- [[skills/web-app-seguro-vercel]] — `04-Copy/skills/web-app-seguro-vercel.md` — origem `~/workspace/custom-skills/web-app-seguro-vercel/SKILL.md`

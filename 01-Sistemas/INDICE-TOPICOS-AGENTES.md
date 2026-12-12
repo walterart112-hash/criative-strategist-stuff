@@ -50,6 +50,7 @@ Classificação de repetição aprovada 12/12: HOT = 2, SUPER HOT = 3–5, ULTRA
 ### Josue — Desenvolvedor web
 - Sempre: ontologia/oferta-vsl-funil, marcas-copy estrutura, briefing-estrategico-copy
 - Gatilho página/funil: funil-inevitavel-vsl, oferta-100m (stack/valor antes preço), escala-1mm-dia-infoprodutos (quiz/webinar)
+- Gatilho entrega/web app: web-app-seguro-vercel (auth, entitlement server-side, webhook verificado, upsell bloqueado visível = LTV, auditoria antes de vender)
 
 ### Luus — Gestor de Tráfego
 - Sempre: ontologia/pesquisa-hot, ontologia/oferta-vsl-funil, micro-crencas-dtc diagnóstico, modo-compra, leads-100m
@@ -75,3 +76,4 @@ Classificação de repetição aprovada 12/12: HOT = 2, SUPER HOT = 3–5, ULTRA
 - Leads/tráfego: leads-100m, escala-1mm-dia-infoprodutos, escala-infoproduto-1-expert
 - Marca: marcas-* (7), cofre-de-insights
 - Conteúdo/vídeo: ontologia/conteudo-video, model_winning_reels_and_write_dtc_copy, editor-ninja, 03-Conteudo/conteudo-do-dia
+- Entrega/web app: web-app-seguro-vercel (Vercel, entitlement, webhook, secrets, rate limit, headers, deploy/rollback)
