@@ -107,6 +107,73 @@ Cada peça nova é superfície nova: entra só se a anterior não cobre, com sec
 4. Erro em produção: logs primeiro, rollback, corrigir em branch — nunca hotfix sem preview.
 5. Domínio/upgrade/plano: cotação mostrada + aprovação explícita de Walter (pedágio gasto).
 
+## As 20 práticas — detalhadas (checklist executável)
+Cada prática: o que fazer, como verificar, o que reprova. Não é lista decorativa — item sem verificação = `[FALTA]`.
+
+1. **Hide API keys** — chave secreta só no servidor (env), nunca em código cliente, bundle, URL, log ou resposta de API. Verificar: buscar a chave no bundle publicado e nas respostas de rede deslogado; achou = rotacionar, não só esconder. Chave pública (publishable) é a única que pode ir ao navegador, e mesmo ela com restrição de domínio/origem quando o provedor permite.
+2. **Check env variables** — inventário de toda env por ambiente (Production/Preview/Development): nome, pra quê, quem lê, pública ou secreta. Preview nunca aponta pra banco/pagamento de produção. Env órfã de serviço removido = apagar. Verificar: lista da Vercel conferida contra o código; variável lida no código e ausente no ambiente = erro em produção esperando acontecer.
+3. **Check keys in git (histórico inteiro)** — secret scanning no repo **e no histórico**: chave apagada em commit novo continua legível em commit antigo e em fork/clone. Achou no histórico: tratar como vazada — rotacionar primeiro, depois limpar histórico se necessário. Verificar também arquivos expostos commitados sem querer: `.env`, dump de banco, backup, chave `.pem/.key`, export de usuários. `.gitignore` desde o primeiro commit não protege o que já entrou.
+4. **Protect admin routes** — rota admin (`/admin`, painel, refund manual, conceder acesso, mudar preço) exige autenticação **+ papel admin** conferido no servidor em cada request, não só esconder o link no menu. URL adivinhável sem proteção = porta aberta. Admin com MFA obrigatório, sessão mais curta, log de toda ação admin (quem, o quê, quando). Verificar: deslogado e logado-como-cliente recebem 401/403 em toda rota e API admin, testado direto na URL.
+5. **Add auth** — provedor consagrado/biblioteca madura (magic link, OAuth ou e-mail+senha via provedor), nunca auth caseira. Fluxos completos: cadastro, login, logout que invalida no servidor, recuperação de conta com token de uso único e expiração curta, verificação de e-mail antes de conceder produto. Rate limit e trava progressiva contra força bruta/credential stuffing no login e na recuperação.
+6. **Check user perms (RBAC + por objeto)** — papéis nomeados (cliente, admin, suporte) com permissão mínima por papel; além do papel, autorização **por objeto**: cliente só acessa o próprio entitlement/progresso/dado, trocar ID na URL/API não vaza o de outra. Suporte não concede acesso nem reembolsa sem papel que permita e log. Verificar com 2 contas de teste cruzando IDs em toda rota de dado.
+7. **Sanitize user inputs** — validar no servidor tipo, tamanho, formato e faixa de tudo que entra (form, query, header, webhook, upload); rejeitar o que não bate, não "limpar e aceitar". Saída escapada conforme contexto (HTML, atributo, URL, SQL). Nunca confiar em validação só no navegador — API direta pula o formulário.
+8. **Protect against XSS** — framework escapando por padrão; HTML cru de dado de usuário proibido (`dangerouslySetInnerHTML` e equivalentes só com sanitização dedicada e revisão); CSP como segunda camada; cookie de sessão `HttpOnly` pra XSS não roubar sessão. Verificar: payload de teste em cada campo que renderiza (nome, comentário, título) não executa.
+9. **SQL injection protection** — query parametrizada/ORM sempre, concatenação de SQL com entrada do usuário proibida, inclusive em ordenação/filtro dinâmico (allowlist de coluna/direção). Usuário de banco da aplicação sem permissão de `DROP`/admin; migração roda com credencial separada. Verificar: grep por concatenação em query + teste com payload clássico nos campos de busca/login.
+10. **Check DB rules** — regra mora no banco também, não só no código: constraints (único, não-nulo, chave estrangeira), Row Level Security ou equivalente quando o provedor oferece (Supabase/RLS: política por tabela, padrão negar, cliente só lê a própria linha), acesso direto ao banco nunca exposto ao navegador com chave privilegiada. Backup automático + restauração testada. Verificar: com a chave pública do cliente, tentar ler tabela de outra usuária — tem que voltar vazio/negado.
+11. **Add rate limiting** — por IP + usuário em login, recuperação, webhook, API cara e qualquer rota que dispara e-mail/custo. Limite com resposta 429 e backoff; alerta quando estoura repetido (ataque ou bug nosso). Rate limit só no cliente não existe. Verificar: rajada de teste no preview/produção recebe 429 sem derrubar usuário legítimo.
+12. **Set spend cap** — teto de gasto em toda peça que cobra por uso: Vercel (usage/spend management), banco, e-mail, storage, IA/API paga, provedor de pagamento. Alerta em 50%/80% do teto, comportamento ao estourar conhecido (pausa, degrada ou cobra — nunca descobrir na fatura). Chave de API paga com limite próprio quando o provedor permite, pra vazamento virar prejuízo limitado, não infinito. Spend cap é pedágio gasto de Walter: teto aprovado por ele, não default do provedor.
+13. **Secure file uploads** — validar tipo real (conteúdo/magic bytes, não só extensão nem `Content-Type` declarado), tamanho máximo, nome gerado pelo servidor (nunca o nome do usuário no caminho), storage privado fora da raiz web, servir por URL assinada curta, nunca executar o que subiu. Imagem: reprocessar/redimensionar remove payload embutido. Antivírus/varredura quando arquivo de usuário é redistribuído. Upload de cliente nunca vira URL pública adivinhável.
+14. **CSRF protection** — mutação só via POST/PUT/DELETE (nunca GET que muda estado), cookie `SameSite=Lax` no mínimo (`Strict` onde não quebra fluxo), checagem de origem/token CSRF nas mutações sensíveis (trocar e-mail, conceder acesso, refund). Verificar: request cross-site simulado não executa a ação logado.
+15. **Check CORS settings** — CORS fechado por padrão: só origens próprias nomeadas, nunca `*` em API com credencial/cookie, nunca refletir qualquer `Origin` que chegar. API pública de verdade é decisão nomeada, com rate limit e sem dado sensível. Verificar: request com `Origin` estranho não recebe `Access-Control-Allow-Origin` permissivo nem credencial.
+16. **Enable HTTPS** — HTTPS em tudo, redirect de HTTP, HSTS ligado, certificado válido e renovação automática conferida, domínio e subdomínios cobertos. Cookie `Secure` só faz sentido com HTTPS real. Link de magic link/recuperação sempre HTTPS do domínio oficial. Verificar na URL de produção, não no preview.
+17. **Add security headers** — na resposta de produção: `Strict-Transport-Security`, `Content-Security-Policy` (começar restritiva, afrouxar só com motivo), `X-Content-Type-Options: nosniff`, `frame-ancestors`/anti-clickjacking, `Referrer-Policy`, `Permissions-Policy` mínima. Header configurado no código mas ausente na URL real = não existe; verificar com request real em produção.
+18. **Secure cookies** — sessão em cookie `HttpOnly + Secure + SameSite`, escopo de caminho/domínio mínimo, expiração curta com renovação controlada, logout e troca de senha invalidam sessões no servidor. Nada de token de sessão em `localStorage`/`sessionStorage`. Cookie de tracking nunca carrega e-mail, token ou entitlement.
+19. **Disable debug mode** — produção sem debug, sem stack trace pro usuário, sem página de erro detalhada, sem endpoint de teste/seed, sem `console.log` de dado sensível. Erro pro usuário genérico com código de referência; detalhe só em log interno sem PII/secret. Source map de produção: decidir nomeado (público expõe código-fonte; se expuser, que seja escolha, não default esquecido).
+20. **Check prod settings** — antes de vender, conferir produção como ambiente, não como cópia do dev: env de produção separada e completa, chaves live (não test) só onde deve, webhook apontando pra produção com secret de produção, debug off (19), headers (17), CORS (15), rate limit (11), spend cap (12), backup ligado, alertas de erro/webhook ativos, preview protegido e sem dado de produção. Checklist rodado na URL real, com evidência, não de memória.
+
+## Senhas, dependências e limpeza (o que a lista curta não cobre)
+- **Password hashing** — se houver senha (preferir magic link/OAuth e não ter senha), hash só com algoritmo próprio pra senha (Argon2id ou bcrypt) via provedor/biblioteca madura, salt único por usuária, nunca MD5/SHA puro, nunca senha em texto, log ou e-mail. Senha vazada de outro serviço: checar contra listas de senhas comprometidas quando o provedor oferece. Reset por token único expirável, nunca "senha temporária" enviada e válida pra sempre.
+- **Dependências** — lockfile commitado, auditoria de vulnerabilidade no CI bloqueando severidade alta, atualização rotineira (não só quando quebra), dependência nova só com motivo e origem conferida (nome parecido com pacote famoso = typosquatting, conferir antes de instalar — agente instalando pacote inventado/alucinado é vetor real).
+- **Unused packages/files** — remover pacote, rota, arquivo e env sem uso: cada um é superfície de ataque e confusão de auditoria. Código morto com rota antiga esquecida já vazou produto em muito app; rota que não está no mapa, apaga ou protege.
+- **Arquivos expostos** — conferir o que a URL pública serve sem login: `.env`, `.git/`, backup, dump, config, listagem de diretório, página de admin indexada. O que responde 200 deslogado e não devia, é vazamento mesmo sem "hack".
+
+## Prompt de auditoria completa (template reutilizável)
+Usar em qualquer codebase nosso antes de vender e a cada mudança grande em auth/pagamento/entitlement. Quem audita não é quem escreveu; achado sem evidência (arquivo/linha ou request) é hipótese, não fato.
+
+```text
+Run a full security audit on my codebase and fix the following:
+1. Secrets & Environment: Hide my API keys, check my env variables,
+   check Git history for leaked secrets, and check for any exposed files.
+2. Authentication & Access: Hide my admin routes, add proper
+   authentication, implement role-based access control (make sure users
+   can only access what they're supposed to), and hash passwords properly.
+3. Input & API Protection: Sanitize my forms, protect against XSS
+   (Cross-Site Scripting), add rate limiting, and secure my API endpoints.
+4. Configuration & Headers: Check CORS settings, add proper security
+   headers, and turn off debug mode.
+5. Database & Dependencies: Secure my database access, update outdated
+   dependencies, and remove any unused packages or files.
+Most importantly, make no mistakes — explain every vulnerability you
+find and apply the fixes cleanly.
+
+Regras desta auditoria (não negociáveis):
+- Para cada achado: onde está (arquivo/linha ou rota), por que é
+  vulnerável, impacto real neste produto, correção aplicada, como
+  verificar que fechou. Sem evidência, marcar [HIPÓTESE].
+- Não inventar vulnerabilidade nem correção; o que não foi verificado
+  entra como [FALTA verificar], não como "ok".
+- Correção em branch com preview; nada direto em produção. Mudança em
+  auth/pagamento/entitlement só entra com revisão humana.
+- Secret achado = rotacionar, não só apagar. Histórico do git conta.
+- Testar deslogado, logado sem compra, comprador, admin e ID trocado
+  de outra usuária em toda rota de dado e conteúdo pago.
+- Conferir também: spend cap, upload de arquivo, CSRF, HTTPS/HSTS,
+  cookies, regras do banco (RLS/constraints), debug/source map e
+  configurações de produção na URL real.
+- Entregar lista do que foi corrigido, do que ficou [FALTA] com risco
+  nomeado, e o que precisa de decisão humana antes de vender.
+```
+
 ## Integração com o sistema
 Josue dono (app/checkout/tracking/velocidade); Beto valida pedágios promessa/preço/gasto e revisa diff crítico; Derick copy da tela de bloqueio (benefício, não ameaça); Meca/Luus leem LTV (% vê upsell → clica → desbloqueia) na matemática de gargalo. Entrega no celular 1 tela por receita é requisito de produto. Ontologia oferta-vsl-funil antes de construir; índice por tópico aponta esta skill no gatilho entrega/web app. Segurança do agente vale também fora deste app: qualquer janela executando código segue as 7 proteções.
 
@@ -115,3 +182,4 @@ Josue dono (app/checkout/tracking/velocidade); Beto valida pedágios promessa/pr
 **Código:** conteúdo pago fora do bundle/URL pública (testado deslogado e sem compra)? Entitlement e autorização por objeto no servidor em toda rota, inclusive API? Webhook assinado/idempotente/revoga, testado? Cookie HttpOnly/Secure/SameSite, rate limit e headers na URL de produção?
 **Processo:** secret + dependency scanning bloqueando CI? Testes de segurança dos caminhos de venda verdes? Diff de auth/pagamento revisado por humano? Branch protegida, rollback conhecido, backup restaurado?
 **Stack:** cada peça além da Vercel com provedor escolhido ou `[FALTA]` nomeado (auth, banco, pagamento, e-mail, storage, erros, rate limit, analytics, privacidade)? Upsell visível bloqueado com preço aprovado?
+**20 práticas:** as 20 verificadas uma a uma com evidência (incl. spend cap aprovado, CORS fechado, debug off, admin protegido testado deslogado/cliente, histórico do git varrido, upload validado, regras do banco testadas com chave pública)? Senha com hash Argon2id/bcrypt ou sem senha (magic link/OAuth)? Dependência desatualizada/pacote e arquivo sem uso removidos? Prompt de auditoria rodado por quem não escreveu, achados corrigidos ou `[FALTA]` com risco nomeado?
