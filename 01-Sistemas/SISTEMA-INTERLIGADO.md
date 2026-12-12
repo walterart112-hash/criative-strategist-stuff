@@ -140,3 +140,14 @@ Falhou em repetição ou vínculo → fica como hipótese de teste, não como ba
 - **NÃO É:** lista de palavras bonitas, biblioteca de ganchos pra copiar, nem autorização pra usar tudo em toda peça.
 - **NÃO SONHAR:** verbatim sem fonte, crença sem pesquisa, prova/número/promessa pra fechar elo. Faltou: `[FALTA]`.
 - **NÃO TIRAR:** apagar nó, crença ou regra do sistema. **Pular na execução conforme consciência + pesquisa é o funcionamento normal** — registrado. Apagar só com autorização de Walter + `REGISTRO-MUDANCAS.md`.
+
+---
+
+## 8. Swipes validados — transferência pra público parecido
+
+Detalhe completo: `01-Sistemas/LIGACAO-SWIPES-VALIDADOS.md`.
+
+- Base: 18 copys de memória escaladas. Reusa sistema (gancho-menu, crença principal, ordem das micro, escalada de prova, exceção neutralizada, âncora→grátis, perda futura), nunca superfície (personagem, instituição, número, alegação).
+- Só transfere se pesquisa confirmar: identidade em risco, culpa/escudo, causa oculta plausível, tentativas falhadas, exceção que trava. Faltou: `[FALTA]`, não forçar.
+- Ligação: pesquisa → Poder da Pergunta (inversão) → micro-crenças (quais) → swipe memória (ordem) → Vaca Roxa (desvio contável) → Oferta 100M (incomparabilidade) → Leads 100M (isca/Core Four) → pós-compra volta pra pesquisa.
+- Pendência: nota micro-crenças tem 12, skill tem 6. Não inventar as restantes; reler nota.
