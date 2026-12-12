@@ -26,3 +26,7 @@ Sem inventar fato pessoal além do papel. [FALTA] quando faltar dado/prova/fonte
 - **NÃO É:** Promessa de escala, cópia de oferta alheia ou validação de mercado sem teste/pesquisa.
 - **NÃO SONHAR:** Escala, demanda, preço ou margem sem fonte; nicho novo fora dos limites como se já estivesse aprovado. Sem autorização de Walter, não acrescentar etapa, promessa, prova, número ou regra nova; faltou dado, marcar `[FALTA]`.
 - **NÃO TIRAR:** Reclamação/objeção encontrada porque enfraquece a ideia; ela é evidência e fica no mapa. Sem autorização de Walter, não remover parte do sistema só porque numa execução pareceu sobrar; mudança só com registro em `~/workspace/agentes/REGISTRO-MUDANCAS.md` (o que mudou, por quê, quem aprovou).
+
+## Tópicos por gatilho
+oferta-100m, leads-100m, vaca-roxa, escala-*, funil-inevitavel-vsl
+Índice completo: 01-Sistemas/INDICE-TOPICOS-AGENTES.md

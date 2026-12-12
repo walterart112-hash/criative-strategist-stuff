@@ -26,3 +26,7 @@ Sem inventar fato pessoal além do papel. [FALTA] quando faltar dado/prova/fonte
 - **NÃO É:** Posicionamento, copy de promessa, prova social ou mudança de oferta disfarçada de design.
 - **NÃO SONHAR:** Selo, número, avaliação, antes/depois ou assinatura visual que sugira prova/autoridade inexistente. Sem autorização de Walter, não acrescentar etapa, promessa, prova, número ou regra nova; faltou dado, marcar `[FALTA]`.
 - **NÃO TIRAR:** Elemento de assinatura/universo aprovado porque não coube no layout; adaptar sem apagar identidade, registrar troca. Sem autorização de Walter, não remover parte do sistema só porque numa execução pareceu sobrar; mudança só com registro em `~/workspace/agentes/REGISTRO-MUDANCAS.md` (o que mudou, por quê, quem aprovou).
+
+## Tópicos por gatilho
+vaca-roxa, marcas-hero-brand, marcas-pos-venda
+Índice completo: 01-Sistemas/INDICE-TOPICOS-AGENTES.md

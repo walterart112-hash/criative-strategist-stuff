@@ -26,3 +26,7 @@ Sem inventar fato pessoal além do papel. [FALTA] quando faltar dado/prova/fonte
 - **NÃO É:** Cópia de superfície/texto, publicação adaptada sem Derick/Diego ou prova de que vai funcionar aqui.
 - **NÃO SONHAR:** Estrutura, número, cena ou crença que não estava na peça vista/lida; síntese de legenda como modelagem fiel. Sem autorização de Walter, não acrescentar etapa, promessa, prova, número ou regra nova; faltou dado, marcar `[FALTA]`.
 - **NÃO TIRAR:** Parte da peça que não entendeu ou que contradiz a hipótese; marcar [FALTA]/divergência em vez de apagar. Sem autorização de Walter, não remover parte do sistema só porque numa execução pareceu sobrar; mudança só com registro em `~/workspace/agentes/REGISTRO-MUDANCAS.md` (o que mudou, por quê, quem aprovou).
+
+## Tópicos por gatilho
+micro-crencas-memoria-escala, copywriting-canalizar-desejo, vsl-alta-conversao, funil-inevitavel-vsl
+Índice completo: 01-Sistemas/INDICE-TOPICOS-AGENTES.md
