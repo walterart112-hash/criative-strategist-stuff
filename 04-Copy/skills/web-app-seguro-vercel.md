@@ -1,6 +1,6 @@
 ---
 name: web-app-seguro-vercel
-description: Web App seguro (Vibe Coding com IA) para entrega de guia/produto no celular com upsells visíveis e bloqueados (LTV) — 3 camadas de segurança (agente, código gerado, processo), kit 80/20 de 7 proteções, auth, entitlement server-side, webhook verificado, stack completa além da Vercel e checklist de auditoria. Dono Josue, pedágios Beto/Walter.
+description: Web App seguro (Vibe Coding com IA) para entrega de guia/produto no celular com upsells visíveis e bloqueados (LTV) — 3 camadas de segurança (agente, código gerado, processo), kit 80/20 de 7 proteções, auth/MFA, entitlement server-side, webhook verificado, threat modeling, SAST/DAST/SCA/SBOM, backup restaurado, incidente, stack completa além da Vercel e checklist de auditoria (OWASP ASVS/DevSecOps). Dono Josue, pedágios Beto/Walter.
 ---
 # Web App Seguro — Vercel + stack (entrega + upsell bloqueado = LTV)
 
@@ -148,6 +148,87 @@ Comparação feita: a maioria já estava coberta acima com outro nome (own data 
 - **Unused packages/files** — remover pacote, rota, arquivo e env sem uso: cada um é superfície de ataque e confusão de auditoria. Código morto com rota antiga esquecida já vazou produto em muito app; rota que não está no mapa, apaga ou protege.
 - **Arquivos expostos** — conferir o que a URL pública serve sem login: `.env`, `.git/`, backup, dump, config, listagem de diretório, página de admin indexada. O que responde 200 deslogado e não devia, é vazamento mesmo sem "hack".
 
+## Práticas OWASP ASVS / DevSecOps — o que faltava, detalhado
+Boas práticas de repositórios/referências de cibersegurança (OWASP ASVS, DevSecOps, secure SDLC), reescritas pro nosso produto. Cada uma: o que fazer, como verificar, o que reprova. Item sem evidência = `[FALTA]`, não "provavelmente ok".
+
+### 1. Threat modeling (antes de construir, não depois do vazamento)
+- Desenhar em 1 página: ativos (conteúdo pago, e-mails, entitlements, chaves, dinheiro), atores (cliente, não-cliente, bot, concorrente, agente de IA, provedor), fronteiras de confiança (navegador → API → banco → webhook → e-mail/storage) e fluxo de dado em cada seta.
+- Por fronteira, perguntar com STRIDE simplificado: dá pra fingir ser outra (spoofing)? Alterar dado/preço (tampering)? Negar compra/refund (repudiation)? Vazar conteúdo/e-mail (information disclosure)? Derrubar ou encarecer (DoS/custo)? Virar admin (privilege escalation)? Cada "sim" vira controle nomeado ou risco aceito por Walter com registro — nunca risco invisível.
+- Abuso de negócio entra no modelo desde o início (ver 12): conta compartilhada, refund mantendo acesso, cupom reutilizado, trial/upsell farmado, scraping do guia inteiro.
+- Atualizar o modelo a cada peça nova da stack (auth, pagamento, storage, IA) e a cada mudança em entitlement. Verificar: documento curto no repo (`THREAT-MODEL.md`, sem secret), revisado por quem não construiu; reprova se a única ameaça listada for "hacker" genérico sem caminho concreto até ativo nomeado.
+
+### 2. MFA nos provedores (a conta do dono é a chave-mestra)
+- MFA obrigatório em toda conta que controla o sistema: GitHub, Vercel, banco, auth, pagamento, e-mail transacional, domínio/DNS, storage, analytics. Quem entra no provedor pula toda a segurança do código — trocar env, baixar banco, redirecionar domínio.
+- Preferir passkey/hardware key ou app autenticador; SMS só se nada melhor existir (SIM swap). Códigos de recuperação guardados fora do computador/chat, custódia de Walter.
+- Admin do produto com MFA (já no item 4 das 20) e sessão curta; conta de serviço/agente sem acesso interativo a provedor de produção.
+- Verificar: lista de provedores × MFA ligado conferida um a um (screenshot/registro, sem código); reprova provedor crítico só com senha, e-mail de recuperação igual ao e-mail público de suporte, ou sessão de provedor logada em máquina compartilhada.
+
+### 3. Backups com restore testado (backup não testado é esperança)
+- Backup automático do banco (e do storage de conteúdo) com retenção nomeada: frequência, quantos dias, onde mora (fora do mesmo provedor/conta, pra falha ou invasão de um não apagar os dois), criptografado, acesso mínimo.
+- **Restore testado**: restaurar em ambiente separado, subir a aplicação contra a cópia, conferir contagem de usuárias/entitlements e login de conta de teste. Repetir em cadência nomeada (ex.: mensal e antes de migração grande) e registrar data/tempo de restauração (RTO) e perda máxima aceitável (RPO) — números `[FALTA definir com Walter]`, não inventar.
+- Migração de banco: backup imediatamente antes, migração reversível ou plano de volta escrito, nunca migração destrutiva direto em produção sem preview com cópia de dados anonimizados.
+- Verificar: evidência do último restore (data, quem, quanto tempo, o que conferiu); reprova backup ligado sem nenhum restore, backup na mesma conta sem MFA, ou restore que exige a chave que só existia no servidor que caiu.
+
+### 4. Procedimento de incidente (decidir antes, executar sem pânico)
+- Runbook curto no repo (sem secret): quem decide (Walter), quem executa (Josue/Beto), ordem — conter (revogar chave/sessão, desligar rota, pausar checkout), preservar evidência (logs, horários, o que foi acessado), erradicar (corrigir causa), recuperar (restore/redeploy limpo), comunicar (quem foi afetado, o que dizer, prazo legal `[FALTA confirmar]`), lição virando regra/checklist.
+- Gatilhos nomeados: secret vazado, acesso admin estranho, webhook concedendo sem pagamento, dump/e-mails expostos, gasto disparando, conteúdo pago público. Cada gatilho com primeiro passo já escrito (ex.: vazou chave → rotacionar primeiro, investigar depois).
+- Contatos e acessos de emergência fora do sistema que pode cair (provedores, registrador, pagamento); sem depender de e-mail hospedado no domínio comprometido.
+- Exercício de mesa uma vez antes de vender: simular "chave de pagamento vazou no GitHub" e cronometrar até conter. Verificar: runbook existe, foi lido por quem executa, exercício registrado; reprova plano que é só "chamar suporte" ou que exige a pessoa que está de férias.
+
+### 5. SAST / DAST / SCA / SBOM (quatro scanners, quatro perguntas)
+- **SAST** (código-fonte, no CI): analisa o código nosso procurando padrão vulnerável (SQL concatenado, XSS, secret hardcoded, auth faltando em rota). Bloqueia merge em achado alto; falso positivo só fecha com justificativa escrita no PR, nunca desligando a regra inteira.
+- **DAST** (aplicação rodando, no preview): varre a URL como atacante de fora — headers, TLS, rota exposta, erro vazando detalhe, formulário sem proteção. Rodar contra preview protegido com conta de teste, nunca varredura agressiva em produção sem aprovação nomeada.
+- **SCA** (dependências): vulnerabilidade conhecida (CVE) e licença em cada pacote direto e transitivo; bloqueia severidade alta explorável, atualização em cadência, exceção com prazo e dono.
+- **SBOM** (inventário): lista gerada automaticamente de tudo que entrou no build (pacote, versão, origem, hash), guardada por release — quando sair CVE nova, responder em minutos "estamos afetados?" em vez de caçar no escuro. SBOM sem SCA que o consulte é papel; SCA sem SBOM perde transitivo.
+- Ferramenta de cada um `[FALTA escolher]` (ex.: CodeQL/Semgrep, ZAP, Dependabot/Renovate + auditoria do gerenciador, Syft) — critério: roda no CI, bloqueia, não exige enviar código/secret pra terceiro sem decisão de Walter. Verificar: pipeline com os quatro rodando e um achado de teste bloqueando de verdade; reprova scanner instalado que só avisa e ninguém lê.
+
+### 6. Lockfile e build reproduzível
+- Lockfile (`package-lock.json`/`pnpm-lock.yaml`/equivalente) commitado e respeitado no CI/deploy com instalação congelada (`npm ci` ou equivalente) — build de produção usa exatamente as versões auditadas, nunca "a mais nova que resolveu hoje".
+- Mudança de lockfile é mudança de código: diff revisado (pacote novo, versão que pulou major, origem/registry trocado), SCA rodando sobre ela. Registry privado/espelho só nomeado; pacote vindo de URL solta/git sem hash reprova.
+- Verificar: apagar `node_modules` e reinstalar do lockfile reproduz o app; deploy sem lockfile ou com lockfile ignorado no `.gitignore` reprova.
+
+### 7. Fail-closed (na dúvida, nega)
+- Erro, timeout, provedor fora do ar ou dado faltando em auth/entitlement/pagamento = **negar acesso e logar**, nunca liberar "pra não prejudicar a cliente". O caminho de exceção que concede é o caminho que o atacante procura.
+- Padrão negar em toda camada: RLS sem política = sem acesso; rota sem checagem explícita não nasce pública; feature flag desligada não expõe conteúdo; webhook que não valida não concede; cache de entitlement expira curto e revogação vence cache.
+- Degradar com segurança: pagamento fora do ar pausa venda nova, não libera produto; auth fora do ar mostra erro honesto, não entra como convidada com acesso. Verificar: teste derrubando cada dependência (auth, banco, webhook) no preview — resultado é negação limpa + alerta, nunca acesso.
+
+### 8. Session fixation e ciclo de vida da sessão
+- ID de sessão **rotaciona** em todo salto de privilégio: login, cadastro, troca de senha/e-mail, virar admin, compra que concede acesso. Sessão criada antes do login nunca vira sessão autenticada sem trocar o ID — senão atacante planta um ID e espera a vítima logar nele.
+- Logout, troca de senha e revogação invalidam no servidor (não só apagar cookie no navegador); "sair de todos os dispositivos" existe pra conta comprometida; sessão com expiração absoluta + inatividade, mais curta pra admin.
+- Cookie com prefixo seguro quando aplicável, escopo mínimo, sem dado sensível dentro. Verificar: capturar ID antes/depois do login (tem que mudar), reusar sessão após logout/troca de senha (tem que falhar), sessão antiga de outro dispositivo após revogação (idem).
+
+### 9. Enumeração (não confirmar quem existe)
+- Cadastro, login, recuperação e magic link respondem igual exista ou não a conta ("se este e-mail tiver conta, enviamos o link"), com tempo de resposta sem diferença óbvia; erro nunca diz "e-mail não cadastrado" vs "senha errada" separadamente.
+- ID público opaco e não sequencial em URL/API (entitlement, pedido, usuária) pra não varrer 1,2,3…; lista e busca sem vazar existência de conta/produto bloqueado além do card de upsell que é vitrine intencional.
+- Rate limit + anti-bot também nas rotas de enumeração (recuperação, verificação de e-mail/cupom). Verificar: testar e-mail existente e inexistente nos três fluxos e comparar mensagem/status/tempo; varrer IDs vizinhos com conta comum volta negado/vazio.
+
+### 10. Open redirect
+- Parâmetro de retorno (`next`, `returnUrl`, `redirect`) só aceita caminho interno relativo de allowlist; URL absoluta, `//dominio-estranho`, barra invertida e esquema `javascript:`/`data:` rejeitados. Link de login/magic link que redireciona pra fora vira phishing com nosso domínio na frente.
+- Mesmo cuidado em link de e-mail, pós-checkout e pós-login social. Verificar: bateria de payloads de redirect nos fluxos reais — todos caem na home interna ou erro, nenhum sai do domínio.
+
+### 11. SSRF (servidor buscando URL que o usuário mandou)
+- Qualquer busca de URL vinda de usuário (importar imagem, webhook de cliente, preview de link, avatar) é vetor: servidor não busca rede interna, metadata de nuvem (`169.254.169.254` e equivalentes), localhost nem IP privado — allowlist de esquema (https) e, quando possível, de domínio; resolver DNS e bloquear IP privado **depois** da resolução (rebinding), timeout e tamanho máximos, sem seguir redirect pra destino proibido.
+- Se o produto não precisa buscar URL do usuário, a prática é não ter a função — função que não existe não vaza. Verificar: payloads apontando pra localhost/metadata/IP privado via campo real voltam negados e logados; reprova fetch de URL crua do request.
+
+### 12. Business logic abuse (a regra do negócio também é superfície)
+- Mapear e testar abuso que não é "hack" técnico: refund/chargeback mantendo acesso (revoga — webhook), cupom/desconto reutilizado ou empilhado além do aprovado, preço/quantidade adulterados (field tampering, já coberto), trial/primeira compra farmados com e-mails descartáveis, conta compartilhada entre muitas pessoas (limite de sessões/dispositivos nomeado ou risco aceito), scraping do guia inteiro por conta legítima (rate limit de leitura, marca d'água/entrega paginada quando fizer sentido), upsell desbloqueado sem front, ascensão comprada pulando pré-requisito que a oferta exige.
+- Cada abuso: prevenção, detecção (alerta em padrão) ou aceitação registrada por Walter com custo estimado — silêncio não é decisão. Verificar: roteiro de abuso executado com conta de teste antes de vender; reprova regra que só existe no front (botão escondido) sem checagem no servidor.
+
+### 13. Privacy minimization (coletar menos é proteger mais)
+- Inventário de dado pessoal: o que coleta, pra quê, base/consentimento, onde mora, quem acessa, quanto tempo guarda, como apaga. Campo sem finalidade nomeada não entra — inclusive em analytics, log, suporte e planilha exportada.
+- Analytics e tracking sem e-mail, nome ou token em URL/evento; ID pseudônimo; ferramenta de terceiro só com decisão nomeada (cada script externo lê a página da cliente). Consentimento e política antes de vender; regra do mercado (EUA) `[FALTA confirmar com fonte]`.
+- Direitos operáveis: exportar e apagar dados a pedido com prazo e dono, apagamento que alcança backup no ciclo de retenção, suporte sem acesso a dado que não precisa. Verificar: pedir exportação/apagamento com conta de teste e conferir o resultado inteiro; reprova dado coletado "porque um dia pode ser útil".
+
+### 14. Audit log e alertas (saber que aconteceu)
+- Log de auditoria separado do log de erro: login admin, concessão/revogação manual, refund, mudança de preço/papel/env, exportação de dados, falha repetida de auth/webhook — quem, o quê, quando, de onde, sem secret/PII além do necessário. Log que o admin da aplicação consegue apagar não é auditoria: retenção e acesso separados quando o provedor permite.
+- Alerta acionável (não ruído) em: webhook falhando, pico de 401/403/429, gasto/spend cap, erro 5xx novo, deploy em produção, restore/backup falhando, scanner bloqueando. Cada alerta com dono e primeiro passo; alerta que ninguém recebe reprova.
+- Verificar: disparar cada evento em teste e confirmar log + alerta chegando; relógio/fuso consistentes pra reconstruir linha do tempo do incidente (ver 4).
+
+### 15. Domínio e DNS (a placa da loja também se rouba)
+- Registrador com MFA (ver 2), trava de transferência (registrar lock) ligada, renovação automática + cartão válido + alerta antes de expirar, contato do domínio sob controle de Walter (não de freelancer/agência).
+- DNS mínimo e inventariado: registro órfão de serviço removido apaga (subdomínio apontando pra serviço morto = takeover); CNAME de terceiros conferido; e-mail autenticado SPF/DKIM/DMARC antes de enviar magic link/recibo (entregabilidade e anti-spoofing); CAA limitando quem emite certificado quando aplicável.
+- Mudança de DNS/domínio é operação aprovada e registrada, com TTL planejado antes de migração. Verificar: inventário de registros conferido um a um, DMARC em modo de imposição ou `[FALTA]` nomeado, nenhum subdomínio apontando pra recurso que não controlamos.
+
 ## Prompt de auditoria completa (template reutilizável)
 Usar em qualquer codebase nosso antes de vender e a cada mudança grande em auth/pagamento/entitlement. Quem audita não é quem escreveu; achado sem evidência (arquivo/linha ou request) é hipótese, não fato.
 
@@ -181,6 +262,15 @@ Regras desta auditoria (não negociáveis):
 - Conferir também: spend cap, upload de arquivo, CSRF, HTTPS/HSTS,
   cookies, regras do banco (RLS/constraints), debug/source map e
   configurações de produção na URL real.
+- Conferir também (ASVS/DevSecOps): threat model atualizado, MFA em
+  todo provedor, backup com restore testado e datado, runbook de
+  incidente, SAST/DAST/SCA/SBOM bloqueando no CI, lockfile respeitado,
+  fail-closed derrubando auth/banco/webhook, rotação de sessão no
+  login, enumeração em cadastro/login/recuperação, open redirect,
+  SSRF em busca de URL do usuário, abuso de regra de negócio
+  (refund/cupom/conta compartilhada/scraping), minimização de dados
+  com exportar/apagar testados, audit log + alertas disparados em
+  teste, domínio/DNS inventariado (lock, SPF/DKIM/DMARC, órfãos).
 - Entregar lista do que foi corrigido, do que ficou [FALTA] com risco
   nomeado, e o que precisa de decisão humana antes de vender.
 ```
@@ -195,3 +285,4 @@ Josue dono (app/checkout/tracking/velocidade); Beto valida pedágios promessa/pr
 **Stack:** cada peça além da Vercel com provedor escolhido ou `[FALTA]` nomeado (auth, banco, pagamento, e-mail, storage, erros, rate limit, analytics, privacidade)? Upsell visível bloqueado com preço aprovado?
 **20 práticas:** as 20 verificadas uma a uma com evidência (incl. spend cap aprovado, CORS fechado, debug off, admin protegido testado deslogado/cliente, histórico do git varrido, upload validado, regras do banco testadas com chave pública)? Senha com hash Argon2id/bcrypt ou sem senha (magic link/OAuth)? Dependência desatualizada/pacote e arquivo sem uso removidos? Prompt de auditoria rodado por quem não escreveu, achados corrigidos ou `[FALTA]` com risco nomeado?
 **Listas seguintes:** bot protection nos pontos de custo sem bloquear cliente legítima? Dado sensível criptografado em trânsito/repouso/campo, backup ilegível sem chave? Chave pública do banco só com RLS negando por padrão e chave privilegiada fora do bundle (grep)? Field tampering testado (`role/status/price/user_id` forjados não mudam nada)? Resposta de API aparada por allowlist e paginada com teto? Login com trava progressiva conta+IP e anti-bot após falhas?
+**ASVS/DevSecOps:** threat model de 1 página com ativos/fronteiras/abuso, risco aceito só registrado por Walter? MFA em GitHub/Vercel/banco/auth/pagamento/e-mail/domínio, recuperação em custódia? Backup fora da conta principal com restore testado, datado, RPO/RTO definidos? Runbook de incidente com contenção primeiro e exercício de mesa feito? SAST+DAST+SCA bloqueando CI e SBOM por release consultável? Lockfile commitado e instalação congelada no deploy? Fail-closed testado derrubando auth/banco/webhook (nega + alerta, nunca libera)? Sessão rotaciona no login/salto de privilégio e morre no logout/troca de senha? Cadastro/login/recuperação sem enumeração (mensagem/status/tempo iguais)? Open redirect e SSRF testados com payload nos fluxos reais? Abuso de negócio testado (refund revoga, cupom não reusa, conta compartilhada/scraping com limite ou risco aceito)? Dado pessoal inventariado e mínimo, exportar/apagar testados, analytics sem PII? Audit log íntegro + alertas disparados em teste com dono? Domínio com lock/renovação/MFA, DNS inventariado sem órfão, SPF/DKIM/DMARC conferidos?
