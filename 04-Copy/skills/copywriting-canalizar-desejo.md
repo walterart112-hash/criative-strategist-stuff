@@ -254,3 +254,13 @@ Bloco 00:00–01:15 proveniência, nutra, deepfake, distribuição, sofisticaç�
 Bloco 01:15–02:34 oferta/esforço, webinar lançamento vs direct, mecanismo TikTok, apresentação oferta, qualificadores, close pós-preço, DTC/marcas, Twitter repertório, humor/big idea.
 Bloco 02:34–03:51 incongruência receita/exemplos, tácito/Feynman, modelos/classificação, agente/harness/contexto, skill vs funcionário, ontologia, evals, infra, adoção, carreira.
 Segmentos sem detalhe sistêmico: chamada indicar entrevistados, evento/viagem, longevidade, consultorias, Instagram, encerramento, prêmio primeiro comentário. Não apagar registro; só não viram mecanismo.
+
+## Referências integrais — não perder nada
+Executável acima; detalhe fino, exemplos, estruturas e maneira de pensar nas referências, relidas bloco a bloco da transcrição de 3.830 linhas:
+- references/parte-01.md — linhas 1–640: trajetória, nutra/Nigéria, deepfake, vendor/afiliado, cultura, inglês, testes/clonagem
+- references/parte-02.md — 641–1280: WhatsApp, declínio nutra, especialistas/webinar, Jason/Russell, ED Salt/Dolphin, done-for-you, Ferrari
+- references/parte-03.md — 1281–1920: esforço/tempo, produto antes estrutura, apresentação, Schwartz, close pós-preço, garantia/bônus, Samurai, downsell, DTC
+- references/parte-04.md — 1921–2560: Golden Hippo/Diatena, genealogia estudo, preço/persuasão, Twitter radar, assinatura caixa vs venda, big idea conceito
+- references/parte-05.md — 2561–3200: incongruência exemplos Rise/cueca/Kobata/cachorro, qualificação, tácito/Feynman, IA modelo/agente/JEV, contexto/compactação
+- references/parte-06.md — 3201–3830: OpenClaw, ontologia, evals gabarito, infra, contratação IA, curiosidade
+Regra: antes de executar decisão que depende de exemplo/número/exceção, abrir a parte correspondente. Resumo não substitui referência.

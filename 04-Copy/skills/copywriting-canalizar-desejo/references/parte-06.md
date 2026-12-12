@@ -1,0 +1,859 @@
+# Parte 06 — Skills, agentes, ontologia, evals e infraestrutura de IA
+
+- Fonte delimitada: transcrição `tactiq-free-transcript-Q5W1A6_JKFI.txt`, somente linhas 3201–3830.
+- Intervalo temporal coberto: aproximadamente 03:12:14–03:51:34.
+- Método desta referência: paráfrase integral; exemplos, números e nomes preservados sem reproduzir falas.
+- Convenção de evidência:
+  - **[relatado]** = afirmação feita por um participante, sem verificação independente neste trecho.
+  - **[opinião/previsão]** = juízo, projeção ou interpretação do participante.
+  - **[hipotético]** = exemplo construído para ilustrar um mecanismo, não caso comprovado.
+  - **[procedimento]** = método descrito como prática ou recomendação.
+- Ressalva de atribuição: a transcrição não rotula os falantes de forma consistente; quando a identidade não é inequívoca pelo contexto, registra-se apenas “participante”, “anfitrião” ou “convidado” com cautela.
+- Ressalva geral: superlativos de mercado, avaliações de empresas, preços, datas e capacidades técnicas abaixo são relatos do podcast, não fatos validados nesta extração.
+
+## 1. Skill dentro de projeto versus agente de verdade (03:12:14–03:13:58)
+
+- **[procedimento]** Um projeto no Claude pode concentrar instruções e skills configuradas para uso recorrente.
+- **[hipotético]** Ao receber determinado insumo, o sistema classificaria itens e executaria uma sequência previamente indicada.
+- **[hipotético]** Enviar a transcrição de um episódio e receber capítulos e dados derivados é apresentado como tarefa simples.
+- Para esse tipo de transformação delimitada, uma única skill seria suficiente.
+- Skill é associada a fluxo pequeno, entrada conhecida e saída relativamente previsível.
+- Outro nível seria dar a um bot, exemplificado pelo Grok Bot, acesso computacional contínuo.
+- A infraestrutura mencionada é uma máquina virtual, também chamada de sandbox na conversa, embora um participante ressalve que, no arranjo imaginado, não seria exatamente uma sandbox.
+- **[hipotético]** Esse agente acessaria o WhatsApp do dono e leria conversas em volume.
+- **[hipotético]** Ele calcularia tempos de resposta das pessoas.
+- **[hipotético]** Ele identificaria o que está acontecendo nas conversas.
+- **[hipotético]** Ele extrairia feedback útil para melhoria.
+- **[hipotético]** Ele classificaria o estado de cada conversa.
+- **[hipotético]** Ele sinalizaria conversas travadas ou não travadas.
+- A diferença decisiva não é apenas “responder”, mas entrar em sistemas, avaliar contexto e encadear tarefas e recursos.
+- Agente, nessa definição, produz uma série de saídas ao longo de um processo, não uma única resposta isolada.
+- **[opinião]** Esse segundo nível é considerado muito mais valioso que uma skill isolada.
+- A analogia usada é a de contratar uma pessoa/funcionário para executar trabalho, em vez de apenas acionar uma função.
+- Maneira de pensar: separar ferramenta pontual, fluxo automatizado e trabalhador digital com acesso, julgamento operacional e múltiplas entregas.
+
+## 2. OpenClaw, engenharia reversa e a virada dos agentes (03:14:01–03:16:20)
+
+- **[relatado]** Antes, o uso predominante descrito era conversar com um chat.
+- **[relatado]** A chegada do OpenClaw é tratada como ponto de inflexão repentino.
+- **[relatado, não verificado]** OpenClaw é descrito como possivelmente o projeto mais baixado da história do GitHub, com hesitação explícita sobre a precisão do superlativo.
+- **[relatado, não verificado]** Surge na conversa um projeto/agente cujo nome é entendido como algo equivalente a “engenharia reversa de qualquer coisa”.
+- O participante reconhece limitação no próprio inglês ao tentar reproduzir o nome.
+- **[relatado, não verificado]** Pessoas estariam usando esse recurso para recriar ou portar softwares complexos.
+- Exemplos citados: Photoshop.
+- Exemplos citados: GTA Five executável em navegador por meio de um site.
+- Exemplos citados: Black Ops Two.
+- A reação do outro participante é de incredulidade repetida, o que marca os exemplos como surpreendentes até dentro da conversa.
+- Não são fornecidos endereço verificável, método, licença, desempenho ou prova de funcionamento.
+- **[relatado]** O projeto de engenharia reversa também é descrito como um dos mais baixados do GitHub, talvez o mais baixado até então.
+- A conclusão emocional é que a época atual parece excepcionalmente acelerada e estranha.
+- Um participante diz que pretende investigar o projeto depois.
+- **[interpretação relatada]** Agentes baseados em OpenClaw começaram a executar tarefas reais para usuários.
+- Isso teria produzido uma mudança de percepção: IA deixa de servir só para responder perguntas ou fazer uma coisa por vez.
+- O novo valor percebido é executar múltiplas coisas encadeadas.
+- **[relatado]** A demanda resultante teria levado empresas a criar seus próprios agentes.
+- Terminologia proposta na conversa:
+  - “Agentes persistentes” para sistemas que permanecem rodando e atualizando o usuário.
+  - “Agentes” de forma ampla para sistemas que executam fluxos.
+  - “Skills” para capacidades/fluxos menores anteriores a essa camada.
+- OpenClaw e Muse são agrupados como assistentes virtuais persistentes, sempre ativos.
+- Um agente de workflow, em contraste, pode funcionar como funcionário executando um processo sem precisar estar ligado o tempo todo.
+- Ele também não precisa enviar atualizações constantes para merecer a classificação de agente.
+- **[relatado]** O Muse de um participante o lembra diariamente de falar com clientes.
+- **[relatado]** O mesmo sistema acompanha preços de passagens aéreas.
+- Exemplo pessoal lateral: um participante pergunta se o outro também irá a Bangkok.
+- **[relatado]** O evento em Bangkok ocorreria nos dias 9 e 10 de dezembro, com participação como patrocinador e presença obrigatória.
+- O ano do evento não é especificado neste trecho.
+- O outro participante diz nunca ter ido a Bangkok e demonstra interesse em um ingresso.
+- Exceção importante: persistência é uma característica de uma subclasse, não requisito de todo agente.
+
+## 3. Interfaces mais simples e aprender perguntando à IA (03:16:47–03:18:04)
+
+- **[opinião]** As interfaces atuais de agentes são consideradas muito mais simples que as anteriores.
+- **[relatado]** OpenClaw é descrito como confuso e difícil de operar por um participante que não aprendeu a usá-lo.
+- **[opinião]** O Grok Bot teria uma interface visual agradável.
+- Fluxo descrito para Grok Bot: baixar o aplicativo, criar bots e pedir tarefas.
+- Um participante admite ainda não dominar a ferramenta.
+- Ele relata estar lendo documentação associada à SpaceX.
+- **[opinião]** Usar produto ligado à SpaceX é percebido como especialmente atraente/prestigioso.
+- O outro participante sustenta que ler documentação não é necessário.
+- A dúvida prática era como fornecer uma skill ao bot.
+- **[relatado]** A documentação indicaria que o sistema aprende a partir do que o usuário lhe diz.
+- Não haveria um botão específico de skill para clicar ou inspecionar.
+- A ausência de botão gera frustração em quem espera interface tradicional.
+- A resposta conceitual é que a beleza do paradigma está em conversar, sem depender de botões.
+- **[procedimento]** Método de aprendizagem relatado: perguntar diretamente o que é uma skill.
+- **[procedimento]** Fazer perguntas de continuação até a explicação ficar clara.
+- **[procedimento]** Tratar a IA como interlocutor de estudo, em diálogo semelhante ao de uma conversa humana.
+- **[procedimento]** Pedir um joguinho para praticar o conceito aprendido.
+- **[procedimento]** Pedir formas práticas de compreender/aplicar o tema.
+- A expressão conceitual é “extrair” ensino da IA por perguntas e exercícios, não apenas consumir documentação.
+- Maneira de pensar: interface conversacional substitui descoberta por menus; aprendizagem vira interrogatório iterativo e prática gerada sob demanda.
+
+## 4. Claude em servidor, auto-reparo e analogia do funcionário (03:18:04–03:19:04)
+
+- Nome citado: Well Costa.
+- **[relatado]** Well Costa teria uma agência chamada, com incerteza, Kestra.
+- **[relatado]** A agência venderia contas.
+- Nome citado: Direct Ads, associado ao mesmo contexto, sem detalhamento operacional.
+- **[relatado]** Well Costa também teria um podcast ligado à VTurb, exibido em tela durante a gravação.
+- Problema prático: ao atribuir tarefa ao Claude local, fechar o laptop interrompe a execução; a máquina precisa permanecer ligada.
+- **[procedimento relatado]** A solução atribuída a Well Costa é instruir o próprio Claude a instalar-se em servidor ou máquina virtual.
+- Assim, ele continuaria rodando sem depender do laptop aberto.
+- **[procedimento relatado]** Se algo quebrar, a instrução é mandar o Claude consertar.
+- A simplicidade da solução é enfatizada como quase óbvia depois de enunciada.
+- **[hipotético/relatado]** Diante de uma recusa ou impossibilidade inicial, o usuário insiste para que o sistema resolva o bloqueio.
+- **[relatado]** O sistema então encontraria um caminho e corrigiria o necessário.
+- A heurística operacional é delegar também a remoção de obstáculos, não só a tarefa final.
+- **[opinião]** Claude é chamado de melhor funcionário, em sentido metafórico e superlativo.
+- Caveat implícito: não são discutidos neste trecho permissões, segurança, custo, auditoria, backups ou risco de auto-modificação.
+
+## 5. Futuro organizacional: uma pessoa, vários agentes (03:19:05–03:20:52)
+
+- Produtos/categorias citados como representantes do nível de agente: Grok Bot e Muse, da Meta.
+- **[previsão]** Empresas de uma só pessoa se tornariam mais comuns.
+- **[previsão]** Uma pessoa comandaria vários agentes.
+- **[previsão]** Em empresas grandes, cada área teria uma pessoa controlando um “exército” de agentes.
+- **[previsão]** Haveria uma pessoa responsável por feedback e toque humano.
+- **[previsão]** Agentes executariam grande parte das operações.
+- **[previsão]** Agentes também assumiriam parcela relevante do trabalho criativo.
+- O outro participante concorda em direção, mas duvida da velocidade.
+- Primeira condição para criatividade plena: outros tipos de modelo precisam evoluir.
+- É retomada uma discussão anterior sobre a dimensão contextual dos modelos, sem redefini-la neste trecho.
+- Segunda condição: empresas precisam adotar a tecnologia.
+- Adoção empresarial é difícil por causa do custo de troca.
+- O custo de troca específico de um agente é treiná-lo até compreender a empresa.
+- **[opinião]** Fazer onboarding de agente seria mais difícil que fazer onboarding de funcionário humano.
+- **[opinião]** Grandes empresas de IA estariam mais concentradas em evoluir modelos do que em resolver esse problema de implantação/contexto.
+- Daí decorreria uma lacuna de oportunidade considerada enorme.
+- Maneira de pensar: capacidade do modelo não basta; contexto organizacional, custo de mudança e adoção determinam o ritmo real.
+
+## 6. Empresas de implantação de IA e o caso brasileiro citado (03:20:52–03:22:25)
+
+- **[relatado, não verificado]** Existiriam empresas avaliadas em bilhões de dólares cuja atividade central é venda/implementação empresarial de IA.
+- O participante enfatiza “bilhões” com B, mas não fornece nomes nem números exatos.
+- **[relatado]** Essas empresas entram na companhia cliente, aplicam a solução e deixam agentes funcionando nas ferramentas.
+- O participante diz ter esquecido os nomes dessas empresas.
+- **[relatado]** Um amigo estaria lançando operação semelhante no Brasil.
+- Há preocupação editorial sobre poder ou não divulgar a informação.
+- Nomes citados para eventual corte e consulta interna: Thiago e Renata.
+- Canal citado para perguntar: Slack.
+- O motivo é evitar prejudicar o amigo ou expor lançamento antes da hora.
+- Em seguida, o nome é dito: Artur Ribas.
+- Empresa/projeto citado: Ribas AI.
+- **[relatado]** Artur Ribas estaria implementando no Brasil o mesmo modelo de negócio observado fora.
+- Um participante corrige a ideia de cópia para implementação local do modelo.
+- Pergunta operacional: a empresa implementa agentes próprios ou agentes de terceiros?
+- Resposta: o participante não sabe; supõe que sejam agentes próprios.
+- Ele reconhece que implementar agentes de qualquer origem também seria uma boa ideia.
+- Observação: por trás, provavelmente existe modelo de alguma empresa fornecedora.
+- **[opinião]** O mercado é considerado enorme porque a dificuldade de implantação é o gargalo central.
+- Artur Ribas é elogiado como genial e excepcionalmente capaz.
+- Também é descrito, em tom jocoso, como alguém que provoca/mexe com todos.
+- Permanece a ressalva de que, se a divulgação não for permitida, o trecho deveria ser cortado; se for, o nome já ficou registrado.
+- Caveat: nenhum dado de receita, clientes, produto, tecnologia ou estágio da Ribas AI é apresentado.
+
+## 7. Por que implantar agente numa empresa é difícil (03:22:25–03:24:26)
+
+- **[hipotético]** Imagine chegar hoje a uma empresa para implantar um agente.
+- Toda empresa possui informações e conceitos exclusivos.
+- Primeiro exemplo: seus funcionários específicos.
+- Só aquela empresa tem aquelas pessoas, com aqueles nomes, cargos e ocupações.
+- Segundo exemplo: vocabulário próprio.
+- Um processo, etapa ou objeto pode receber nome interno que só faz sentido ali.
+- Exemplo de termo: Sticky Name.
+- **[relatado]** Se o criador não tivesse explicado Sticky Name ao mercado brasileiro e ao público em geral, usaria o termo apenas internamente.
+- Há termos conhecidos e usados somente dentro de cada companhia.
+- Há processos executados de uma maneira específica porque aquela maneira funciona naquele contexto.
+- Há pessoas responsáveis por executar esses processos.
+- Para integrar-se, o agente precisa saber quem é cada funcionário.
+- Precisa saber o cargo de cada um.
+- Precisa entender relações entre cargos e pessoas.
+- Precisa entender como uma função se conecta a outra.
+- Precisa saber o que cada pessoa faz.
+- Precisa saber como cada pessoa faz.
+- Precisa saber quais resultados são esperados de cada pessoa.
+- Precisa modelar relações entre todas essas entidades, não apenas listá-las.
+- Exemplo de fluxo em operação de copy:
+  - O copywriter fornece material ao especialista.
+  - O especialista grava a partir desse material.
+  - A gravação vai para o editor.
+  - Depois da edição, o material retorna ao copywriter para revisão.
+- Tudo possui ordem e múltiplas conexões.
+- **[opinião]** Essa rede de relações é a maior dor de cabeça na construção de agente empresarial de IA.
+- O nome dado ao problema é ontologia.
+- Maneira de pensar: empresa não é pilha de documentos; é grafo de pessoas, termos, processos, responsabilidades, sequências e expectativas.
+
+## 8. Conceitos de copy variam e o modelo genérico não conhece a definição local (03:24:26–03:26:02)
+
+- A discussão passa da empresa em geral para a ferramenta que o convidado vem desenvolvendo.
+- **[relatado]** Perguntar hoje ao Claude o que é Sticky Name não produziria a definição do criador, porque o termo não estaria no conhecimento genérico.
+- Perguntar o que é hook provavelmente produziria alguma resposta.
+- Caveat: essa resposta pode não corresponder ao modo como o convidado define e usa hook.
+- Perguntar o que é tese de marketing também pode gerar resposta genérica.
+- Caveat: novamente, pode divergir da definição operacional dele.
+- Angle é exemplo de conceito com definições diferentes entre pessoas.
+- Big idea também recebe definições diferentes conforme o praticante.
+- Conceitos do domínio são variáveis, não estáveis por natureza.
+- Logo, a interpretação interna do Claude tende a diferir da interpretação do especialista.
+- É citado um vídeo compartilhado anteriormente envolvendo Alexandr Wang e David Senra.
+- **[relatado]** Nesse vídeo, ao explicar a construção do Muse, a primeira providência teria sido montar uma tabela com tudo que o agente precisava saber.
+- O convidado diz ter feito algo equivalente: inventariar tudo que sua IA precisa conhecer.
+- Antes da formalização, ele listava capacidades e regras:
+  - Como pesquisar de determinada maneira.
+  - Como construir um briefing de determinado tipo.
+  - Como escrever determinada peça.
+  - Como tratar VSLs sem mecanismo do problema.
+  - Como tratar VSLs com mecanismo do problema.
+  - Como variar a abordagem para renda extra.
+  - Como variar a abordagem para emagrecimento.
+  - Como variar a abordagem para o Brasil.
+- A lista pretendia ser exaustiva: absolutamente tudo que o agente precisaria saber.
+- Dentro desse inventário surge a pergunta mais básica: quais conceitos existem nesse universo?
+- Maneira de pensar: antes de automatizar tarefas, mapear o mundo conceitual que torna as tarefas inteligíveis.
+
+## 9. Inventário conceitual e definição ontológica (03:26:02–03:28:33)
+
+- Conceitos citados no inventário inicial:
+  - Dor.
+  - Benefício.
+  - Desejo.
+  - Problema.
+  - Crença.
+  - Ângulo.
+  - Hook/gancho.
+  - Fascinação.
+  - Mecanismo único do problema.
+  - Mecanismo único da função, corrigido em seguida para mecanismo único da solução.
+  - Produto.
+  - Oferta.
+- A lista é apresentada como exemplos de “todos os conceitos” do universo, mas não é demonstrada como taxonomia completa neste trecho.
+- Depois de listar conceitos, é preciso definir cada um.
+- Para cada conceito, registrar o que ele significa.
+- Para cada conceito, registrar outros nomes pelos quais pode ser chamado.
+- Exemplo: big idea também pode aparecer como ideia, conceito ou grande ideia.
+- Exemplo: VSL também pode ser chamada de video sales letter ou carta de vendas em vídeo.
+- Usuários diferentes procuram e nomeiam a mesma coisa de maneiras diferentes.
+- Portanto, aliases precisam estar explícitos para busca e interpretação.
+- Para cada conceito, registrar também o que ele não é.
+- Para cada conceito, registrar diferenças em relação a conceitos vizinhos.
+- Distinção exemplificada:
+  - Big idea não é angle.
+  - Angle é a perspectiva pela qual uma informação é apresentada.
+  - Big idea é a razão que faz alguém, dentro ou fora do nicho, parar para assistir.
+- Essas são definições operacionais do participante, não definições universais consensuais.
+- **[procedimento relatado]** A definição é registrada em arquivo TypeScript.
+- TypeScript é explicado de forma simples como uma linguagem.
+- Estrutura de cada verbete conceitual:
+  - Nome do conceito.
+  - O que é.
+  - Aliases/nomes alternativos.
+  - O que não é.
+  - Diferenças para outros conceitos do sistema.
+- Definição de ontologia dada na conversa: definir rigorosamente um conceito pelo que é, pelo que não é e pelos nomes que pode receber.
+- O exemplo de big idea é apenas um ponto; o trabalho se estende a todo o vocabulário de copy e negócios utilizado.
+- Depois de criar conceitos, eles são colocados em banco de dados.
+- Em seguida, conceitos precisam ser relacionados entre si.
+- Essa estrutura é chamada de banco de dados relacional.
+- Exemplo de relações:
+  - Big idea relaciona-se com angle.
+  - Big idea relaciona-se com hook.
+  - Big idea relaciona-se com lead.
+- Ao construir relações, o sistema passaria a entender o domínio.
+- Entender, aqui, significa saber o que cada coisa é, o que não é e como se conecta às demais.
+- Só então faz sentido criar uma skill, por exemplo, para encontrar a big idea.
+- A skill funciona melhor porque o sistema já possui definição prévia do objeto que deve encontrar.
+- Maneira de pensar: ontologia é pré-condição semântica; skill é operação sobre um mundo já definido.
+
+## 10. Ontologia não é fine-tuning do modelo (03:28:33–03:29:03)
+
+- O anfitrião interpreta a técnica como uma espécie de fine-tuning.
+- A interpretação dele: tornar específico o uso de um modelo genérico por meio de definições e termos próprios.
+- O convidado corrige: não é exatamente fine-tuning.
+- Fine-tuning pertence à camada do modelo.
+- A ontologia pertence à camada de conhecimento do agente.
+- Ela funciona como forma de orientar/dirigir melhor o modelo.
+- Analogia aceita com ressalva: seria como um fine-tuning no nível do agente, não no nível dos pesos do modelo.
+- Distinção central:
+  - Modelo genérico permanece genérico.
+  - Agente recebe semântica local, definições e relações.
+  - Especificidade emerge da camada de conhecimento e das ferramentas/skills construídas sobre ela.
+
+## 11. Crítica ao mercado: vibe coding sem fundação semântica (03:29:03–03:31:45)
+
+- Pergunta: empresas de marketing direto que implementam IA e estão tendo sucesso fazem ontologia?
+- **[opinião relatada]** Resposta categórica: nenhuma das conhecidas pelo convidado faz isso.
+- Pergunta: elas se beneficiariam?
+- **[opinião]** Resposta: totalmente.
+- Caveat imediato: nem todos automatizam errado e nem em todos os mercados.
+- Há pessoas inteligentes fazendo da maneira considerada correta.
+- Restrição do juízo: olhando para o mercado deles e para todos que o convidado conhece/viu, a automação estaria sendo feita errada.
+- Padrão criticado: vibe coding impulsivo de sistemas.
+- **[hipotético]** A pessoa decide construir um dashboard de análise e pede ao Claude que o construa.
+- **[hipotético]** A pessoa decide construir um sistema para alguma função e pede a implementação.
+- Ela itera até ver algo funcionando visualmente.
+- O resultado parece bonito e operacional na demonstração.
+- Problema: ao entrar no mundo real, o sistema quebra de várias maneiras.
+- O sucesso inicial do vibe coding não prova robustez.
+- **[hipotético]** Construir agente para escrever VSLs é possível nessa abordagem.
+- Em algum ponto, porém, ele produzirá uma VSL conceitualmente errada.
+- Exemplo de erro inventado para ilustrar:
+  - Treina-se o agente de um jeito.
+  - Pede-se uma VSL de renda extra.
+  - O agente atribui a falta de dinheiro a uma bactéria intestinal que sabotaria a riqueza da pessoa.
+- O erro é mistura indevida de mecanismo típico de outro nicho com promessa financeira.
+- Causa atribuída: o sistema não entende relações e conceitos.
+- **[modelo mental do participante]** A IA/modelo não raciocina como ser vivo; interpreta texto e prevê a próxima palavra a partir do que foi dito.
+- Se as relações corretas não forem mostradas, ele executará tarefas de modos errados variados.
+- Na primeira execução de algo vibe-codado, pode funcionar.
+- Ao escalar, quebra em muitos pontos.
+- O argumento vale para agente comercial vendido a terceiros.
+- Também vale para agente de uso diário interno.
+- **[hipotético]** Automatizar edição, tráfego e métricas para reduzir equipe exige saber quem é o head de edição.
+- Sem isso, o agente pode enviar material para o financeiro em vez da pessoa certa.
+- Sem fundação ontológica definida e estabilizada, o sistema não funcionaria de forma confiável.
+- Fundação mínima exigida:
+  - O que cada coisa é.
+  - O que cada coisa não é.
+  - Relações entre as coisas.
+- Maneira de pensar: demo visual é evidência fraca; escala expõe erros semânticos e de roteamento que a interface esconde.
+
+## 12. Evals: a parte mais difícil é saber se o sistema entendeu (03:31:45–03:35:20)
+
+- Definir ontologia leva tempo, mas não é a parte mais complicada.
+- A parte mais difícil é avaliação.
+- O termo técnico é evals, abreviação de evaluations/avaliações.
+- Problema: depois de definir crença, como saber se o sistema realmente sabe o que é e o que não é uma crença?
+- Problema análogo: depois de definir lead, como saber se ele reconhece lead e não-lead?
+- A resposta não é presumir compreensão a partir da definição escrita.
+- **[procedimento]** Criar um gabarito, chamado de answer key.
+- **[exemplo de procedimento]** Tomar cinquenta VSLs.
+- O número cinquenta é exemplo de tamanho de conjunto, não regra universal declarada.
+- O especialista, que sabe executar a tarefa, marca manualmente onde está a lead em cada VSL.
+- Esse conjunto marcado vira gabarito.
+- Entrega-se o gabarito a um modelo, exemplificado pelo Claude.
+- Instrui-se o Claude a duplicar o material removendo as marcações do que é lead.
+- A cópia de teste contém apenas o texto bruto.
+- Aciona-se outro modelo/subagente que não tem acesso ao gabarito.
+- Esse subagente recebe somente o conceito ontológico de lead.
+- Pede-se que ele localize a lead com base apenas nesse conceito.
+- Se ele apontar como lead um trecho que na verdade pertence à história, o erro fica detectável.
+- O Claude orquestrador compara a resposta com o gabarito.
+- A comparação revela divergência entre classificação do modelo e classificação do especialista.
+- Surge a analogia com reinforcement learning.
+- **[distinção relatada]** Reinforcement learning é técnica de treinamento no nível do modelo.
+- O procedimento descrito seria quase reinforcement learning no nível do agente.
+- Ao ver a resposta errada, o Claude pode alterar sozinho a descrição ontológica do conceito.
+- Ele itera a descrição até as respostas dos modelos coincidirem com as do gabarito humano.
+- Objetivo: definição que produza classificações alinhadas ao especialista em casos não rotulados para o executor.
+- Caveat de sobreajuste:
+  - O modelo pode aprender apenas características daquelas cópias específicas.
+  - Se todas as leads do gabarito começarem com descoberta, ele pode definir lead como trecho que começa com uma nova descoberta.
+  - Assim, pode falhar ao reconhecer uma lead de história.
+- É preciso verificar se a definição não ficou específica demais para o gabarito.
+- O processo exige continuar testando e observando.
+- Se a definição ficar geral o bastante para identificar todos os tipos de lead, interpreta-se que o Claude criou definição melhor e mais específica do conceito.
+- “Mais específica” aqui significa operacionalmente precisa, não estreita a ponto de memorizar exemplos.
+- O mesmo procedimento deve ser repetido para lead, história, mecanismo e todos os demais conceitos.
+- Somente com ontologia definida e capacidade demonstrada de classificar/identificar cada conceito pela descrição, obtém-se fundação considerada excelente.
+- Sobre essa fundação, criam-se skills e ferramentas que executam tarefas.
+- Maneira de pensar: definição sem teste é hipótese; gabarito humano transforma intuição de especialista em critério mensurável.
+
+## 13. Avaliar skills, juiz humano e telemetria de custo (03:35:17–03:36:29)
+
+- Cada skill também precisa ser avaliada.
+- Avaliação de skill verifica se ela entrega a saída correta.
+- Além de qualidade, mede-se telemetria.
+- Telemetria, na explicação dada, é quanto custa executar cada coisa.
+- **[hipotético]** Usar modelo caro como Opus numa tarefa pode custar sessenta dólares.
+- **[hipotético]** Entregar a mesma tarefa a Mercury ou Luna, descritos como modelos baratos, poderia custar cerca de dois dólares.
+- **[hipotético]** A saída poderia ser a mesma apesar da diferença de custo.
+- Os valores de sessenta e dois dólares são ilustrativos, não tabela de preços verificada.
+- Não são especificados moeda além do símbolo/contexto de dólar, volume de tokens, provedor exato ou condições da tarefa.
+- Procedimento recomendado:
+  - Construir skills e ferramentas.
+  - Medir saídas das skills contra gabarito.
+  - Alternativamente ou complementarmente, usar juiz humano.
+  - Classificar uma lead produzida como boa ou ruim.
+  - Classificar um Sticky Name produzido como bom ou ruim.
+  - Medir qualidade.
+  - Medir custo de cada execução.
+  - Variar modelo.
+  - Variar configuração.
+  - Buscar a execução mais barata que entregue resultado mais próximo do padrão de qualidade.
+- Otimização é bicritério: qualidade suficiente/máxima e custo mínimo, não apenas menor preço.
+- Depois de construir e medir tudo, o agente empresarial é considerado extremamente funcional.
+- **[opinião relatada]** O convidado diz não conhecer ninguém no marketing direto fazendo esse conjunto completo.
+- Caveat: é afirmação baseada na rede/conhecimento dele, não censo de mercado.
+
+## 14. Como o anfitrião aprendeu evals: vaga de emprego e estudo com Claude (03:36:29–03:37:12)
+
+- **[relatado]** Até recentemente, o anfitrião desconhecia conceitos como gabarito/answer key nesse contexto.
+- Ele diz ter aprendido no Twitter a partir de publicação do convidado.
+- O convidado havia divulgado uma vaga.
+- Cargo citado de forma aproximada: engenheiro de IA aplicada, ou algo semelhante.
+- A vaga exigia conhecimento de eval com gabarito.
+- A vaga também mencionava LLM judge, isto é, modelo atuando como juiz.
+- O anfitrião estranhou o nível/tipo de contratação.
+- Ele fez captura de tela da vaga.
+- **[procedimento relatado]** Enviou a captura ao Claude e pediu explicação.
+- Ele aprendeu os conceitos a partir dessa explicação.
+- Tempo relatado: uma ou duas semanas antes da conversa, quando a vaga foi publicada.
+- Plataformas citadas: Instagram e, possivelmente, Twitter.
+- A reação foi reconhecer que o convidado estava avançado no tema e decidir estudar também.
+- Exemplo reforça o método anterior: usar IA para decodificar jargão e acelerar aprendizagem.
+
+## 15. Onde tudo roda: Claude Code, GitHub, backend e interface (03:37:12–03:38:25)
+
+- Pergunta prática do anfitrião: onde roda toda essa estrutura?
+- Alternativas imaginadas por ele:
+  - Tudo dentro do Claude.
+  - Tudo dentro do Grok Bot.
+  - Abrir o Grok Bot, onde já há skills, e inserir a ontologia.
+  - Um repositório GitHub com arquivos.
+  - Um agente rodando dentro do repositório GitHub.
+- Ele quer saber tanto onde a ontologia vive quanto onde é construída.
+- Resposta inicial: depende; há várias camadas.
+- **[relatado]** Para construir, o convidado usa somente Claude Code.
+- **[relatado]** Usa GitHub para armazenar informações.
+- O fluxo é continuar executando Claude Code e salvando o que é produzido.
+- O Claude Code lê os arquivos armazenados e, com isso, torna-se agente específico daquele domínio/empresa.
+- Ele também continua construindo o sistema a partir desses arquivos.
+- Para desenvolvimento, a interface de trabalho é o Claude Code.
+- **[relatado]** No momento da conversa, ele está desenvolvendo o backend.
+- Depois que o backend estiver pronto, será desenvolvida a interface do usuário.
+- A UI servirá para integrar e expor o backend.
+- Distinção importante:
+  - Ambiente de construção pode ser ferramenta de desenvolvedor.
+  - Produto final para usuários pode ter UI própria.
+  - Ontologia pode viver em arquivos/repositório durante construção e em banco na operação.
+
+## 16. Infraestrutura de produção: VMs, banco de dados e separação de camadas (03:38:25–03:41:14)
+
+- Com software/agente pronto, entram várias camadas de infraestrutura.
+- Uma camada é o servidor onde o agente fica hospedado.
+- **[relatado]** A IA do convidado teria máquina virtual própria, de modo comparável ao Grok Bot.
+- É preciso contratar empresas que hospedem essas máquinas para disponibilizar o produto.
+- Ele está avaliando opções de fornecedores.
+- **[relatado]** No momento, usa Orgo.
+- **[opinião/relato]** Orgo é considerado muito caro.
+- Por isso, busca alternativas.
+- Empresa citada: Agent 37.
+- **[relatado, não verificado]** Agent 37 teria entrado recentemente na Y Combinator.
+- **[opinião]** Agent 37 parece interessante ao participante.
+- Essas empresas oferecem máquinas virtuais para agentes.
+- Outra camada citada: Supabase.
+- Supabase hospedaria a camada de dados.
+- No banco ficaria a base onde vive a ontologia.
+- Também ficaria a memória do usuário.
+- Exemplos de dados de usuário:
+  - Quem é o usuário.
+  - ID do usuário.
+  - Características/perfil de cada usuário.
+- Infraestrutura externa para lançar o produto inclui servidor e banco de dados.
+- Na prática, pode incluir múltiplos servidores.
+- Nome citado: Lucas, desenvolvedor que trabalha com o convidado.
+- Lucas recebe agradecimento/menção positiva.
+- **[relatado]** O convidado já foi desenvolvedor, mas parou de programar há algum tempo.
+- Lucas continuou programando e conhece mais a parte de infraestrutura.
+- Lucas avalia o que é melhor ou pior nessa camada.
+- Isso inclui segurança da informação.
+- A responsabilidade principal por infraestrutura é atribuída a Lucas.
+- Possibilidades arquiteturais mencionadas:
+  - Manter skills e ferramentas em um servidor.
+  - Manter dados em outro servidor para consulta pelo modelo.
+  - Manter dados de usuário em banco de dados.
+  - Manter dados da ontologia em tipo diferente de banco de dados.
+- A configuração exata varia conforme o caso.
+- Para uso local dentro da própria empresa, sem vender produto, a receita é mais simples:
+  - Construir tudo com Claude Code.
+  - Usar repositório privado no GitHub.
+- Para rodar em máquina persistente separada, usar servidor distinto do computador pessoal.
+- Assim, o computador pessoal pode ser desligado e o agente continua.
+- Opção: alugar máquina virtual, como as da Orgo.
+- Opção: comprar Mac Mini ou outro computador para manter o sistema rodando localmente.
+- Um participante manifesta desejo de comprar Mac Mini e acha atraente ter máquina em casa rodando vinte e quatro horas por dia, sete dias por semana.
+- O outro diz estar procurando comprar um Mac Studio.
+- **[opinião]** Mac Studio é descrito como máquina extremamente potente.
+- **[relatado]** O modelo avaliado custaria cerca de sessenta mil reais.
+- Caveat: preço varia conforme o modelo/configuração.
+- A justificativa para o custo é grande quantidade de RAM.
+- Não são especificados chip, capacidade exata de RAM, armazenamento ou data da cotação.
+- Maneira de pensar: protótipo interno pode viver em arquivos e repositório privado; produto multiusuário exige computação persistente, dados separados, segurança e custo operacional.
+
+## 17. Conselho para empreendedor não se perder na velocidade da IA (03:41:38–03:43:33)
+
+- Pergunta final principal: como navegar a “loucura” da IA quando todo dia surge algo novo?
+- Problema descrito: ao começar a estudar uma coisa, outra já saiu e a anterior parece irrelevante.
+- Mesmo dedicando-se em tempo integral, parece impossível compreender tudo que está acontecendo.
+- O objetivo realista não é estar totalmente atualizado, considerado difícil.
+- Objetivo é ficar menos desatualizado.
+- Objetivo também é lucrar com automações e agentes, não apenas estudar.
+- **[procedimento/recomendação]** Estudar como um agente funciona.
+- **[procedimento/recomendação]** Estudar como funciona a janela de contexto.
+- **[procedimento/recomendação]** Estudar como o modelo funciona.
+- **[procedimento/recomendação]** Estudar o harness, isto é, a estrutura que envolve/orquestra o modelo.
+- **[procedimento/recomendação]** Entender como o harness executa ações.
+- **[procedimento/recomendação]** Entender como ele chama ferramentas.
+- **[procedimento/recomendação]** Entender as diferentes skills.
+- **[procedimento/recomendação]** Entender o que é MCP.
+- Esse conjunto daria base de conhecimento sólida.
+- Depois de compreender os fundamentos, recomenda-se contratar alguém.
+- Perfis citados: engenheiro de dados e engenheiro de IA.
+- Colocar essa pessoa para trabalhar integralmente construindo coisas.
+- Justificativa: há informação demais surgindo o tempo todo para o empreendedor acompanhar sozinho.
+- **[relatado]** Quando o convidado começou a estudar o tema, não conseguia olhar para a própria marca.
+- Ele precisou imergir profundamente para entender o funcionamento.
+- Conclusão: quem trabalha nisso em tempo integral não tem tempo para outra coisa.
+- Exceção/tensão implícita: o dono ainda precisa entender fundamentos para contratar e dirigir, mas não deve tentar ser o executor especializado de tudo.
+- Maneira de pensar: fundamentos estáveis primeiro; especialização contínua delegada a função dedicada.
+
+## 18. Desvio especulativo: era atual, Idade das Trevas e longevidade (03:43:33–03:44:50)
+
+- Os participantes celebram viver em época extraordinária.
+- São mencionados carros voadores como símbolo de futuro.
+- Um participante introduz contrafactual sobre a chamada era das trevas.
+- **[relatado impreciso]** Esse período teria durado quatrocentos ou quinhentos anos, sem certeza.
+- A narrativa simplificada atribui à Igreja a interrupção da ciência e queima de livros.
+- Nessa narrativa, o progresso teria parado.
+- Se o desenvolvimento tivesse continuado, a humanidade estaria tecnologicamente cinco séculos à frente.
+- O ano simbólico resultante seria 2526.
+- Surge a especulação de que já poderíamos ser imortais.
+- Pergunta: seremos imortais até o ano 2500?
+- **[previsão/opinião]** Imortalidade é considerada incerta.
+- **[previsão/opinião]** Nos próximos vinte anos, poderia surgir forma de elevar a expectativa de vida para cerca de duzentos anos.
+- **[relatado, não verificado]** Diz-se que a pessoa que viverá até cento e cinquenta anos já nasceu.
+- A justificativa apresentada é estatística, ligada ao aumento da expectativa de vida.
+- A expectativa variaria conforme o lugar de nascimento.
+- Matematicamente, segundo o participante, essa pessoa já existiria.
+- Há brincadeira de que nascer agora seria timing melhor para longevidade.
+- Um participante afirma ter dez anos a menos que o outro, ou que o outro tem dez anos a mais; a transcrição não permite atribuição segura de idades individuais.
+- Nenhuma fonte científica, estudo ou modelo demográfico é citado.
+- Este bloco é conversa especulativa e humorística, não recomendação técnica ou de copy.
+
+## 19. O que o convidado vende: consultorias, Derick.ai e ausência de produto aberto (03:44:50–03:46:42)
+
+- O anfitrião agradece o tempo no podcast.
+- **[relatado]** O convidado possui Derick.ai.
+- **[relatado]** Ele pretende renomear o projeto porque não gostava de usar o próprio nome.
+- O novo nome não é revelado neste trecho.
+- O anfitrião pergunta como ouvintes podem pagar/contratar o convidado.
+- Alternativas perguntadas: consultoria, mentoria ou venda do LLM/produto.
+- **[relatado]** O convidado se descreve como pessoa muito generalista.
+- Ele oferece consultorias específicas para alguns temas.
+- Consultoria um: construir marca DTC.
+- Consultoria dois: aprender a fazer VSL para atuar como especialista no Brasil.
+- A mesma consultoria de VSL também serve para especialista fora do Brasil.
+- Consultoria três: implementar agentes de IA.
+- **[relatado]** Ele está fazendo uma consultoria de agentes considerada muito boa para o pessoal da Vidi.
+- Nomes associados à Vidi: Braz e Diandra.
+- Eles recebem menção positiva.
+- Nome citado: Rodrigo, que trabalha com eles e entende de IA.
+- Rodrigo é descrito como muito afiado/capaz.
+- **[relatado]** Não há produto aberto à venda no momento da gravação.
+- Caveat temporal: quando o episódio for assistido, pode já existir algo dele.
+- Possibilidade futura um: curso de VSL mencionado anteriormente na conversa.
+- Possibilidade futura dois: algo voltado a marcas/DTC.
+- Canal para acompanhar: Instagram.
+- Handle citado: `@derickcarneiroo`, com dois “o” no final.
+- O handle apareceria na tela.
+- **[relatado]** Ele diz não vender muita coisa.
+- **[hipótese promocional/humorística]** Dependendo de quando a pessoa assistir, talvez nem precise aprender, porque o Derick AI já terá sido lançado oficialmente.
+- A promessa jocosa é apertar botões e deixar o sistema gerar dinheiro.
+- Não são apresentados preço, formato, duração, entregáveis ou resultados das consultorias.
+- Exceção importante: apesar da ambição do produto de IA, a oferta comercial imediata relatada é consultoria, não software aberto.
+
+## 20. Encerramento editorial e piadas recorrentes (03:46:42–03:48:28)
+
+- O anfitrião elogia o convidado como ótimo e divertido.
+- A conversa é descrita como engraçada e intelectualmente interessante.
+- Há trocadilho com big idea para qualificar o episódio.
+- **[relatado]** Existem outros podcasts com Derick no canal da VTurb.
+- Esses outros episódios seriam mais focados em copy.
+- O episódio atual cobriu futuro do mercado digital, IA e temas amplos.
+- A intenção declarada era entender o que Derick está fazendo e transmitir isso ao público.
+- Chamada para seguir Derick no Instagram.
+- Chamada para curtir o vídeo e inscrever-se no canal.
+- Piada: se o canal crescer, haverá dinheiro para contratar alguém melhor que Anderson.
+- Anderson é alvo de brincadeira sobre demissão.
+- **[relatado]** É o quarto podcast em que o anfitrião diz que demitiria Anderson.
+- Ele reconhece a repetição da piada e diz que vai parar.
+- Nome citado: Samuel, primo frequentemente mencionado pelo anfitrião.
+- Samuel recebe menção positiva.
+- **[relatado]** Samuel está operando/testando low ticket no momento.
+- O anfitrião menciona grupos de WhatsApp dos quais participa ocasionalmente.
+- Grupo citado: DTC Mafia, com alguma incerteza no nome exato.
+- O grupo seria de Jadiel.
+- Jadiel recebe menção positiva.
+- Samuel estaria presente nesse grupo.
+- Piada: Samuel está em todos os grupos; só falta ganhar dinheiro.
+- **[relatado]** Samuel já ganhou algum dinheiro como copywriter júnior.
+- Área citada: nutra, trabalhando para fora do Brasil.
+- Depois, por motivo não explicado, ele saiu dessa atividade.
+- Testou ofertas low ticket.
+- O dinheiro acabou.
+- Ele teria levantado capital novamente, segundo relato com incerteza.
+- Está testando de novo, em processo.
+- A expectativa expressa é que eventualmente funcione.
+- Caveat: valores, ofertas, prazos e resultados de Samuel não são especificados.
+
+## 21. Prova de audiência até o fim e prêmio da caneca (03:48:28–03:49:37)
+
+- **[procedimento de engajamento]** Para identificar quem assistiu até o fim, pede-se um comentário com uma expressão-código equivalente a “E.T. careca”.
+- A finalidade é comprovar conclusão do episódio.
+- O anfitrião promete presente a quem comentar.
+- Inicialmente, sugere enviar algo da VTurb para a casa da pessoa.
+- Ele percebe que a promessa pode dar errado se muita gente comentar.
+- Regra corrigida: somente a primeira pessoa a comentar/finalizar ganha.
+- Pede-se não avisar outras pessoas, para preservar a corrida pelo primeiro comentário.
+- Prêmio: uma caneca exibida na gravação.
+- A caneca é descrita como rara e especial.
+- Usos brincalhões citados: café, vinho, cerveja ou qualquer bebida.
+- O anfitrião enumera muitas características e benefícios em tom de paródia de pitch.
+- O convidado pede, brincando, a matriz de benefícios.
+- Reforço da regra: apenas o primeiro comentário válido ganha.
+- Se alguém já comentou antes, os demais não ganham.
+- A técnica é chamada, em tom humorístico, de técnica de bônus/escassez.
+- Se fossem muitas canecas, o custo seria absurdo.
+- Piada de custo: pagaria um mês inteiro de VTurb só em canecas.
+- O episódio permaneceria publicado indefinidamente, aumentando o risco se a regra não fosse limitada ao primeiro.
+- Maneira de pensar: código de comentário mede retenção até o fim; escassez de um único prêmio limita custo e cria urgência, mas a mecânica é apresentada como brincadeira, não estudo de conversão.
+
+## 22. Mensagem final: seguir a curiosidade e aprender profundamente (03:49:37–03:51:34)
+
+- O anfitrião pede mensagem final olhando para a câmera.
+- Ele libera qualquer tom, inclusive mandar o público “se ferrar”, em brincadeira.
+- O convidado escolhe mensagem séria sobre sua fase generalista.
+- Ele relata estar falando de muitos temas e vivendo muitas coisas.
+- Observação autobiográfica: sempre que fez isso na vida, as coisas correram muito bem.
+- Linha do tempo relatada:
+  - Aos dez anos, começou um canal no YouTube.
+  - Persistiu no canal.
+  - Aprendeu a editar vídeo.
+  - Aprendeu a fazer thumbnails.
+  - Depois entrou em hacking.
+  - Depois programação.
+  - Depois marketing.
+  - Depois copy.
+  - Agora IA e muitos outros assuntos.
+- Essas explorações o levaram a bons caminhos.
+- Geraram boas conexões.
+- Contatos da época de programador estão voltando a aparecer.
+- A interpretação retrospectiva é que seguir a curiosidade e fazer muitas coisas produziu bons resultados.
+- Conselho final: seguir a própria curiosidade.
+- Conselho final: procurar aprender as coisas profundamente.
+- Caveat: é aceitável “derreter um pouco o cérebro” com conteúdo leve, em sentido figurado.
+- Mas recomenda absorver conteúdo mais profundo para ficar mais inteligente e realizar mais.
+- O anfitrião aprova a mensagem.
+- Programa citado: Scaling Secrets.
+- **[relatado]** Scaling Secrets é o podcast da VTurb.
+- **[relatado]** Próximo encontro seria na terça-feira seguinte, às 17h.
+- Chamada final para curtir e inscrever-se no canal da VTurb.
+- Benefício prometido ao assinar: receber novos episódios na caixa de entrada.
+- Justificativa: audiência ajuda a trazer melhores convidados.
+- Dois outros episódios de Scaling Secrets seriam exibidos na tela para assistir em seguida.
+- Encerramento com agradecimento e despedida.
+
+## 23. Estruturas e maneiras de pensar consolidadas
+
+- **Escada de automação:** skill pontual → workflow → agente que encadeia tarefas → agente persistente sempre ativo.
+- **Analogia do funcionário:** valor cresce quando o sistema recebe acesso, contexto, responsabilidade e múltiplas entregas.
+- **Fundação antes da operação:** definir conceitos e relações antes de criar skills que manipulam esses conceitos.
+- **É / não é / aliases:** cada conceito precisa de definição positiva, fronteira negativa e nomes alternativos.
+- **Grafo organizacional:** pessoas, cargos, termos, processos e expectativas são nós e relações, não itens isolados.
+- **Especificidade local:** modelo genérico não conhece vocabulário nem definições operacionais de uma empresa ou especialista.
+- **Camadas:** modelo, conhecimento do agente, skills/ferramentas, backend, UI, servidor/VM e banco de dados têm funções distintas.
+- **Demo versus escala:** funcionamento visual inicial não prova correção semântica nem robustez operacional.
+- **Erro por contaminação de domínio:** sem relações, mecanismo de um nicho pode ser transplantado absurdamente para outro.
+- **Gabarito humano:** especialista marca exemplos para transformar julgamento tácito em critério de avaliação.
+- **Executor cego:** subagente sem gabarito testa se a definição, sozinha, orienta classificação correta.
+- **Iteração da definição:** erros de classificação alimentam revisão da ontologia até alinhamento.
+- **Generalização versus memorização:** conjunto de avaliação precisa cobrir variantes para evitar definição estreita demais.
+- **Qualidade e custo juntos:** telemetria impede usar modelo caro quando modelo barato entrega o mesmo.
+- **Aprendizagem conversacional:** perguntar, pedir exemplos, gerar prática e iterar substitui parte da leitura de documentação.
+- **Delegar o obstáculo:** ao agente pode-se pedir não só a tarefa, mas também consertar o que impede a tarefa.
+- **Custo de troca como gargalo:** adoção empresarial depende de ensinar contexto ao agente, não só de capacidade bruta do modelo.
+- **Fundamentos estáveis:** janela de contexto, harness, ferramentas, skills e MCP são apresentados como base menos perecível que novidades diárias.
+- **Especialista dedicado:** acompanhar IA em profundidade consome tempo integral e compete com operar a marca/empresa.
+- **Curiosidade composta:** repertório aparentemente disperso pode reconectar-se anos depois em novas oportunidades e contatos.
+
+## 24. Números, datas e quantidades citados
+
+- 03:12:14–03:51:34: intervalo temporal aproximado do trecho.
+- Dias 9 e 10 de dezembro: evento em Bangkok, ano não informado.
+- Quarto podcast: número de vezes em que a piada de demitir Anderson teria sido feita.
+- Cinquenta VSLs: exemplo de conjunto para gabarito de lead.
+- Sessenta dólares: custo hipotético de execução com modelo caro exemplificado por Opus.
+- Dois dólares: custo hipotético aproximado com Mercury ou Luna para saída equivalente.
+- Uma ou duas semanas: tempo entre publicação da vaga e aprendizagem dos conceitos pelo anfitrião.
+- Vinte e quatro horas por dia, sete dias por semana: regime desejado para Mac Mini doméstico.
+- Sessenta mil reais: preço aproximado do Mac Studio avaliado, dependente da configuração.
+- Quatrocentos ou quinhentos anos: duração incerta atribuída à era das trevas na especulação.
+- Cinco séculos: avanço tecnológico contrafactual imaginado.
+- Ano 2526: marco simbólico desse contrafactual.
+- Ano 2500: horizonte perguntado para imortalidade.
+- Vinte anos: horizonte para possível expectativa de vida em torno de duzentos anos.
+- Duzentos anos: expectativa de vida futura especulada.
+- Cento e cinquenta anos: idade que alguém já nascido supostamente alcançaria.
+- Dez anos: diferença de idade entre participantes, sem atribuição segura.
+- Dez anos de idade: início do canal de YouTube do convidado.
+- Bilhões de dólares: avaliação genérica de empresas de implantação empresarial de IA, sem nomes ou valores exatos.
+- Dois “o” finais: grafia do handle de Instagram citado.
+- Um mês de VTurb: comparação humorística para custo de enviar canecas demais.
+- Terça-feira às 17h: horário relatado do próximo episódio.
+- Dois episódios: recomendações exibidas ao final.
+
+## 25. Nomes, produtos, empresas e termos citados
+
+- Claude.
+- Claude Code.
+- Grok Bot.
+- OpenClaw.
+- Muse.
+- Meta, como empresa associada ao Muse na conversa.
+- SpaceX, associada à documentação/produto mencionado pelo participante.
+- Well Costa.
+- Kestra, nome de agência citado com incerteza.
+- Direct Ads.
+- VTurb.
+- Thiago.
+- Renata.
+- Slack.
+- Artur Ribas.
+- Ribas AI.
+- Sticky Name.
+- Alexandr Wang.
+- David Senra.
+- TypeScript.
+- Opus.
+- Mercury.
+- Luna.
+- Twitter.
+- Instagram.
+- Orgo.
+- Agent 37.
+- Y Combinator.
+- Supabase.
+- Lucas.
+- Mac Mini.
+- Mac Studio.
+- MCP.
+- Derick.ai.
+- Vidi.
+- Braz.
+- Diandra.
+- Rodrigo.
+- Anderson.
+- Samuel.
+- DTC Mafia, nome de grupo citado com incerteza.
+- Jadiel.
+- Scaling Secrets.
+- Photoshop.
+- GTA Five.
+- Black Ops Two.
+- GitHub.
+- WhatsApp.
+- Bangkok.
+- Brasil.
+
+## 26. Caveats, exceções e limites que não devem ser perdidos
+
+- Nem todo agente precisa ser persistente; workflow delimitado também pode ser agente.
+- Nem toda tarefa precisa de agente; skill única basta para transformação simples.
+- Superlativos sobre OpenClaw e projeto de engenharia reversa são relatados com hesitação e sem prova.
+- Jogos e Photoshop em navegador são relatos surpreendentes, sem URL, método ou verificação.
+- Interface simples não elimina necessidade de entender fundamentos.
+- Ausência de botão de skill pode frustrar quem espera controles explícitos.
+- Claude em servidor resolve continuidade, mas o trecho não discute segurança, permissões ou auditoria.
+- Previsão de empresas de uma pessoa é contestada quanto à velocidade pelo outro participante.
+- Criatividade do agente depende de evolução contextual dos modelos e adoção empresarial.
+- Onboarding de agente é apresentado como mais difícil que o de funcionário.
+- Empresas bilionárias de implantação não são nomeadas.
+- Não se sabe se a Ribas AI implementa agentes próprios ou de terceiros.
+- Definições de big idea, angle, hook e tese de marketing são operacionais e variáveis entre praticantes.
+- Inventário de conceitos citado não é prova de taxonomia completa.
+- Ontologia não é fine-tuning de pesos do modelo; é camada de conhecimento do agente.
+- A afirmação de que ninguém no marketing direto faz ontologia/evals é limitada ao conhecimento do convidado.
+- Nem todos os mercados e nem todas as pessoas automatizam errado.
+- Vibe coding pode funcionar na primeira execução e ainda assim quebrar em escala.
+- Exemplo da bactéria intestinal em VSL de renda extra é ilustração hipotética de erro, não caso documentado.
+- Cinquenta VSLs são exemplo, não tamanho obrigatório de gabarito.
+- Evals podem sobreajustar a definição aos exemplos se as variantes forem pouco diversas.
+- Lead de descoberta e lead de história precisam ambos ser reconhecidos para demonstrar generalização.
+- Custos de sessenta e dois dólares são hipotéticos e sem condições de medição.
+- Arquitetura de produção varia; separação de servidores e bancos não é receita única.
+- Preço do Mac Studio depende da configuração e não vem acompanhado de especificações completas.
+- Estar totalmente atualizado em IA é tratado como objetivo irrealista.
+- Contratar especialista não elimina a necessidade de o dono entender fundamentos.
+- Especulações sobre Idade das Trevas, imortalidade e longevidade não têm fontes no trecho.
+- Derick.ai seria renomeado, mas o novo nome não é revelado.
+- Não havia produto aberto no momento relatado; ofertas futuras eram possibilidades.
+- Promessa de apertar botões e gerar dinheiro é humorística/promocional, sem evidência ou garantia.
+- Prêmio da caneca vale só para o primeiro comentário, não para todos que assistirem até o fim.
+- Conselho de seguir curiosidade vem acompanhado de exigência de profundidade, não de consumo superficial ilimitado.
+
+## Checklist de cobertura
+
+- [x] Skill em projeto do Claude e exemplo de transcrição de podcast.
+- [x] Agente com VM/sandbox e acesso hipotético ao WhatsApp.
+- [x] Diferença entre skill, agente de workflow e agente persistente.
+- [x] OpenClaw como ponto de inflexão relatado.
+- [x] Projeto de engenharia reversa e exemplos Photoshop, GTA Five e Black Ops Two.
+- [x] Muse como assistente persistente, lembretes de clientes e monitoramento de passagens.
+- [x] Evento em Bangkok nos dias 9 e 10 de dezembro.
+- [x] Interfaces OpenClaw versus Grok Bot e documentação associada à SpaceX.
+- [x] Aprender IA perguntando, pedindo explicações e prática gerada.
+- [x] Well Costa, Kestra, Direct Ads e Claude instalado em servidor/VM.
+- [x] Auto-reparo delegado ao Claude e analogia do melhor funcionário.
+- [x] Previsão de empresas de uma pessoa e áreas com exércitos de agentes.
+- [x] Objeção de velocidade, contexto, adoção e custo de troca.
+- [x] Empresas bilionárias de implantação empresarial de IA.
+- [x] Artur Ribas, Ribas AI e incerteza sobre agentes próprios ou de terceiros.
+- [x] Dificuldade de implantar agente por funcionários, vocabulário e processos únicos.
+- [x] Relações copywriter–especialista–editor–copywriter.
+- [x] Ontologia como problema central de integração empresarial.
+- [x] Sticky Name, hook e tese de marketing como conceitos não conhecidos na definição local.
+- [x] Vídeo com Alexandr Wang e David Senra e tabela do que o agente precisa saber.
+- [x] Inventário de tarefas, variantes de VSL, nichos e Brasil.
+- [x] Inventário de conceitos de copy e oferta.
+- [x] Aliases de big idea e VSL.
+- [x] Definição de ontologia por é, não é, aliases e diferenças.
+- [x] Distinção operacional entre big idea e angle.
+- [x] Arquivo TypeScript, banco de dados e banco relacional.
+- [x] Relações big idea–angle–hook–lead.
+- [x] Ontologia versus fine-tuning no modelo e no agente.
+- [x] Crítica ao vibe coding e à automação sem fundação semântica.
+- [x] Erro hipotético da bactéria intestinal em VSL de renda extra.
+- [x] Risco de roteamento errado entre head de edição e financeiro.
+- [x] Evals como parte mais difícil.
+- [x] Gabarito com exemplo de cinquenta VSLs e marcação manual de lead.
+- [x] Subagente cego ao gabarito usando só o conceito ontológico.
+- [x] Comparação, revisão automática da definição e iteração até alinhamento.
+- [x] Reinforcement learning no modelo versus análogo no agente.
+- [x] Sobreajuste, lead de descoberta e lead de história.
+- [x] Repetição do método para todos os conceitos.
+- [x] Avaliação de skills por gabarito e juiz humano.
+- [x] Telemetria e exemplo Opus versus Mercury/Luna.
+- [x] Otimização conjunta de qualidade e custo.
+- [x] Vaga de engenheiro de IA aplicada, eval com gabarito e LLM judge.
+- [x] Aprendizagem do anfitrião via captura de tela e Claude.
+- [x] Claude Code e GitHub como ambiente de construção/armazenamento.
+- [x] Backend primeiro e UI depois.
+- [x] Servidor, VM própria e fornecedores Orgo e Agent 37.
+- [x] Supabase, ontologia, memória e dados de usuário.
+- [x] Lucas, infraestrutura e segurança da informação.
+- [x] Separação entre skills/ferramentas, dados, usuário e ontologia.
+- [x] Receita local com Claude Code e repositório privado.
+- [x] VM alugada, Mac Mini e Mac Studio de cerca de sessenta mil reais.
+- [x] Conselho de estudar agente, contexto, modelo, harness, ferramentas, skills e MCP.
+- [x] Contratação de engenheiro de dados/IA em tempo integral.
+- [x] Especulação sobre era das trevas, ano 2526, imortalidade e longevidade.
+- [x] Derick.ai, renomeação e consultorias de DTC, VSL e agentes de IA.
+- [x] Consultoria para Vidi, Braz, Diandra e Rodrigo.
+- [x] Ausência de produto aberto e possíveis ofertas futuras.
+- [x] Instagram com dois “o” finais.
+- [x] Encerramento VTurb, outros episódios e piada recorrente com Anderson.
+- [x] Samuel, low ticket, nutra, grupos de WhatsApp, DTC Mafia e Jadiel.
+- [x] Comentário-código de conclusão, primeiro comentário e prêmio da caneca.
+- [x] Mensagem final sobre curiosidade, trajetória desde os dez anos e aprendizagem profunda.
+- [x] Scaling Secrets, terça-feira às 17h e chamadas finais de audiência.
