@@ -161,3 +161,15 @@ Skill: sinestesia-universo. VAKOG checklist, Milton pacing→leading, anchoring 
 ## Menu de hipótese — frases repertório auditadas (2026-12-13)
 Fonte: `05-Pesquisa/frases-prosperidade-repertorio-auditado.md`. Texto colado por Walter com 3 estruturas (causa-efeito, tire isso, ponte mente) + 15 frases dinheiro/prosperidade/tranquilidade + carga cognitiva/autoeficácia. **Todas as frases sem autor/URL/métrica = repertório não verbatim, proibido usar como prova ou citação.** Estruturas já estavam no pacote com fonte auditada melhor (Pai Nito causa-efeito objeto, Rogerio/João Bidu tire-isso inventário, UCLA ponte mente com limite; Princeton competição visual em tela, não casa; autoeficácia sem estudo auditado [FALTA], só estrutura teste pequeno Hopkins/FlyLady/Mestra Lian).
 Uso permitido: variante de copy nossa em teste orgânico, nome auditado no bloco seguinte, medir % MAPA + inventário vs debate, cético separado. Prioridade: 1) tire quebrado/sem uso, 2) barulho visual sem superlativo, 3) antes de pedir dinheiro olhe o acúmulo. Fora: "mais rápido", merecimento/expansão abstratos sem objeto.
+
+## Estrutura de ancoragem por necessidade — V4 reescrito (2026-12-13)
+Skill: `estrutura-ancoragem-persona` (custom + `04-Copy/skills/`). Tradução nossa do
+desmonte Doug sem copiar superfície: lugar-assinatura único cozinha à noite/pia,
+objeto-estado pia cheia=dia aberto → pia vazia/esponja seca=dia fechado, mapa
+necessidades verbatim N1–N10 (dinheiro não rende, paralisia, 6x1, por onde começar,
+medo estragar, acúmulo, fé/ordem, mente, ceticismo, vitória hoje) cada uma com
+âncora VAKOG + nome auditado + microcrença + inversão/reason why. V4 reescrito em
+9 blocos no mesmo enquadramento (só estado do objeto muda), teste-vitória inventário
++ 1 pia, future pacing custo/benefício rotulado, pergunta viva + MAPA. Eval
+dependência/certeza na skill: vitória prática obrigatória, âncora na vida dela não
+na persona, crença×efeito separados, cético mantido, PNL técnica não ciência.
