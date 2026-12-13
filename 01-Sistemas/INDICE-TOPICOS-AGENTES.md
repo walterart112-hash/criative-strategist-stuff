@@ -34,7 +34,7 @@ Classificação de repetição aprovada 12/12: HOT = 2, SUPER HOT = 3–5, ULTRA
 - Gatilho VSL: vsl-alta-conversao (5 blocos, demonstrar), funil-inevitavel-vsl, copywriting-canalizar-desejo (canalizar desejo, incongruência)
 - Gatilho público parecido: micro-crencas-memoria-escala ordem validada
 - Gatilho oferta/close: oferta-100m, modo-compra
-- Gatilho fechamento/renovar atenção: velocity-spike (5 gatilhos, reason why do preço como pico, oferta não vira catálogo)
+- Gatilho fechamento/renovar atenção: velocity-spike (5 gatilhos, reason why do preço como pico, oferta não vira catálogo) + progressividade-emocional-velocity-spike (mapa bloco a bloco, Georgi/Benson)
 - Gatilho anúncio tráfego frio/brief: ad-psychology-4-sales (4 vendas, 17 elementos, premissas→alvo→brief→escrita)
 
 ### Diego — Creative Strategist
@@ -88,4 +88,4 @@ Classificação de repetição aprovada 12/12: HOT = 2, SUPER HOT = 3–5, ULTRA
 - Entrega/web app: web-app-seguro-vercel (Vercel, entitlement, webhook, secrets, rate limit, headers, deploy/rollback)
 - Ads escalando/keyword: keyword-ads-scaling (Peter/Meca/Luus; 50 keywords 6 categorias, Ad Library/GetHookd winning-optimized, 90+ dias, mesmo ângulo = HOT, landing/oferta)
 - Anúncio tráfego frio/psicologia: ad-psychology-4-sales (Derick/Diego/Luus; 4 vendas, 17 elementos, premissas→alvo→brief→escrita, risco/apostas)
-- Renovar atenção/fechamento: velocity-spike (Derick/Diego/Luus; adaptação emocional, 5 gatilhos de pico, fechamento = hook, caso Memória relato Walter)
+- Renovar atenção/fechamento: velocity-spike + progressividade-emocional-velocity-spike (Derick/Diego/Luus; adaptação emocional, 5 gatilhos, mapa bloco a bloco, fechamento = hook, caso Memória relato Walter)
