@@ -76,3 +76,31 @@ Texto colado: terminar limpeza/cômodo dá vitória rápida, muda ânimo e postu
 - Prioridade de teste [INFERÊNCIA pela proximidade do auditado]: 1) tire quebrado/sem uso (estrutura 76K), 2) barulho visual sem superlativo (ponte mente honesta), 3) antes de pedir dinheiro olhe o acúmulo (inversão + inventário). Fora: superlativo "mais rápido", merecimento/expansão abstratos sem objeto.
 
 Relação com pacote: `02-Ofertas/PACOTE-AUTOPILOTO-PROSPERIDADE.md`, seção "Menu de hipótese — frases repertório auditadas".
+
+## 5. Coleta funda FB/IG 2026-12-13 (social.search + browser)
+Método: 10 queries PT engagement, ~100 posts retornados, PT priorizado, ES separado. Métrica likes/comentários coleta.
+
+### Top literal PT
+1. "Bagunça atrai pobreza! Não falo só da bagunça que se vê." Flavio Ferraz IG 2025-03-02 220K/4,2K https://www.instagram.com/reel/DGsB_e8ulXk/ verbatim "Eu trago minha casa sempre limpa e organizada , sou até chata demais"; cético "Mas a bagunça começou com o salário mínimo uma pobreza que desde cedo as mulheres tem q trabalhar"
+2. "A bagunça atrai a pobreza" / "Ordem na casa = ordem mental" Pati Busato IG 2025-02-22 190K/890 https://www.instagram.com/p/DGZDAWmyRYa/ "desde que comecei desapegar, doar, jogar fora, arrumar, minha vida tem mudado muito"; "conheço muita gente com mania de limpeza que é pobre"
+3. Ponte mente Aline Silva IG 2026-02-21 160K/220 https://www.instagram.com/reel/DVCNf8kidv9/ caption literal [FALTA, resumo tela] "É exatamente isso ; não sei como algumas pessoas vivem né na bagunça"; "Porque eu cresci num ambiente sujo, desorganizado e barulhento."
+4. "3 COISAS QUE DESTROEM SUA PROSPERIDADE EM CASA" Cristiane Boneli IG 2026-05-02 130K/4,8K https://www.instagram.com/reel/DX19WhxywaB/ presente quem machucou, quebrado/gambiarra, acumulado >1ano. "Fiz uma faxina grande e já percebi a diferença"; "Quanta besteira, meu Deus."; "Tá fazendo esse vídeo sem senso crítico sobre a condição socioeconômica"
+5. "Bagunça atrai pobreza" Fernando Suarez IG 2025-02-13 91K/610 https://www.instagram.com/reel/DGB6SyTxnji/ "Mentira o povo rico são todos desorganizado casa suja"; "minha casa sempre limpa e organizada e a riqueza ainda passa por longe"; "Limpeza sempre traz bons fluidos"
+6. "OS RICOS NUNCA GUARDAM ISSO EM CASA!" Maura Albanesi IG 2026-08-10 78K/13K https://www.instagram.com/reel/Db4BQOIBi2K/ quebrado/gambiarra, contas velhas, roupa, planta seca, presente quem machucou, CTA EU LIMPO. Outro post mesmo canal 18K/4,2K conta 1.
+7. "A BAGUNÇA E A SUJEIRA ATRAI POBREZA" Diego Menin IG 2025-07-14 74K/1K https://www.instagram.com/p/DMFbKW3s7ps/
+8. "QUER RIQUEZA? COMECE TIRANDO O LIXO DA SUA CASA!" Luciane Melo IG 2024-12-29 66K/400 https://www.instagram.com/reel/DEKSo9rx384/
+9. AKEMILLY IG 2026-08-29 46K/840 https://www.instagram.com/reel/DcnrFFjpDVu/ "Onde na Bíblia tá escrito isso?"; "se não serve pra mim como vou abençoar a outro"
+10. "TIRE ESSAS COISAS DA SUA CASA URGENTE! ELAS ROUBAM SUA PROSPERIDADE" Fernando Branco IG 2026-10-06 28K/6,4K https://www.instagram.com/reel/DeJ4LNCDhfe/
+11. "A bagunça atrai pobreza, a ordem atrai prosperidade." José Silva IG 2025-02-24 25K/120 https://www.instagram.com/p/DGeKgi5S7sv/ "Prosperidade precisa de espaço pra entrar, né? Faz total sentido"
+12. "9 sinais de que a sua casa está travando o seu DINHEIRO" Elisabete Abreu IG 2026-11-25 1,6K/13 https://www.instagram.com/reel/DgK101dvD75/
+13. "LIMPE ESSES 3 ITENS E VEJA SUA ENERGIA FINANCEIRA MUDAR" Bruno Gimenes IG 2026-06-16 4,2K/29 https://www.instagram.com/reel/DZqT5UBgWMg/
+14. "Casa arrumada, mente tranquila" Izabelle Campos Threads 2026-11-17 métrica FALTA https://www.threads.com/@izza.szz/post/Df2O9hqFab_
+
+ES paralelo: Lain Garcia FB 220K/4,3K e Monikita 130K/6K "LIMPIA EL PISO DE TU CASA CON ESTO Y EL DINERO LLOVERÁ EN TU VIDA" ritual sal/vinagre, dúvida medida "Vinagre blanco o de manzana?", cético "No trabajen a ver si les va a llegar el dinero!"
+
+### HOT independente PT
+- Causa-efeito bagunça→pobreza/ordem→prosperidade: Flavio, Pati, Fernando, Diego, José, Lucas Neto, Anderson = ULTRA HOT 7+
+- Tire isso número+objetos: Cristiane, Maura, AKEMILLY, Fernando Branco, Elisabete, Bruno, Marcia, João Bidu = ULTRA HOT 8+
+- Ponte mente/paz: Pati, Aline, Flavio, Izabelle, Elaine = SUPER HOT 5
+- Inventário: quebrado/gambiarra, roupa parada, presente quem machucou, planta morta, contas velhas, relógio parado, entrada boca energia.
+- Comentário: identidade paz, inventário, EU LIMPO/toma posse, cético estrutural, barreira apego/sem dinheiro trocar, dúvida ritual. Cético padrão, manter.
