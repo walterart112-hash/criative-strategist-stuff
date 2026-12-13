@@ -157,3 +157,7 @@ Skill: sinestesia-universo. VAKOG checklist, Milton pacing→leading, anchoring 
 - V2: V fizz close, A borbulha, K mão esfrega sem resultado, verbatim How much vinegar?
 - V3: V relógio luz sábado, K ombro cansado pano mão, A where do I even start?
 - V4: V pia cheia noite→vazia mesmo enquadramento (âncora), A água torneira/nome Pai Nito, K mão louça/saco objeto quebrado peso, O só se mofo real na cena, future pacing sábado dia fechado [hipótese], cético verbatim quebra transe e devolve confiança.
+
+## Menu de hipótese — frases repertório auditadas (2026-12-13)
+Fonte: `05-Pesquisa/frases-prosperidade-repertorio-auditado.md`. Texto colado por Walter com 3 estruturas (causa-efeito, tire isso, ponte mente) + 15 frases dinheiro/prosperidade/tranquilidade + carga cognitiva/autoeficácia. **Todas as frases sem autor/URL/métrica = repertório não verbatim, proibido usar como prova ou citação.** Estruturas já estavam no pacote com fonte auditada melhor (Pai Nito causa-efeito objeto, Rogerio/João Bidu tire-isso inventário, UCLA ponte mente com limite; Princeton competição visual em tela, não casa; autoeficácia sem estudo auditado [FALTA], só estrutura teste pequeno Hopkins/FlyLady/Mestra Lian).
+Uso permitido: variante de copy nossa em teste orgânico, nome auditado no bloco seguinte, medir % MAPA + inventário vs debate, cético separado. Prioridade: 1) tire quebrado/sem uso, 2) barulho visual sem superlativo, 3) antes de pedir dinheiro olhe o acúmulo. Fora: "mais rápido", merecimento/expansão abstratos sem objeto.
