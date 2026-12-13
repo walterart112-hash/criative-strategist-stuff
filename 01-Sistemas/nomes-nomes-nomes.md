@@ -157,3 +157,5 @@ Antes: nossa voz explicando truque. Depois: criador nomeado com número, públic
 - Nome disse só o literal registrado? Crença ≠ eficácia; sem promessa de enriquecimento.
 - Cada nome quebra uma objeção nomeada e alterna função? Repetição mesma objeção não soma (35).
 - Origem Heath/Adams citada como reconhecimento; extensão autoridade = tese Walter rotulada.
+
+- Aprofundamento: `nomes-autoridade-fundo.md` — Derick/microcrenças + Schwartz/Collier/Hopkins/Ogilvy/Halbert/Sugarman/Makepeace/Bonner-Agora + notícias Gizmodo/Stacker, mapa nome por microcrença 01-06.
