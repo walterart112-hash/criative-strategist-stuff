@@ -89,3 +89,4 @@ Classificação de repetição aprovada 12/12: HOT = 2, SUPER HOT = 3–5, ULTRA
 - Ads escalando/keyword: keyword-ads-scaling (Peter/Meca/Luus; 50 keywords 6 categorias, Ad Library/GetHookd winning-optimized, 90+ dias, mesmo ângulo = HOT, landing/oferta)
 - Anúncio tráfego frio/psicologia: ad-psychology-4-sales (Derick/Diego/Luus; 4 vendas, 17 elementos, premissas→alvo→brief→escrita, risco/apostas)
 - Renovar atenção/fechamento: velocity-spike + progressividade-emocional-velocity-spike (Derick/Diego/Luus; adaptação emocional, 5 gatilhos, mapa bloco a bloco, fechamento = hook, caso Memória relato Walter)
+- Nomes/prova/autoridade da fonte: nomes-nomes-nomes (banco por função, só auditado; Ferrari autoridade + Marcas 33 contra-tipo/34 fonte crível/35 por objeção + velocity gatilho 5; padre/faculdade [FALTA])
