@@ -150,3 +150,10 @@ Efeito: superestrutura em miniatura — reconhecimento (01), alívio sem culpa (
 - [FALTA] preço, garantia, página BR, depoimento próprio, médico BR nomeado, estudo casa→poupança, consentimento Meta Ads p/ keyword check.
 
 Status: pacote pronto pra teste, aguardando aprovação de Walter pra gerar/postar. Promessa/preço = pedágio dele.
+
+## Camada sensorial sinestesia-universo (PNL como técnica copy, não ciência)
+Skill: sinestesia-universo. VAKOG checklist, Milton pacing→leading, anchoring símbolo repetido, future pacing cena hipótese. PRS/eye cues sem evidência — não diagnosticar, não vender pseudociência.
+- V1: A campainha sábado, V sala atrás, K corpo congela mão porta, linguagem still behind.
+- V2: V fizz close, A borbulha, K mão esfrega sem resultado, verbatim How much vinegar?
+- V3: V relógio luz sábado, K ombro cansado pano mão, A where do I even start?
+- V4: V pia cheia noite→vazia mesmo enquadramento (âncora), A água torneira/nome Pai Nito, K mão louça/saco objeto quebrado peso, O só se mofo real na cena, future pacing sábado dia fechado [hipótese], cético verbatim quebra transe e devolve confiança.
