@@ -2,7 +2,7 @@
 
 Integrado 2026-12-13 a partir da tese de Walter: falta nome na peça; quem vê um nome conecta esse nome à nossa capacidade de pesquisa — "não sou eu que estou dizendo, é tal padre / tal pesquisa de tal faculdade" — e cada nome novo é motivo de quebra de padrão pra continuar assistindo.
 
-Regra dura: **nunca emprestar autoridade sem fonte.** Nome só entra com: quem é, o que disse literal, fonte conferível, objeção que quebra, bloco onde entra. Sem fonte: `[FALTA]`, não entra. Padre e faculdade no exemplo de Walter são categorias desejadas — hoje **nenhum padre nem faculdade auditado** neste banco: `[FALTA padre]`, `[FALTA faculdade/pesquisa]`. Não inventar.
+Regra dura: **nunca emprestar autoridade sem fonte.** Nome só entra com: quem é, o que disse literal, fonte conferível, objeção que quebra, bloco onde entra. Sem fonte: `[FALTA]`, não entra. Atualização 2026-12-13: padre/pastor, universidade e fonte médica/oficial pesquisados e preenchidos na Função F só com auditado — cada um confirma uma coisa diferente (crença ≠ efeito prático ≠ prosperidade sobrenatural; ver §3-F). Não inventar.
 
 ## 1. Origem verificável [FATO]
 
@@ -82,11 +82,46 @@ Métrica de portal (views/assinantes): `[FALTA]` em todos — não citar número
 | Comentarista (nome não registrado) | Público @michaeljonescleans | "Or defroster" · "Doesn't work" · "Would it clean my shower doors?" | https://www.instagram.com/michaeljonescleans/reel/Dg2IOeyN2zl/ | Limite honesto + loop do box, vindos dela | Exceção/loop final |
 | Pahoehoeflow / juliekam / NextAbility7562 | Usuários Reddit via cobertura The Kitchn | Toalha úmida, cabelo na pasta da pia, sem sabonete na pia (verbatim EN no arquivo auditado) | https://www.thekitchn.com/guests-notice-in-messy-home-reddit-23663672 | Vergonha de visita EN — **não fundir** com prosperidade BR | Só contexto EN |
 
-### Função F — `[FALTA]` (categorias que Walter quer e ainda não temos auditadas)
-- Padre/pastor/líder religioso nomeado falando casa/prosperidade com fonte: `[FALTA]`
-- Faculdade/pesquisa/estudo nomeado (hábito, sono, ambiente, dinheiro): `[FALTA]`
-- Médico/especialista de segurança (sílica, mofo, produto) nomeado com fonte: `[FALTA]` — hoje o alerta de sílica é voz de comentarista, não autoridade médica; não promover.
+### Função F — Autoridade externa nomeada (preenchida 2026-12-13, só auditado)
+
+**Separação obrigatória de uso:** F1 confirma que a **crença** é dita por autoridade religiosa nomeada (não confirma efeito). F2 confirma **efeito prático** limitado (ambiente→atenção/estresse percebido/decisão; correlacional ou laboratório, amostra pequena — nunca "casa limpa enriquece"). F3 confirma **segurança** (perigo real, fonte oficial). **Nenhum F confirma prosperidade sobrenatural** — quem prometer isso com esses nomes está emprestando autoridade além da fonte.
+
+#### F1 — Padre/pastor nomeado (confirma a crença dita, não o efeito)
+| Nome | Quem | Disse literal | Fonte | Objeção que quebra | Bloco |
+|---|---|---|---|---|---|
+| Padre Gabriel Richard (@padregabrielrichard) | Padre (ortodoxo, segundo a fonte) | Texto na tela: "Põe tua casa em ordem" / "Casa bagunçada" / "O diabo gosta muito" / "O céu é organizado"; legenda FB: "Desorganização atrai o mal!!!" (IG 5,5K/120, 2026-08-14) | https://www.instagram.com/reel/DcBZ66XCQWs/ · https://www.facebook.com/reel/1352126580414160/ | "Padre não fala disso" → padre nomeado fala, com nome e escala | Autoridade crença |
+| Pastor Diego Menin (@diegonmenin) | Pastor, 2,5M seguidores relatados | Legenda: "A BAGUNÇA E A SUJEIRA ATRAI POBREZA" (74K/1K, 2025-07-14); slides: "Isso te mantém na escassez" / "Isso atrai prosperidade"; outro reel: "Bagunça não é 'estilo de vida'. É vazamento de dinheiro." (50K/1,5K, 2026-01-21) | https://www.instagram.com/p/DMFbKW3s7ps/ · https://www.instagram.com/reel/DTxZruogHHY/ | "Prosperidade é só Pai Nito" → pastor evangélico nomeado, mesma frase | Autoridade crença/prova camadas |
+| Pastor Fernando Branco (@prfernandobranco) | Pastor, 1,8M relatados | Tela: "TIRE ESSAS COISAS DE SUA CASA, ELAS TRAZEM MISÉRIA" (8,9K/1,2K, 2026-12-11); "⚠️ TIRE ESSAS COISAS DA SUA CASA 🏠 URGENTE! ELAS ROUBAM SUA PROSPERIDADE" (25K/8,5K, 2026-01-24); itens: quebrado velho, roupa sem uso 6+ meses, bagunça | https://www.instagram.com/reel/DgznHElh-jD/ · https://www.instagram.com/reel/DT5tKbyDkuU/ | "Inventário é ideia nossa" → pastor lista os mesmos 3 itens | Inventário |
+| Pr. Edivaldo Simão (@edivaldosimaooficial) | Pastor, 750K relatados | Legenda: "A presença de Deus manifesta-se onde há ordem, reverência e santidade."; tela: "OUÇA ISSO E NUNCA MAIS DEIXE NADA BAGUNÇADO." (40K/450, 2026-07-31); comentário: "Organize seu ambiente um dos princípios de prosperidade." | https://www.instagram.com/reel/DbdG5pRhQk6/ | "Ordem/Deus é frase de comentário" → pastor nomeado assina | Autoridade crença |
+
+Uso F1: "não sou eu, é o Padre Gabriel Richard / o Pastor Diego Menin que fala" — verdade literal. Proibido: transformar em prova de que funciona.
+
+#### F2 — Universidade/pesquisa nomeada (confirma efeito prático limitado, não prosperidade)
+| Nome | Quem | Achado literal (resumo fiel do abstract) | Fonte | Limite / objeção | Bloco |
+|---|---|---|---|---|---|
+| Darby Saxbe & Rena Repetti — UCLA | Pesquisadoras, *Personality and Social Psychology Bulletin* 2010 | 60 cônjuges de dupla renda descreveram a casa em tour; esposas com mais palavras de bagunça/inacabado ("stressful home") tiveram curva de cortisol diurna mais achatada e humor deprimido subindo no dia; "restorative home" = curva mais inclinada | https://pubmed.ncbi.nlm.nih.gov/19934011/ | Correlacional; mede **como ela descreve** a casa, não bagunça objetiva; amostra pequena; efeito nas esposas, não claro nos maridos. Não dizer "bagunça sobe cortisol" | Mecanismo prático |
+| Stephanie McMains & Sabine Kastner — Princeton | Neurocientistas, *Journal of Neuroscience* 2011 | Objetos múltiplos no campo visual competem por representação neural, suprimindo-se mutuamente; atenção resolve a competição | via revisão crítica: https://homedesignboard.com/featured/bring-the-minimalist-movement-into-your-home-how-to-make-less-more/ | Experimento com formas em tela (fMRI), **não** casa, sem estresse/cortisol medido. O salto "sala bagunçada sobrecarrega cérebro" é do gênero decoração, não do paper — citar só competição visual | Mecanismo atenção |
+| Kathleen Vohs, Joseph Redden & Ryan Rahinel — University of Minnesota | Pesquisadores, *Psychological Science* 2013 | Sala ordenada vs desordenada: na ordenada, escolheram snack mais saudável e **doaram mais dinheiro**; na desordenada, ideias mais criativas | https://pubmed.ncbi.nlm.nih.gov/23907542/ · https://www.psychologicalscience.org/news/releases/tidy-desk-or-messy-desk-each-has-its-benefits.html | Laboratório, amostras pequenas (exp.1: 34 estudantes); doação ≠ poupança/enriquecer; desordem teve benefício (criatividade) — manter os dois lados | Decisão/dinheiro prático |
+
+Uso F2: "pesquisa da UCLA achou..." só com o limite junto. É a ponte honesta: ordem muda como ela se sente/decide — isso é efeito prático, não atração sobrenatural de dinheiro. Estudo "casa organizada → poupança" direto: `[FALTA]` — não encontrado auditado; Vohs é o mais perto (doação em laboratório) e não vira promessa de poupança.
+
+#### F3 — Fonte médica/oficial nomeada (confirma segurança, não prosperidade)
+| Nome | Quem | Disse literal | Fonte | Objeção que quebra | Bloco |
+|---|---|---|---|---|---|
+| CDC/NIOSH — sílica | Agência oficial EUA | "Breathing dust from crystalline silica can lead to lung disease. Silica causes inflammation and scarring in the lungs."; silicose = dano permanente, tipicamente 10+ anos de exposição baixa ou meses em nível alto (página revisada 2026-07-07) | https://portugues.cdc.gov/niosh/silica/symptoms/index.html | "Alerta sílica é comentário" → agora tem fonte oficial; mas é risco ocupacional crônico — não dramatizar meia de sílica como silicose imediata | Perigo/limite |
+| CDC — mofo | Agência oficial EUA | "If mold is growing in your home, you need to clean up the mold *and* fix the moisture problem."; "Exposure to damp and moldy environments may cause a variety of health effects, or none at all." (atualizado 2024-09-26) | https://www.cdc.gov/mold-health/about/index.html?CDC_AAref_Val=https://www.cdc.gov/mold/faqs.html | "Limpar mofo basta" → CDC: limpar **e** corrigir umidade; efeito varia, pode ser nenhum | Mecanismo/limite |
+
+Uso F3: nome oficial no bloco de perigo/limite (velocity gatilho 4). Comentarista da sílica (Função E) continua voz do público; CDC é a autoridade — não fundir os dois.
+
+#### Base interna já existente (GitHub, antes desta pesquisa)
+- Ferrari autoridade da fonte + Marcas 34 Highly Believable Source (§2): a regra já existia; faltava estoque F.
+- Briefing prosperidade: "Autoridade emprestada da avó/mãe só como linguagem citada, nunca como prova" — avó = linguagem, não autoridade.
+- 18 copies memória: Yale/Harvard/Emory/Gupta/Johns Hopkins são **estrutura de swipe validado** (autoridade emprestada como mecanismo de copy), não endosso nem fonte nossa — nunca citar como se fosse pesquisa nossa.
+
+#### Continua `[FALTA]`
 - Depoimento próprio de cliente nosso: `[FALTA]`
+- Estudo direto casa organizada → poupança/renda: `[FALTA]`
+- Médico brasileiro nomeado (CRM) falando sílica/mofo: `[FALTA]` — CDC oficial cobre segurança sem nome de médico.
 
 ## 4. Regra de uso (execução)
 1. Cada bloco: no máximo 1 nome novo, atacando 1 objeção nomeada (Marcas 35). Nome sem objeção = enfeite, corta.
@@ -117,7 +152,8 @@ Cada bloco troca de nome e de função: criador → criadores → portal → com
 Antes: nossa voz explicando truque. Depois: criador nomeado com número, público nomeando perigo e limite, loop vindo de comentário real. Nome por bloco = pico por bloco (gatilho 5 prova + gatilho 1 loop).
 
 ## 6. Auditoria
-- Todo nome tem fonte conferível? Padre/faculdade/médico: `[FALTA]`, fora da peça.
+- Todo nome tem fonte conferível? Padre/pastor, universidade e CDC preenchidos 2026-12-13 (Função F); depoimento próprio, estudo poupança direto e médico BR nomeado seguem `[FALTA]`, fora da peça.
+- F usado dentro do que confirma? F1 crença dita, F2 efeito prático limitado, F3 segurança. Nenhum F confirma prosperidade sobrenatural.
 - Nome disse só o literal registrado? Crença ≠ eficácia; sem promessa de enriquecimento.
 - Cada nome quebra uma objeção nomeada e alterna função? Repetição mesma objeção não soma (35).
 - Origem Heath/Adams citada como reconhecimento; extensão autoridade = tese Walter rotulada.
