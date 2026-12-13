@@ -34,6 +34,7 @@ Classificação de repetição aprovada 12/12: HOT = 2, SUPER HOT = 3–5, ULTRA
 - Gatilho VSL: vsl-alta-conversao (5 blocos, demonstrar), funil-inevitavel-vsl, copywriting-canalizar-desejo (canalizar desejo, incongruência)
 - Gatilho público parecido: micro-crencas-memoria-escala ordem validada
 - Gatilho oferta/close: oferta-100m, modo-compra
+- Gatilho fechamento/renovar atenção: velocity-spike (5 gatilhos, reason why do preço como pico, oferta não vira catálogo)
 - Gatilho anúncio tráfego frio/brief: ad-psychology-4-sales (4 vendas, 17 elementos, premissas→alvo→brief→escrita)
 
 ### Diego — Creative Strategist
@@ -41,6 +42,7 @@ Classificação de repetição aprovada 12/12: HOT = 2, SUPER HOT = 3–5, ULTRA
 - Gatilho gancho: copywriting-canalizar-desejo (incongruência), micro-crencas-memoria-escala (menu 18), model_winning_reels_and_write_dtc_copy
 - Gatilho escala criativo: escala-infoproduto-1-expert, escala-1mm-dia-infoprodutos
 - Gatilho formato/conceito/gancho anúncio: ad-psychology-4-sales (elementos 1–5, aposta onde alavancagem é alta)
+- Gatilho ritmo/imagem/retenção: velocity-spike (gatilho 2 ritmo/imagem, mapa de adaptação bloco a bloco)
 
 ### Albert — IA Creator
 - Sempre: ontologia/tom-comunicacao-videos, ontologia/conteudo-video, tomada-decisao-gancho, editor-ninja apoio
@@ -61,6 +63,7 @@ Classificação de repetição aprovada 12/12: HOT = 2, SUPER HOT = 3–5, ULTRA
 - Gatilho criativo vencedor: copywriting-canalizar-desejo, micro-crencas-memoria-escala
 - Gatilho anúncio escalando/keyword: keyword-ads-scaling (dias ativos 90+, ângulo repetido, landing metade do produto)
 - Gatilho lote/risco criativo: ad-psychology-4-sales (risco ∝ nº de apostas, conservador/moderado/agressivo)
+- Gatilho retenção/conversão por bloco: velocity-spike (pico que sobe retenção e derruba conversão = entretenimento)
 
 ### Meca — Minerador de Low
 - Sempre: ontologia/pesquisa-hot, ontologia/oferta-vsl-funil, skills-60-ofertas, low_ticket_audience_research, modo-compra, oferta-100m
@@ -85,3 +88,4 @@ Classificação de repetição aprovada 12/12: HOT = 2, SUPER HOT = 3–5, ULTRA
 - Entrega/web app: web-app-seguro-vercel (Vercel, entitlement, webhook, secrets, rate limit, headers, deploy/rollback)
 - Ads escalando/keyword: keyword-ads-scaling (Peter/Meca/Luus; 50 keywords 6 categorias, Ad Library/GetHookd winning-optimized, 90+ dias, mesmo ângulo = HOT, landing/oferta)
 - Anúncio tráfego frio/psicologia: ad-psychology-4-sales (Derick/Diego/Luus; 4 vendas, 17 elementos, premissas→alvo→brief→escrita, risco/apostas)
+- Renovar atenção/fechamento: velocity-spike (Derick/Diego/Luus; adaptação emocional, 5 gatilhos de pico, fechamento = hook, caso Memória relato Walter)
