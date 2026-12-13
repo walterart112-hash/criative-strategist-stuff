@@ -195,3 +195,62 @@ quando "cabe", entra na camada dela. N1 superfície, N2/N3 intermediária,
 N6/N5 profunda, N4/N8/N9 abismo, N10 inception. Sementes: S1 camadas 1–2,
 S2 camadas 3–4, S3 camada 5. Mapa completo e V4 iceberg em
 `iceberg-advertorial` (seção Combinação) e no pacote autopiloto.
+
+## Generalização — objeto não é pia (2026-12-13)
+
+Tese Walter: pia é instância, não estrutura. Estrutura = **lugar-assinatura +
+objeto-estado + necessidade ancorada**. Variáveis livres: lugar, objeto,
+estados, necessidades, sentidos, nomes. Invariantes: um lugar só por série,
+objeto muda de estado (lugar não), necessidade verbatim, nome auditado,
+teste-vitória, cético dentro.
+
+### Critérios pra escolher objeto-estado (passar nos 7 ou corta)
+1. **Cotidiano dela:** objeto que ela já vê/toca todo dia sem nós. Objeto exótico = close solto.
+2. **Dois estados visíveis sem fala:** cheio/vazio, aberto/fechado, aceso/apagado, parado/andando, sujo/limpo, pesado/leve. Sem contraste binário legível em 1s, não ancora.
+3. **Estado = necessidade:** estado inicial encarna a dor verbatim; estado final encarna a vitória pequena. Se precisa explicar a metáfora, objeto errado.
+4. **Mudança cabe hoje:** ela consegue virar o estado em teste pequeno verificável (minutos, sem compra). Objeto que só muda com produto = venda disfarçada.
+5. **Repetível mesmo enquadramento:** filma/fotografa igual toda vez; variação mínima vira memória de lugar.
+6. **Sentido além da visão:** tem som, peso, temperatura, textura ou cheiro real na cena (VAKOG). Só visual = metade da âncora.
+7. **Não é nosso:** objeto da vida dela, não do mentor/marca. Âncora cola na vida dela; autoridade entra por nome.
+
+### Matriz de situações (variáveis — exemplos outros nichos = [HIPÓTESE], sem verbatim não entra em peça)
+| Lugar-assinatura | Objeto-estado | Necessidade ancorada | Teste-vitória |
+|---|---|---|---|
+| Cozinha à noite | Pia cheia → vazia/esponja seca | Dia que nunca fecha, dinheiro não rende | 1 pia antes de dormir |
+| Entrada de casa | Porta bloqueada (sapato/caixa) → passagem livre | Vergonha de abrir, acúmulo | Liberar 1m da entrada |
+| Quarto | Cama desfeita → feita | Começar o dia atrás | Arrumar cama ao levantar |
+| Banheiro | Espelho embaçado → limpo | Não se enxergar, pressa | Limpar espelho, olhar |
+| Mesa de trabalho [HIPÓTESE] | Aba/papelada aberta → 1 folha só | Paralisia, onde começo | Fechar tudo, 1 tarefa escrita |
+| Carteira/banco [HIPÓTESE] | Extrato sem olhar → aberto e anotado | Medo de olhar dinheiro | Anotar 1 número real |
+| Geladeira [HIPÓTESE] | Porta cheia de pote velho → prateleira livre | Desperdício, culpa | Jogar 3 vencidos |
+| Carro [HIPÓTESE] | Para-brisa embaçado → limpo (sílica 13/12) | Manhã atrasada | Meia sílica, limite honesto |
+| Guarda-roupa [HIPÓTESE] | Roupa parada >6 meses → saco saída | Passado preso, peso | 1 saco doação |
+| Celular [HIPÓTESE] | Notificação acumulada → tela limpa | Mente que não desliga | Zerar 1 app |
+
+Regra: cada linha nova exige verbatim + nome auditado do nicho antes de virar
+peça. Matriz é menu de hipótese, não prova.
+
+### Consultoria de clareza — o que Doug faz e como entra aqui
+Leitura Walter: Doug faz entrevista/consultoria; força clareza sem forçar —
+autoridade calma convida a pessoa a concluir sozinha. É técnica de
+consultoria diagnóstica, não truque de palco: pergunta boa + espelhamento +
+silêncio = cliente nomeia o próprio problema; conclusão descoberta não gera
+resistência (Poder da Pergunta §1–§2).
+
+Protocolo nosso (diagnóstico antes de prescrição):
+1. **Espelhar** a frase dela literal, sem interpretar.
+2. **Pergunta-escudo vs verdadeira** (§2): nomear só com verbatim que sustente;
+   guiar sem bater de frente até custo de parar > medo de mudar.
+3. **Pergunta de custo:** "o que isso te custa repetir?" — future pacing custo,
+   sem prazo inventado.
+4. **Inversão oferecida, não imposta** (§3): causa oculta como hipótese que ela
+   testa, não veredito sobre a vida dela.
+5. **Ela conclui:** pergunta viva cuja resposta é dela; nossa peça registra a
+   conclusão dela, não entrega a nossa.
+6. **Pequena vitória** (§5): clareza sem ação verificável hoje = dependência.
+   Consultoria boa termina em próximo passo dela, não em retorno ao mentor.
+
+Guardrails anti-manipulação: sem leitura de mente, sem certeza psicológica,
+sem romantizar sofrimento, sem esconder que há oferta (Nível 6 franqueza),
+cético/limite dentro da peça, sair é sempre opção nomeada. Clareza convidada
+≠ clareza forçada: se ela precisa concordar pra cena continuar, virou coerção.

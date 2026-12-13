@@ -107,3 +107,12 @@ advertorial ancora o mapa N1–N10 inteiro descendo devagar.
 - S3 (decisão/CTA) antes de S2 (mecanismo nomeado)? Resistência — volta.
 - Nome da camada confirma só o que disse (crença≠efeito)? Cético dentro?
 - Teste-vitória na camada 5 antes do CTA? Sem vitória = dependência.
+
+## Generalização + consultoria de clareza (2026-12-13)
+Objeto-estado é variável (pia é instância): critérios de escolha, matriz de
+situações e protocolo consultoria de clareza (espelhar → escudo/verdadeira →
+custo → inversão oferecida → ela conclui → pequena vitória) em
+`estrutura-ancoragem-persona` §Generalização. No iceberg: cada camada pode
+trocar de objeto entre séries, nunca dentro da peça; pergunta diagnóstica mora
+na intermediária/profunda, conclusão dela na inception — S3 é conclusão dela,
+não ordem nossa.
