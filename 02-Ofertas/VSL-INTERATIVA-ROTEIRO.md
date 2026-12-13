@@ -22,3 +22,10 @@ Base: `05-Pesquisa/CRENCAS-SOCIAIS-EXISTENTES-MAPA.md`. Diagnóstico: pia é ins
 - Nova âncora proposta: **entrada bloqueada → passagem livre** (entrada/porta SUPER HOT 5 independente; mesmo enquadramento, estado do objeto muda; saco de parados na porta → 3 itens fora, porta abre inteira). Pia vira ramo regra-da-noite, não âncora da série.
 - Abertura pela crença dela (inventário conferível), escudos tempo/força/classe respondidos nos ramos existentes, fé como ramo segmentado, cético dentro.
 - Teste-vitória dentro do gesto já crido: tirar 3 itens hoje (reduz, nunca some). Ponte mecanismo: ordem de remoção por cômodo + substituto exato + limite + fechamento que cabe em quem só tem a noite. Sem implantar crença nova, sem promessa de dinheiro nossa; promessa/preço pedágio Walter. Protótipo externo **não alterado** até aprovação desta proposta.
+
+## Proposta multi-cenário (2026-12-13, aguardando Walter)
+Banco: `01-Sistemas/cenarios-sinestesia-desorganizacao.md`. Pia é instância, não âncora: mesmo sentimento (parado/quebrado/acumulado suga o local) em cenários com evidência — entrada SUPER HOT 5, relógio parado SUPER HOT 4, planta morta, espelho quebrado, roupa parada, canto de acúmulo ULTRA HOT; mesa [FALTA], cama só limite de força, fora.
+- Abertura inventário conferível; ela escolhe o cenário (entrada/relógio/planta/espelho/roupa/canto); cena, sentidos, pergunta e teste mudam por ramo; objeto-estado muda no mesmo enquadramento.
+- Ramos convergem: escudos tempo/força/classe, fé segmentada, cético dentro, inversão hipótese, teste tirar 3/liberar passagem (reduz, nunca some), oferta nomeada preço [FALTA].
+- PNL = âncora de ambiente + pacing→leading + future pacing rotulado (técnica, evidência limitada separada). Feng shui = crença nomeada dela (porta/boca do qi, clutter estagna), tradução prática sempre disponível, sobrenatural nunca fato nosso.
+- Métrica nova: cenário mais escolhido = crença mais viva. Protótipo externo não alterado até aprovação.
