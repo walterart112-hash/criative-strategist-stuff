@@ -85,6 +85,64 @@ Trim: fora item sem obstáculo verbatim; fora promessa espiritual; fora número 
 Preço não entra como lista potes/frete/garantia (mata momentum). Entra como pico: loop custo de continuar → stack nomeado item a item → teste já feito por ela → reason why da condição `[FALTA]` → preço como consequência, não apresentação comercial. Caso Memória reason why potes = relato Walter, não verificado externo; estrutura exata `[FALTA]`, não copiar número.
 Ordem de apresentação: custo continuar (verbatim) → inventário/teste (valor sentido no corpo) → stack por obstáculo com nome → seleção quiz cômodo → reason why → preço `[FALTA pedágio]`.
 
+## Superestrutura da crença principal — junção que gera confiança e valor (2026-12-13)
+
+Correção de Walter: comentário solto não vende. Confiança/valor nascem da **junção**: crença principal + microcrenças na ordem + inversão de causalidade + reason why da existência + autoridade em camadas (superestrutura) + teste sentido + exceção cética mantida. Um nome só é enfeite; nome por objeção, alternando função, é estrutura (Marcas 33/34/35, Ferrari, velocity gatilho 5).
+
+**Termo "Horizon Y": `[FALTA — não consta no GitHub]`** (busca 13/12: só "horizonte/horizontal" genéricos). Não inventar definição nem atribuir a Derick/framework. Se Walter trouxer a fonte, entra aqui com literal; até lá, a junção abaixo usa só o que o repo sustenta: sistema interligado, ontologia crença-gancho, ligação swipes validados, briefing prosperidade, advertorial moderno com inversão, nomes-nomes-nomes.
+
+### Crença principal (1 frase, hipótese rotulada)
+**Não é falta de fé nem de esforço: é casa sem ordem de fechamento — a louça e o objeto quebrado voltam todo dia e o sábado vira catch-up; fechar cômodo a cômodo, com medida e limite, em teste pequeno, produz ordem possível na rotina real.**
+Formato swipe validado: não é A (fé) / B (esforço) / C (disciplina) → é causa oculta removível (sem ordem de fechamento) → remover restaura (dia fecha, sábado volta) → quem lucra esconde = **não se aplica aqui** [sem inimigo conspiratório auditado; inimigo é ciclo da receita solta, não pessoa]. Briefing anterior ("inclusive a prosperidade") corrigido: prosperidade é linguagem/crença dela, não promessa nossa.
+
+### As 6 microcrenças — cada uma com nome, prova, inversão e reason why
+| Micro | Crença a instalar | Nome/prova auditada | Inversão / reason why | Efeito psicológico esperado |
+|---|---|---|---|---|
+| 01 assistir / é pra mim | "Isso fala da minha pia, do meu salário que não rende" | Pai Nito "Essa louça suja pode estar matando o seu dinheiro!" 180K; Renata 200K; Fala Bello 72K; Mestra Lian 56K (4 canais) | Loop: por que a pia, e não o salário? Reason why da entrada: objeto que ela vê toda noite | Reconhecimento sem defesa; ela fica porque o objeto é dela, não tese abstrata |
+| 02 causa sem culpa | "Não sou eu: o dia nunca fecha" | Barreira verbatim "trabalho 6x1 e em dois empregos não rola"; briefing inversão não limpa pouco, limpa sem ordem | **Inversão 1:** louça volta porque não há ordem de fechamento; sintoma vira causa oculta, culpa sai | Alívio + raiva do método, não de si; escudo cai (Poder da Pergunta) |
+| 03 solução/prova | "Ordem por cômodo é o mecanismo, não faxina/ritual longo" | João Bidu 7 hábitos; Alto Astral item 1 "Mantenha a casa limpa e organizada"; Marcia Luz inventário planta/espelho/relógio | Reason why do mecanismo: lista número+objetos (7 headlines) cabe em inventário; mapa existe porque vídeo entrega 1 teste por vez | Mecanismo nomeado e conferível na própria casa; valor antes da solução |
+| 04 pra mim / diferença | "Cabe no meu 6x1, na minha superfície, sem estragar" | n=200 "How much vinegar?" / "Will this damage LVP flooring?"; CDC sílica/mofo segurança | Reason why da diferença: medida/limite por superfície vs receita solta que cancela ("you're making WATER!") | Medo de estragar/gastar cai; diferença vira motivo, não feature |
+| 05 confiança | "Quem diz não é quem vende; crença e efeito separados" | Padre Gabriel Richard "Põe tua casa em ordem" (crença dita) × UCLA 2010 cortisol casa descrita bagunçada (efeito prático correlacional) × cético "dinheiro não para" mantido | Reason why da confiança: cada autoridade confirma só o que pode; limite honesto é a prova | Confiança por contenção: não prometemos enriquecer, logo o resto fica crível (33 contra-tipo + 34 fonte crível) |
+| 06 vale/agora | "Teste de hoje já produz ordem; mapa completo fecha o resto" | Mestra Lian CTA "minha pia vai estar limpa antes de dormir"; quiz cômodo seleção | **Inversão 2:** teste pequeno produz identidade organizada, não o contrário. Reason why agora: só real (virada/visita) — preço/urgência comercial `[FALTA]` | Compromisso pequeno sentido no corpo; valor percebido antes do preço; seleção filtra e compromete |
+
+Regra de execução (sistema interligado): peça curta = 1 primária + 1 apoio por consciência, pulos registrados; superestrutura completa vive na campanha/advertorial/página, não comprimida num Reel. Campanha cobre as 6; peça cobre a que falta naquele nível.
+
+### Autoridade como superestrutura (camadas, não nome solto)
+1. **Consenso** (Ferrari): 4 canais louça/noite + 7 headlines número+objetos — desejo já reconhecido, não educar do zero.
+2. **Crença nomeada** (F1): Pai Nito, Padre Gabriel Richard, Pastor Diego Menin — confirmam que a frase circula com autoridade; não confirmam efeito.
+3. **Editorial** (B): João Bidu/Alto Astral — a mesma lista fora da rede social.
+4. **Efeito prático** (F2): UCLA/Minnesota — ordem muda sensação/decisão, com limite junto; nunca poupança/enriquecer `[FALTA estudo direto]`.
+5. **Segurança** (F3): CDC — perigo/limite oficial.
+6. **Voz dela** (E + 33): barreira 6x1, inventário conferido, cético mantido — reconhecimento e honestidade.
+Cada camada ataca uma objeção (Marcas 35); camada repetida não soma. É essa pilha — não um comentário — que sustenta confiança e valor percebido antes do preço.
+
+### Exceção cética, teste, identidade, valor
+- **Exceção neutralizada dentro da peça:** "Não tenho nada dessas coisas em casa e mesmo assim o dinheiro não para" + "Vejo tanta gente limpa e não próspera" → verdade; casa limpa não enriquece ninguém. O que o mapa entrega: dia que fecha, sábado de volta, menos produto/superfície desperdiçados.
+- **Teste:** inventário em si (Hopkins) + 1 pia hoje (Mestra Lian) — valor sentido antes de pagar, atraso e esforço da equação $100M caem.
+- **Identidade:** de "continuo pobi / sem vontade de arrumar" (verbatim) para quem fecha o dia e abre a porta sem desculpa [cena hipótese, testar — não verbatim].
+- **Valor:** stack por obstáculo com nome (seção anterior) + assimetria 1 palavra/teste vs sábado catch-up; preço entra como revelação com reason why real `[FALTA pedágio]`, nunca catálogo.
+
+## Roteiros 4 vídeos auditados — fonte de cada legenda/fala e efeito psicológico
+
+### Vídeo 1 EN — Porta sábado (MAP)
+Roteiro: "The doorbell rings Saturday. You pretend you're not home." → "Not because you don't clean. You clean without order." → prova cozinha limite "Baked grease needs time, not fizz." → "Comment MAP... Which room falls behind first?"
+Fonte: cena/hook = hipótese nossa a partir de dor sábado do sistema (não verbatim); "still behind/overwhelmed/catch-up" = títulos YT repetidos; limite fizz = fact-check Walter 08/12. Legenda deve citar só isso, sem nome emprestado.
+Efeito: vergonha reconhecida (01) + culpa sai (02); pergunta de cômodo = declaração de identidade, mede % MAP + cômodo citado.
+
+### Vídeo 2 EN — Fizz é água (MAP)
+Roteiro: "That fizz looks like it's working. It's making water." → verbatim na tela "How much vinegar?" → cancelam, falta superfície/medida/tempo/limite → "Will this damage LVP flooring?" → "Comment MAP... What surface are you scared to ruin?"
+Fonte: verbatim n=200 comentários sem CTA; química = fact-check Walter 08/12 ("you're making WATER!" verbatim).
+Efeito: Degrau 3 contraintuitivo (pico 3) abre debate=alcance; pergunta de superfície separa comprador de debatedor (contar separado). Micro 03 prova.
+
+### Vídeo 3 EN — Por onde começo (MAP)
+Roteiro: "You cleaned all day. The house is still behind." → verbatim "where do I even start?" → ordem por cômodo, reset curto → "Comment MAP and start in the right room. Where do you always start?"
+Fonte: "still behind" títulos YT; verbatim n=200; reset 15 min = tópico HOT do guia [hipótese de formato, não promessa de tempo].
+Efeito: alívio/controle (04 pra mim); comparar com Vídeo 1 — mesma crença principal, entrada diferente (teste de gancho isolado, swipe memória).
+
+### Vídeo 4 BR — Prosperidade auditada (MAPA)
+Roteiro completo na seção "Roteiro vídeo 4 BR refeito auditado" acima (8 blocos). Fonte por bloco: Pai Nito literal 180K → Marcia Luz inventário → inversão hipótese rotulada → barreira 6x1 verbatim → João Bidu/Alto Astral literal → Padre Gabriel Richard crença × UCLA efeito separados → Mestra Lian teste → cético verbatim + MAPA. Legendas IG/FB acima citam só esses nomes, cada um no que disse.
+Efeito: superestrutura em miniatura — reconhecimento (01), alívio sem culpa (02), mecanismo conferível (03), cabe na rotina (04), confiança por contenção (05), teste produz identidade (06). Nome novo por bloco renova atenção (velocity); debate fé×cético contado separado de pergunta de medida/inventário (comprador).
+
 ## Logs de erro (autopiloto aprende)
 - Erro 13/12: hook visita/rejunte inventado → corrigido, removido, regra fonte literal ou [FALTA].
 - Erro: outputs soltos sem conexão → toda peça agora nomeia marcha, microcrença, pico, nome/fonte.
