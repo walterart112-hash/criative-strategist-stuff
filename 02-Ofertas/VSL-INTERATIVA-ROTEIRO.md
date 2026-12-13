@@ -16,3 +16,9 @@ Nome auditado por bloco confirmando só o que disse; crença≠efeito em voz alt
 
 ## Correção dentro/fora (2026-12-13)
 Experiência externa limpa: sem nomes de quem falou, sem técnica, sem camadas/rótulos internos, sem fontes ou bastidor. Fora só cena, pergunta, escolha, teste e oferta natural. Engenharia, nomes e auditoria ficam neste roteiro interno, separados do protótipo.
+
+## Proposta revisão objeto/cena (2026-12-13, aguardando Walter)
+Base: `05-Pesquisa/CRENCAS-SOCIAIS-EXISTENTES-MAPA.md`. Diagnóstico: pia é instância fraca do motor noite (comentário responde barata/tempo/ceticismo), não crença social. Crença principal já existente: coisa parada/quebrada/acumulada trava a vida, dinheiro não para (tire-3 ULTRA HOT 6+, inventário confessado verbatim, dúvida exata de substituto = comprador).
+- Nova âncora proposta: **entrada bloqueada → passagem livre** (entrada/porta SUPER HOT 5 independente; mesmo enquadramento, estado do objeto muda; saco de parados na porta → 3 itens fora, porta abre inteira). Pia vira ramo regra-da-noite, não âncora da série.
+- Abertura pela crença dela (inventário conferível), escudos tempo/força/classe respondidos nos ramos existentes, fé como ramo segmentado, cético dentro.
+- Teste-vitória dentro do gesto já crido: tirar 3 itens hoje (reduz, nunca some). Ponte mecanismo: ordem de remoção por cômodo + substituto exato + limite + fechamento que cabe em quem só tem a noite. Sem implantar crença nova, sem promessa de dinheiro nossa; promessa/preço pedágio Walter. Protótipo externo **não alterado** até aprovação desta proposta.
