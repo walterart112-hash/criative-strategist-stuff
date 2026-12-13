@@ -13,3 +13,6 @@ Nome auditado por bloco confirmando só o que disse; crença≠efeito em voz alt
 
 ## Métrica quando testar
 % MAPA + inventário/medida = comprador; debate fé×cético = alcance separado; abandono por nó = onde a camada quebra.
+
+## Correção dentro/fora (2026-12-13)
+Experiência externa limpa: sem nomes de quem falou, sem técnica, sem camadas/rótulos internos, sem fontes ou bastidor. Fora só cena, pergunta, escolha, teste e oferta natural. Engenharia, nomes e auditoria ficam neste roteiro interno, separados do protótipo.
