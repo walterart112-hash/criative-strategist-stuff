@@ -173,3 +173,93 @@ medo estragar, acúmulo, fé/ordem, mente, ceticismo, vitória hoje) cada uma co
 + 1 pia, future pacing custo/benefício rotulado, pergunta viva + MAPA. Eval
 dependência/certeza na skill: vitória prática obrigatória, âncora na vida dela não
 na persona, crença×efeito separados, cético mantido, PNL técnica não ciência.
+
+## Iceberg × Ancoragem — V4 completo (2026-12-13)
+
+Combinação pedida por Walter: iceberg 5 camadas + estrutura de ancoragem por
+necessidade + sinestesia VAKOG + velocity (nome novo por camada) + nomes
+auditados. Regra: mesmo lugar (cozinha à noite, pia em primeiro plano), só o
+estado do objeto muda conforme desce a camada. S1 camadas 1–2, S2 camadas
+3–4, S3 camada 5. Produto só na inception, como consequência do teste.
+
+| Camada | Objeto-estado | Sentido | Necessidade | Micro | Semente | Nome/pico |
+|---|---|---|---|---|---|---|
+| 1 Superfície | Pia cheia, luz quente | V+A | N1 dinheiro não rende | 01 | S1 | Pai Nito 180K, loop |
+| 2 Intermediária | Porta, mão no batente | K+A verbatim | N2 paralisia, N3 6x1 | 01→02 | S1 eco | Voz dela, consequência |
+| 3 Profunda | Saco destralhe enchendo | K peso+V | N6 acúmulo, N5 medo | 03/04 | S2 | Marcia Luz/João Bidu, Inversão 1 |
+| 4 Abismo | Luz de sábado, pia igual | V+K ombro | N4 sábado, N8 mente, N9 cético | 05 | S2→S3 | Padre×UCLA separados, cético |
+| 5 Inception | Pia vazia, esponja seca | V+A água para | N10 vitória hoje | 06 | S3 | Mestra Lian, Inversão 2, MAPA |
+
+### Roteiro V4 iceberg (vídeo, 9 blocos agrupados por camada)
+
+**Camada 1 — Superfície [S1]** (pia cheia à noite, mesmo enquadramento)
+1. "O Pai Nito falou: 'Essa louça suja pode estar matando o seu dinheiro!'
+   180 mil curtidas. Por que a pia?" [N1 · V+A · micro 01 · pico loop]
+
+**Camada 2 — Intermediária [S1 eco]** (porta da cozinha, mão no batente)
+2. "'Eu fico muito nervosa com bagunça, muitas vezes sem vontade de arrumar.'
+   Comentário real." [N2 · K+A · espelhamento]
+3. "'Trabalho 6x1 e em dois empregos não rola.' Ritual longo falha por tempo,
+   não por fé." [N3 · consequência · micro 04]
+
+**Camada 3 — Profunda [S2]** (saco ao lado da pia, peso na mão)
+4. "A louça volta porque o dia nunca fecha. Pia cheia e objeto guardado são
+   sintoma de casa sem ordem de fechamento." [Inversão 1 · micro 02 · hipótese
+   rotulada na legenda]
+5. "Inventário antes de solução: planta morta, espelho quebrado, relógio
+   parado — a Marcia Luz listou. O João Bidu chamou de '7 hábitos que podem
+   afastar a prosperidade'. Conta os seus: quantos quebrados você guarda
+   'vai que precisa'?" [N6 · K peso · micro 03 · reason why]
+
+**Camada 4 — Abismo [S2→S3]** (mesma cozinha, luz de sábado, pia igual)
+6. "Padre Gabriel Richard: 'Põe tua casa em ordem' — crença dita. Separado:
+   UCLA 2010, casa descrita bagunçada, cortisol achatado. Crença é crença,
+   efeito é efeito." [N7×N8 · micro 05 · confiança por contenção]
+7. "'Não tenho nada dessas coisas e mesmo assim o dinheiro não para.' Verdade.
+   Casa limpa não enriquece ninguém. Sábado que vem essa pia pode estar igual
+   — catch-up de novo." [N9 cético + N4 custo de repetir, cena hipótese]
+
+**Camada 5 — Inception [S3]** (pia vazia, esponja seca, luz apagando)
+8. "Você não vira organizada pra fechar a pia. Uma pia fechada hoje produz a
+   ordem. Teste de hoje, como a Mestra Lian propôs: pia vazia antes de
+   dormir." [N10 · Inversão 2 · micro 06 · vitória]
+9. "O que na sua casa nunca termina? Comenta MAPA que eu mando o mapa por
+   cômodo — ordem, medida e limite, cômodo a cômodo." [pergunta viva + CTA
+   consequência]
+
+### Advertorial V4 iceberg (texto completo, sementes marcadas)
+
+[S1] O Pai Nito falou que a louça suja pode estar matando o seu dinheiro —
+180 mil curtidas, e nos comentários a frase que se repete não é sobre
+dinheiro: "Eu fico muito nervosa com bagunça, muitas vezes sem vontade de
+arrumar." Outra, de quem trabalha com faxina: "Pai Nito eu sei do seu alerta
+mas trabalho com faxina." E a barreira que ninguém responde: "trabalho 6x1 e
+em dois empregos não rola".
+
+[S2] O problema não é a louça de hoje. Ela volta porque o dia nunca fecha:
+pia cheia à noite e objeto quebrado guardado "vai que precisa" são o mesmo
+sintoma — casa sem ordem de fechamento. A Marcia Luz fez o inventário em voz
+alta: planta morta, espelho quebrado, relógio parado, "joguei tudo fora". O
+João Bidu publicou os "7 hábitos que podem afastar a prosperidade da sua
+casa"; o Alto Astral pôs como item 1 "Mantenha a casa limpa e organizada".
+O Padre Gabriel Richard diz "Põe tua casa em ordem" — isso é a crença, dita
+por autoridade nomeada. Separado dela, a UCLA (2010) achou cortisol mais
+achatado em quem descrevia a casa como bagunçada e inacabada — efeito
+prático, correlacional, não promessa de enriquecimento. E o cético tem
+razão numa parte: "Não tenho nada dessas coisas em casa e mesmo assim o
+dinheiro não para." Casa limpa não enriquece ninguém.
+
+[S3] O que muda é o fechamento. Você não vira organizada pra fechar a pia;
+uma pia fechada hoje — teste da Mestra Lian, pia vazia antes de dormir —
+produz a sensação de ordem que o sábado catch-up nunca deu. Começa pelo
+inventário: conta quantos objetos quebrados você guarda. Depois um cômodo
+por vez, com critério do que sai, do que fica, medida e limite. O mapa por
+cômodo é isso, no celular. O que na sua casa nunca termina? Comenta MAPA.
+
+Legenda IG: "Mesma pia, toda noite. Pai Nito, Padre Gabriel Richard, UCLA —
+cada nome no que disse, crença separada de efeito. Casa limpa não enriquece
+ninguém; dia que fecha muda o sábado. Teste hoje: pia vazia antes de
+dormir. Comenta MAPA."
+Métrica: % MAPA + inventário/medida (comprador) vs debate fé×cético (alcance,
+separado); retenção por camada se a plataforma der — camada que retém e não
+move MAPA = entretenimento. Promessa/preço seguem pedágio Walter; nada postado.

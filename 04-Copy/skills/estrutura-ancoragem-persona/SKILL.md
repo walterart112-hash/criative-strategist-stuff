@@ -187,3 +187,11 @@ Fontes internas: `01-Sistemas/doug-raw-desmonte-sinestesia.md`,
 `02-Ofertas/PACOTE-AUTOPILOTO-PROSPERIDADE.md` (superestrutura + valor),
 `05-Pesquisa/PROSPERIDADE-CASA-LIMPA-AUDITADO.md`, Poder da Pergunta §1–§6,
 Marcas 04–05/09/33–35, velocity-spike, advertorial-moderno-inversao.
+
+## Combinação com Iceberg (2026-12-13)
+
+A ancoragem ganha ordem de profundidade do iceberg: necessidade não entra
+quando "cabe", entra na camada dela. N1 superfície, N2/N3 intermediária,
+N6/N5 profunda, N4/N8/N9 abismo, N10 inception. Sementes: S1 camadas 1–2,
+S2 camadas 3–4, S3 camada 5. Mapa completo e V4 iceberg em
+`iceberg-advertorial` (seção Combinação) e no pacote autopiloto.

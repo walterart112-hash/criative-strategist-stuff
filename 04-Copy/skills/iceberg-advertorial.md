@@ -68,3 +68,42 @@ Saída, nesta ordem:
 - **NÃO É:** Anúncio gritado na superfície, opinião sem espinha ou venda escondida com prova falsa.
 - **NÃO SONHAR:** História, pessoa, prova ou conclusão do leitor fabricadas; semente de decisão antes da de mecanismo. Sem autorização de Walter, não acrescentar etapa, promessa, prova, número ou regra nova; faltou dado, marcar `[FALTA]`.
 - **NÃO TIRAR:** Camada profunda/abismo porque a superfície já 'vende'; sem camada, não é iceberg. Sem autorização de Walter, não remover parte do sistema só porque numa execução pareceu sobrar; mudança só com registro em `~/workspace/agentes/REGISTRO-MUDANCAS.md` (o que mudou, por quê, quem aprovou).
+
+## Combinação Iceberg × Ancoragem × Sinestesia × Velocity × Nomes (2026-12-13)
+
+Tese Walter: usar o iceberg com a estrutura de ancoragem por necessidade.
+A combinação resolve o ponto fraco de cada peça sozinha: iceberg sem âncora
+vira estrutura abstrata (camada certa, cena esquecível); ancoragem sem iceberg
+vira pilha sensorial sem ordem de profundidade (sente tudo, não desce).
+Juntos: **cada camada desce um nível e ancora uma necessidade num estado do
+mesmo objeto, no mesmo lugar** — a profundidade é sentida no corpo antes de
+ser entendida, e o nome auditado de cada camada impede a cena de virar opinião.
+
+Regra da combinação: lugar-assinatura e objeto-estado **não mudam entre
+camadas**; o que muda é o estado do objeto e a profundidade da crença.
+Trocar de cenário pra marcar camada = sinestesia fraca. Descer camada sem
+mudar estado do objeto = aula. Nome novo por camada = pico velocity
+(prova/loop) sem trocar de lugar.
+
+### Mapa camada → âncora (prosperidade/limpeza, V4)
+
+| Camada | Lugar/objeto-estado | Sentido VAKOG | Necessidade | Micro | Semente | Nome/pico velocity |
+|---|---|---|---|---|---|---|
+| 1 Superfície | Cozinha à noite, pia cheia, luz quente | V pia + A nome dito | N1 dinheiro não rende | 01 | **S1** problema na frase dela | Pai Nito 180K — loop "por que a pia?" |
+| 2 Intermediária | Porta da cozinha, mão no batente, pia ao fundo | K corpo parado + A verbatim espelhado | N2 paralisia + N3 6x1 | 01→02 | S1 eco (ela se ouve) | Voz dela — consequência sobe |
+| 3 Profunda | Saco de destralhe ao lado da pia, enchendo | K peso na mão + V objeto saindo | N6 acúmulo + N5 medo estragar | 03/04 | **S2** mecanismo | Marcia Luz + João Bidu — contraintuitivo/prova; Inversão 1 |
+| 4 Abismo | Mesma cozinha, luz de sábado, pia igual | V luz sábado + K ombro cansado | N4 sábado perdido + N8 mente + N9 cético | 05 | S2→S3 ponte (custo de repetir) | Padre Gabriel Richard × UCLA separados + cético mantido — prova inesperada |
+| 5 Inception | Pia vazia, esponja seca, luz apagando | V estado final + A água parando | N10 vitória hoje | 06 | **S3** decisão | Mestra Lian — loop fecha no teste; Inversão 2; MAPA consequência |
+
+Leitura do mapa: S1 mora nas camadas 1–2 (superfície/intermediária), S2 na
+3–4 (profunda/abismo), S3 só na 5 (inception). Produto/mapa só aparece na
+camada 5, como consequência do teste — nunca na superfície. Peça curta
+(Reel) ancora 2–3 necessidades primárias e desce as 5 camadas rápido;
+advertorial ancora o mapa N1–N10 inteiro descendo devagar.
+
+### Auditoria da combinação
+- Camada mudou e objeto não mudou de estado? É aula — volta.
+- Objeto mudou e camada não desceu? É close solto — volta.
+- S3 (decisão/CTA) antes de S2 (mecanismo nomeado)? Resistência — volta.
+- Nome da camada confirma só o que disse (crença≠efeito)? Cético dentro?
+- Teste-vitória na camada 5 antes do CTA? Sem vitória = dependência.
