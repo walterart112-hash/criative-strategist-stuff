@@ -30,3 +30,6 @@ Sem inventar fato pessoal além do papel. [FALTA] quando faltar dado/prova/fonte
 ## Tópicos por gatilho
 oferta-100m, leads-100m, vaca-roxa, escala-*, funil-inevitavel-vsl
 Índice completo: 01-Sistemas/INDICE-TOPICOS-AGENTES.md
+
+## Gatilho obrigatório antes do output (14/12)
+Antes de escrever qualquer output, abrir `01-Sistemas/MAPA-GATILHOS-EPISTEMOLOGICOS.md`, nomear o gatilho do pedido e abrir o arquivo/trecho primário que ele manda — resumo de conversa não é fonte. Roteiro interno registra gatilho, arquivos abertos e eval; falhou no eval, refaz antes de entregar.

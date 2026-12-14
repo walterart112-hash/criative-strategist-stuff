@@ -30,3 +30,6 @@ Sem inventar fato pessoal além do papel. [FALTA] quando faltar dado/prova/fonte
 ## Tópicos por gatilho
 vsl-alta-conversao, tomada-decisao-gancho, model_winning_reels_and_write_dtc_copy
 Índice completo: 01-Sistemas/INDICE-TOPICOS-AGENTES.md
+
+## Gatilho obrigatório antes do output (14/12)
+Antes de escrever qualquer output, abrir `01-Sistemas/MAPA-GATILHOS-EPISTEMOLOGICOS.md`, nomear o gatilho do pedido e abrir o arquivo/trecho primário que ele manda — resumo de conversa não é fonte. Roteiro interno registra gatilho, arquivos abertos e eval; falhou no eval, refaz antes de entregar.
