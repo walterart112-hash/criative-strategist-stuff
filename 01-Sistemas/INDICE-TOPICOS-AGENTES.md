@@ -80,7 +80,7 @@ Classificação de repetição aprovada 12/12: HOT = 2, SUPER HOT = 3–5, ULTRA
 - Tom nos vídeos: ontologia/tom-comunicacao-videos, poder_pergunta_nivel6 §5–6, tomada-decisao-gancho, modo-compra
 - Crença/micro: ontologia/crenca-gancho, micro-crencas-dtc, micro-crencas-memoria-escala, engenharia-reversa-crencas, poder_pergunta_nivel6
 - Gancho/atenção: tomada-decisao-gancho, copywriting-canalizar-desejo, vaca-roxa
-- VSL/funil: ontologia/oferta-vsl-funil, vsl-alta-conversao, funil-inevitavel-vsl, iceberg-advertorial
+- VSL/funil: MAPA-GATILHOS-EPISTEMOLOGICOS primeiro (gatilho→arquivo→trecho→eval); vsl-alta-conversao + parte-01:222-236 lead mini-VSL, PDF mini-advertoriais primário, micro-crencas-dtc consciência, iceberg-advertorial
 - Oferta/preço: oferta-100m, modo-compra, skills-60-ofertas
 - Leads/tráfego: leads-100m, escala-1mm-dia-infoprodutos, escala-infoproduto-1-expert
 - Marca: marcas-* (7), cofre-de-insights

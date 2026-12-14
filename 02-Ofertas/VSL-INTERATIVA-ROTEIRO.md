@@ -38,3 +38,7 @@ Protótipo externo reconstruído em `~/workspace/vsl-interativa-prototipo/index.
 - Fora só cena/pergunta/escolha/teste/oferta natural: sem nomes, técnica, fonte ou bastidor — varredura do texto visível 0 vazamentos, 0 emoji.
 - Grafo testado: 22 nós, 53 links, 0 quebrados, 0 inalcançáveis, 0 sem saída; JS parse OK.
 - Métrica quando testar: cenário mais escolhido = crença mais viva; % MAPA/quero entrar + dúvida substituto/medida = comprador; abandono por nó.
+
+## Correção epistemológica + mini-VSL (2026-12-14, Walter)
+Auditoria/mapa: `01-Sistemas/MAPA-GATILHOS-EPISTEMOLOGICOS.md`. Falha admitida: gatilho VSL não abriu fonte primária (Welton/VTurb parte-01:222-236 lead mini-VSL; PDF mini-advertoriais); fluxo virou quiz de objeções com saídas negativas perdendo gente; fonte fina/baixo contraste.
+Reconstruído: fluxo linear mini-VSL advertorial rotina/evolução (manhã→trabalho→noite→sábado→ponto fechado), escolhas só identificação/tamanho/próximo passo, zero saída negativa no meio (sem coerção: fechar página continua livre, nenhum botão de negação), primárias 01 reconhecimento → 02 causa sem culpa → 03 mecanismo demonstrado (3 itens) → 04 diferença ordem vs lista → 05 cabe na rotina/teste → 06 mapa. Fonte sans grande/grossa, painel contraste, botões sólidos. Não publicado, preço [FALTA].

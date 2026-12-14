@@ -1,0 +1,26 @@
+# Mapa de gatilhos epistemológicos — abrir antes do output
+
+Auditoria 2026-12-14. Falha: índice existia, mas gatilho era genérico ("VSL") e apontava skill resumida; execução puxava conversa recente (pergunta/iceberg/sinestesia) e não a fonte primária. Resultado: VSL interativa virou quiz de objeções com saídas negativas, fonte fina/baixo contraste, sem lead mini-VSL, sem demonstração, sem rotina/evolução.
+
+## Fontes exatas localizadas
+- **Mini-VSL / João Campos / VTurb:** João Campos é host/cofundador VTurb. Fonte: `04-Copy/skills/vsl-alta-conversao/references/parte-01.md:3` (host), `:222-236` (lead como mini-VSL, 5 blocos comprimidos), `:258-260` (baixar guarda), `:285-294` (síntese). Skill executável: `04-Copy/skills/vsl-alta-conversao/SKILL.md:10-16`. Convidado Welton Cipriano — não atribuir método a João.
+- **Modelagem Vturb nas notas:** inventário iCloud `00-Inbox/INVENTARIO-CLASSIFICADO.md:42`: nota "Transcrição Completa do Material de Copywriting" (11/11/26) = prompts história, VSL, modelagem Vturb, leads; ação registrada "quebrar em notas por peça ao migrar" — **não migrada integralmente ao repo**. [FALTA: abrir nota iCloud e migrar por peça; até lá, não citar conteúdo dela além do inventário.]
+- **Mini-advertorial:** PDF primário `04-Copy/notas-brutas/mini-advertoriais-formatos-nativos.pdf` (matriz H1-H3+Body+CTA, microcrenças 01-06, consciência, rotina/mecanismo, linguagem de cozinha). Skill derivada incompleta para formato: iceberg não substitui PDF.
+- **Microcrenças:** `04-Copy/skills/micro-crencas-dtc.md` + PDF acima: 1 primária/peça ou bloco, máx 1 apoio, por consciência, sempre implementar precisa do produto. Nota original tem 12 crenças, skill 6 [FALTA conhecido].
+- **Rotina/evolução:** PDF mini-advertoriais + `04-Copy/skills/model_winning_reels_and_write_dtc_copy.md:69` (família/medo/sentimento/alguém com quem falou, cena não exposição).
+
+## Gatilho → arquivo obrigatório → trecho → eval antes de entregar
+| Gatilho no pedido | Abrir (nesta ordem) | Trecho que manda | Eval (falhou = refaz) |
+|---|---|---|---|
+| VSL / mini-VSL / interativa | vsl-alta-conversao SKILL + parte-01:222-236,258-260 + FUNIL-INTEGRADO-LIMPEZA §5 | Lead = mini-VSL (esperança+prova/demonstração+curiosidade, baixa guarda); 5 blocos Lead→História→Mecanismo→Prova→Oferta; demonstrar > argumentar | Lead comprime os 5? Demonstração em cena antes da oferta? Fluxo avança ou vira quiz de objeção? |
+| Advertorial / mini-advertorial / nativo | PDF mini-advertoriais (primário) + iceberg-advertorial | Matriz corpo constante H1-H3/CTA1-2; rotina+evolução em cenas; linguagem de cozinha | Corpo constante? Cena rotina manhã→noite→sábado evolui? Produto consequência, não interrupção? |
+| Copy/anúncio/criativo | micro-crencas-dtc + PDF p.2-3 consciência | 1 primária por bloco/peça por consciência; precisa do produto | Primária nomeada internamente? Blocos em ordem 01→06 sem empilhar todas num bloco? |
+| Pergunta/quiz/interação | poder_pergunta_nivel6 + este mapa | Pergunta segmenta/reconhece; não oferece negação como caminho | Escolhas são identificação/tamanho/próximo passo? Zero saída negativa no meio? (sair natural do navegador basta; sem coerção, sem botão "não") |
+| Prosperidade/casa | CRENCAS-SOCIAIS-EXISTENTES-MAPA + cenarios-sinestesia | Crença social existente, pia só exemplo | Fora sem nome/técnica/fonte? Cético não vira ramo de fuga? |
+| Qualquer output | ontologia do tópico + fonte primária, não resumo | É/NÃO É/NÃO SONHAR/NÃO TIRAR | Citei arquivo:linha no roteiro interno? [FALTA] onde fonte não migrada? |
+
+## Regra de execução
+1. Nomear gatilho → abrir arquivo da tabela → só então escrever. Resumo de conversa não é fonte.
+2. Roteiro interno registra: gatilho, arquivos abertos, primária por bloco, consciência, o que pulou e por quê.
+3. Fora (prospect): só cena/pergunta/escolha/teste/oferta. Dentro: fonte, técnica, eval.
+4. Legibilidade é parte do mecanismo: fonte sans ≥20px corpo/≥30px lead, peso ≥650, contraste alto, botão sólido tocável. Cena bonita ilegível = lead morta.
