@@ -29,3 +29,12 @@ Banco: `01-Sistemas/cenarios-sinestesia-desorganizacao.md`. Pia é instância, n
 - Ramos convergem: escudos tempo/força/classe, fé segmentada, cético dentro, inversão hipótese, teste tirar 3/liberar passagem (reduz, nunca some), oferta nomeada preço [FALTA].
 - PNL = âncora de ambiente + pacing→leading + future pacing rotulado (técnica, evidência limitada separada). Feng shui = crença nomeada dela (porta/boca do qi, clutter estagna), tradução prática sempre disponível, sobrenatural nunca fato nosso.
 - Métrica nova: cenário mais escolhido = crença mais viva. Protótipo externo não alterado até aprovação.
+
+## Multi-cenário reconstruído (2026-12-14, aprovado por Walter: "VSL multi-cenário primeiro")
+Protótipo externo reconstruído em `~/workspace/vsl-interativa-prototipo/index.html` — **não publicado**, sem checkout, preço/garantia `[FALTA]` (pedágio Walter; fora, oferta sem preço).
+- Abertura pela crença inventário travado (coisa parada/quebrada/acumulada), sem objeto nosso imposto; escudos cético e tempo/força antes e depois da escolha.
+- Ela escolhe o cenário: entrada / relógio / planta / espelho / roupa / canto (banco `01-Sistemas/cenarios-sinestesia-desorganizacao.md`); cena em silhueta, sentidos e pergunta do banco mudam por ramo; objeto-estado (acúmulo) sai da cena conforme desce, luz esquenta, mesmo enquadramento.
+- Ramos convergem: cético dentro (sem promessa de dinheiro nossa), tempo/força respondido, inversão sem rótulo (não é fé nem esforço — acúmulo sem ordem de decisão), fé como ramo segmentado, teste tirar 3 itens hoje começando pelo cenário escolhido (reduz pra 1, nunca some), oferta Mapa por Cômodo, pergunta viva final, sair respeitado.
+- Fora só cena/pergunta/escolha/teste/oferta natural: sem nomes, técnica, fonte ou bastidor — varredura do texto visível 0 vazamentos, 0 emoji.
+- Grafo testado: 22 nós, 53 links, 0 quebrados, 0 inalcançáveis, 0 sem saída; JS parse OK.
+- Métrica quando testar: cenário mais escolhido = crença mais viva; % MAPA/quero entrar + dúvida substituto/medida = comprador; abandono por nó.
