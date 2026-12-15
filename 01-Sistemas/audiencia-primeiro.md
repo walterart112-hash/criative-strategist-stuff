@@ -1,6 +1,6 @@
 # Audiência primeiro — servir antes de se apaixonar pelo produto
 
-Fonte: texto trazido por Walter em 2026-12-14, de falas de copywriter de nível mundial. **Autor: [FALTA — nome não informado; não atribuir]**. Transcrição integral do que Walter trouxe, sem reescrever:
+Fonte: texto trazido por Walter em 2026-12-14; depois Walter enviou a transcrição integral do vídeo e a autoria fechou: **Betina Rudolf, podcast MPC (host Marcos Paulo [grafia a confirmar])**, respondendo o que faria começando do zero hoje com o conhecimento que tem. Extração integral: `04-Copy/skills/betina-rudolf-audiencia-avatar/` (SKILL + references parte-01..04 + auditoria). Transcrição integral do trecho que Walter trouxe primeiro, sem reescrever:
 
 > a chave de tudo é você servir sua audiência
 >
@@ -38,7 +38,7 @@ Fonte: texto trazido por Walter em 2026-12-14, de falas de copywriter de nível 
 ## Ligação com o sistema (não é peça solta)
 
 - **É a mesma lei de Derick** (copy canaliza desejo existente, não cria) e de Schwartz/Collier no banco de nomes: entrar na conversa que já existe na cabeça dela. Audiência-primeiro é a versão operacional: desejo existente decide produto, não só headline.
-- **Linhagem auditada:** `audiencia-primeiro-autores.md` separa citação, paráfrase e atribuição de Schwartz, Collier, Halbert, Hopkins, Caples, Ogilvy, Sugarman, Drucker, Levitt/McGivena, Christensen, Abraham, Levesque, Godin, Hormozi e Gary Vaynerchuk. Nenhum deles é autor presumido do texto trazido por Walter.
+- **Linhagem auditada:** `audiencia-primeiro-autores.md` separa citação, paráfrase e atribuição de Schwartz, Collier, Halbert, Hopkins, Caples, Ogilvy, Sugarman, Drucker, Levitt/McGivena, Christensen, Abraham, Levesque, Godin, Hormozi e Gary Vaynerchuk. Nenhum deles é autor do texto trazido por Walter — a autora é Betina Rudolf (MPC); eles são linhagem que sustenta partes da ordem.
 - **É o que a pesquisa de crenças sociais já executou:** pia era ideia nossa; inventário travado era crença dela. Trocar a âncora foi audiência-primeiro na prática — produto (ordem de remoção, substituto, limite) moldado ao que ela já quer ouvir, não o contrário.
 - **Gatilhos epistemológicos:** este arquivo entra como eval **antes** de produto/VSL/conteúdo (ver `MAPA-GATILHOS-EPISTEMOLOGICOS.md`): nenhuma peça nasce de ideia nossa sem passar por dor/desejo verbatim, mercado e formato da rede.
 - **Formato por rede** já existe parcial no sistema: Conteúdo do dia separa legenda IG/FB e ignora TikTok por regra de Walter; a lacuna que este texto expõe é YouTube/TikTok como formatos próprios quando/se entrarem — [FALTA: estudo de formato YT/TikTok nosso; não importar regra genérica].
@@ -62,5 +62,5 @@ Fonte: texto trazido por Walter em 2026-12-14, de falas de copywriter de nível 
 ## Contrato
 - **É:** lei de origem — audiência decide, produto e conteúdo se moldam; formato é por rede; avatar se estuda.
 - **NÃO É:** licença para prometer o que ela quer ouvir sem entregar; servir ≠ dizer sim a crença como fato nosso (crença dela, efeito nosso separado).
-- **NÃO SONHAR:** nome do autor [FALTA], regra de formato de rede sem estudo nosso, dor sem verbatim.
+- **NÃO SONHAR:** regra de formato de rede sem estudo nosso, dor sem verbatim, número da Betina como verificado (tudo relato).
 - **NÃO TIRAR:** o eval antes de produto/VSL; peça que não passa não entra, mesmo bonita.
