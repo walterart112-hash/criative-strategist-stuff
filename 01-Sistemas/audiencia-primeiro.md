@@ -38,6 +38,7 @@ Fonte: texto trazido por Walter em 2026-12-14, de falas de copywriter de nível 
 ## Ligação com o sistema (não é peça solta)
 
 - **É a mesma lei de Derick** (copy canaliza desejo existente, não cria) e de Schwartz/Collier no banco de nomes: entrar na conversa que já existe na cabeça dela. Audiência-primeiro é a versão operacional: desejo existente decide produto, não só headline.
+- **Linhagem auditada:** `audiencia-primeiro-autores.md` separa citação, paráfrase e atribuição de Schwartz, Collier, Halbert, Hopkins, Caples, Ogilvy, Sugarman, Drucker, Levitt/McGivena, Christensen, Abraham, Levesque, Godin, Hormozi e Gary Vaynerchuk. Nenhum deles é autor presumido do texto trazido por Walter.
 - **É o que a pesquisa de crenças sociais já executou:** pia era ideia nossa; inventário travado era crença dela. Trocar a âncora foi audiência-primeiro na prática — produto (ordem de remoção, substituto, limite) moldado ao que ela já quer ouvir, não o contrário.
 - **Gatilhos epistemológicos:** este arquivo entra como eval **antes** de produto/VSL/conteúdo (ver `MAPA-GATILHOS-EPISTEMOLOGICOS.md`): nenhuma peça nasce de ideia nossa sem passar por dor/desejo verbatim, mercado e formato da rede.
 - **Formato por rede** já existe parcial no sistema: Conteúdo do dia separa legenda IG/FB e ignora TikTok por regra de Walter; a lacuna que este texto expõe é YouTube/TikTok como formatos próprios quando/se entrarem — [FALTA: estudo de formato YT/TikTok nosso; não importar regra genérica].
