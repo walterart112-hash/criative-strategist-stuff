@@ -17,7 +17,9 @@ Auditoria 2026-12-14. Falha: índice existia, mas gatilho era genérico ("VSL") 
 | Copy/anúncio/criativo | micro-crencas-dtc + PDF p.2-3 consciência | 1 primária por bloco/peça por consciência; precisa do produto | Primária nomeada internamente? Blocos em ordem 01→06 sem empilhar todas num bloco? |
 | Pergunta/quiz/interação | poder_pergunta_nivel6 + este mapa | Pergunta segmenta/reconhece; não oferece negação como caminho | Escolhas são identificação/tamanho/próximo passo? Zero saída negativa no meio? (sair natural do navegador basta; sem coerção, sem botão "não") |
 | Prosperidade/casa | CRENCAS-SOCIAIS-EXISTENTES-MAPA + cenarios-sinestesia | Crença social existente, pia só exemplo | Fora sem nome/técnica/fonte? Cético não vira ramo de fuga? |
-| Qualquer output | ontologia do tópico + fonte primária, não resumo | É/NÃO É/NÃO SONHAR/NÃO TIRAR | Citei arquivo:linha no roteiro interno? [FALTA] onde fonte não migrada? |
+| Produto / oferta / ideia nova | audiencia-primeiro + pesquisa de crenças do nicho | Audiência decide, produto se molda; alinhar mercado × habilidade × dor/desejo dela | Dor/desejo verbatim com repetição? O que mudou no produto por causa dela? Astros alinhados ou lacuna registrada? |
+| Conteúdo por rede (YT/IG/TikTok/FB) | audiencia-primeiro §formato + ontologia conteudo-video | Formato é nativo de cada rede; transplante não comunica | Peça nasceu no formato da rede de destino? Avatar estudado (verbatim), escudo respondido? |
+| Qualquer output | ontologia do tópico + fonte primária, não resumo + eval audiencia-primeiro | É/NÃO É/NÃO SONHAR/NÃO TIRAR; servir audiência antes da ideia | Citei arquivo:linha no roteiro interno? [FALTA] onde fonte não migrada? Passou no eval audiência-primeiro? |
 
 ## Regra de execução
 1. Nomear gatilho → abrir arquivo da tabela → só então escrever. Resumo de conversa não é fonte.
