@@ -112,7 +112,7 @@ Nosso cruzamento (registrado 15/12): rotina gera atrito, personalidade = opiniã
 5. Subagente só com escopo de camada + fonte nomeada; genérico gasta token e volta simplório.
 
 ## Filtro de alocação da hora (camada 0, decisão Walter 2026-12-17)
-Antes de puxar qualquer camada, classificar quem faz: **alvo R$ 25.300/hora** para o julgamento do Walter (retorno criado/destravado em ativo dele, não consultoria), **piso atual R$ 350/hora**. Walter só entra em decisão de mercado/produto/promessa/preço/mecanismo/ângulo/gasto; abaixo do piso, Neto executa ou automatiza; sem caminho plausível de retorno rumo ao alvo e sem função de sustentação, elimina. Valor nasce de responsabilidade + concentração + propriedade + alavancagem (mídia/código/IA), sem risco de ruína. Detalhe e exemplos de retorno: `01-Sistemas/PILOTO-AUTOMATICO.md` §10.
+Antes de puxar qualquer camada, classificar quem faz pelo **filtro único de R$ 25.300/hora** para o julgamento do Walter (retorno criado/destravado em ativo dele, não consultoria). Todas as decisões usam só essa perspectiva de valor para a hora dele. Walter só entra em decisão de mercado/produto/promessa/preço/mecanismo/ângulo/gasto; o que não exige o julgamento dele, Neto executa ou automatiza; sem caminho plausível para sustentar o filtro e sem função de sustentação, elimina. Valor nasce de responsabilidade + concentração + propriedade + alavancagem (mídia/código/IA), sem risco de ruína. Detalhe e exemplos de retorno: `01-Sistemas/PILOTO-AUTOMATICO.md` §10.
 
 ## Lacunas registradas (não inventar)
 - Microcrenças: nota tem 12, skill tem 6 — reler iCloud e transcrever integral.

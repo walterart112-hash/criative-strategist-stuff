@@ -105,12 +105,11 @@ Comando não se repete. Integra no sistema e demonstra funcionando, com resultad
 
 ## 10. Filtro oficial da hora do Walter — R$ 25.300 (decisão Walter, 2026-12-17)
 
-- **Alvo:** hora do Walter valendo **R$ 25.300**. Não é preço de consultoria cobrado hoje; é o retorno que 1 hora de julgamento dele precisa criar ou destravar num ativo dele.
-- **Piso atual:** **R$ 350/hora** como preço interno de decisão. Abaixo disso, a tarefa não merece a hora do Walter.
+- **Filtro único de todas as decisões:** hora do Walter valendo **R$ 25.300**. Não é preço de consultoria cobrado hoje; é o retorno que 1 hora de julgamento dele precisa criar ou destravar num ativo dele. Nenhuma decisão usa outra perspectiva de valor para a hora dele.
 - **Como o valor aparece:** responsabilidade (accountability: nome, promessa, produto e placar dele), concentração (um mercado/audiência/oferta até prova repetível), propriedade (produto, audiência, lista, dados, marca, participação nas vendas — taxa fixa põe teto), alavancagem (mídia, código, IA e distribuição replicam o julgamento sem mais horas). Risco é de responsabilidade/concentração/propriedade, **sem risco de ruína**: nada de dívida ou aposta que quebre a família; capital entra depois da prova, reinvestindo lucro.
-- **Exemplos de caminho de retorno de 1 hora:** produto US$ 19 deixando ~R$ 80 líquidos/venda → ~317 vendas atribuíveis à decisão; comunidade US$ 300 → ~20 vendas; participação de 10% → destravar R$ 253 mil em vendas.
-- **Classificação de toda tarefa:**
-  - **Walter decide:** mercado, produto, promessa, preço, mecanismo, ângulo, gasto — os pedágios e o julgamento que só ele tem.
-  - **Neto executa/automatiza:** pesquisa, extração, montagem, rotina, registro, qualquer tarefa abaixo do piso de R$ 350.
-  - **Elimina:** tarefa sem caminho plausível para criar ativo rumo aos R$ 25.300/hora e sem função de sustentação do sistema.
+- **Exemplos de caminho de retorno de 1 hora:** produto US$ 19 deixando ~R$ 80 líquidos/venda → ~317 vendas atribuíveis à decisão; oferta de ticket maior → vendas suficientes para somar R$ 25.300 líquidos; participação de 10% → destravar R$ 253 mil em vendas.
+- **Classificação de toda tarefa pelo filtro de R$ 25.300/hora:**
+  - **Walter decide:** mercado, produto, promessa, preço, mecanismo, ângulo, gasto — os pedágios e o julgamento que só ele tem, sempre julgados pelo retorno em ativo que a decisão pode criar ou destravar.
+  - **Neto executa/automatiza:** pesquisa, extração, montagem, rotina e registro — tudo que não exige o julgamento do Walter.
+  - **Elimina:** tarefa sem caminho plausível para sustentar o filtro de R$ 25.300/hora e sem função de sustentação do sistema.
 - Preparação infinita protegendo imagem = hora barata. Publicar imperfeito, ouvir não, ajustar com dado = risco certo.
