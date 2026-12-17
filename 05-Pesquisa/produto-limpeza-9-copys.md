@@ -1,0 +1,1 @@
+9 copys aprovadas sistema: mesma mistura vários usos, produto nomeado, medida tempo, palavra guia. Produto núcleo já existe expandido mapa superfície medida tempo erro limite atalho. Guardrails tanque/peróxido/mofo.
