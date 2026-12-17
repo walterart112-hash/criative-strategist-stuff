@@ -1,0 +1,119 @@
+---
+name: chefe-cozinha-contexto-consciencia
+description: Chefe de cozinha, contexto é rei, níveis de consciência Schwartz — Marcos Paulo no mastermind de Thiago Brunet (transcrição Walter 2026-12-15). Use quando pedido for estratégia/oferta/funil/conteúdo sem receita pronta: diagnosticar nível pela pergunta/comentário, inventariar dispensa (ativos), ler clima (mercado/temperatura/sede), montar prato executável por quem vai executar. Conecta ranking epistemológico, atrito TOP 1, limpeza inglês.
+---
+
+# Chefe de Cozinha — Contexto e Consciência
+
+Fonte primária: transcrição enviada por Walter em 2026-12-15, palestra de Marcos Paulo (MP) no mastermind/mentoria high ticket de Thiago Brunet (TB), perguntas de empresários (saúde, agro, indústria, alfaiataria, educação, construtores, semijoias, investidores, tecnologia, tributaristas, médicos, loteamento, cirurgia plástica).
+Extração integral ponto a ponto (247 pontos, ordem, números, exemplos, divergências): `references/extracao-integral.md`. Não resumir a skill pra "seja estratégico": a engenharia é dispensa × clima × nível × capacidade de execução. Números/nomes são relato dos falantes, não fato verificado.
+
+## Tese em uma linha
+Não existe receita pronta acima de certo nível: existe dispensa (ativos/ingredientes), clima (contexto/mercado), gente (nível de consciência revelado pela pergunta) e cozinheiro (capacidade de execução). O prato certo é função dos quatro. Contexto é rei; mapa não é território.
+
+## 1. Primeiro princípio: dois cérebros, canal é só canal
+- Decisão de compra é entre dois cérebros (emissor → receptor), B2C/B2B/B2B2C. Digital, carta (pré-Primeira Guerra), rádio, TV, internet 2000-2010, WhatsApp 2012-2015, Instagram 2017-19, TikTok 21-23: canal muda, cérebro não.
+- Erro do físico: culpar canal ("não sei vender pela internet", contrata/demite, tráfego caro não converte) em vez de entender cérebro: como pensa, por que compra, necessidade real, consciência que precisa daquilo.
+- Virada registrada pelo próprio MP: paradigma mudando com IA. IA já decide compra na indústria (sensor/ERP/estoque → pedido ao fornecedor) e vai decidir no pessoal (geladeira com sensor de leite + autorização Amazon → pedido chega). Humano escolhe macro e autoriza; micro passa pra máquina. Nos próximos ~5 anos [relato] convencer pode ser humano→IA ou IA→IA.
+- Delegação já é isso sem IA: MP não sabe carne/arroz/marca de limpeza de casa; funcionário David compra porque supermercado não dá prazer nem retorno, tempo mal utilizado. Quem compra por ela/ele já é outro cérebro — ou máquina.
+- Regra anti-medo: não transformar mudança em teoria da conspiração ("internet ou morre" há 20 anos). Sair com 1-3 coisas práticas pra executar amanhã > sair encantado com inteligência.
+- Comunicação tem limite humano: Moisés/Jetro, dividir em grupos de 50/100; CEO com >7 reportes diretos = vias de comunicação inviáveis, fórmula falada n(n−1)/2 [divergência: falado "supera 35" em 7; fórmula dá 21 em 7, 28 em 8, 36 em 9]. Organograma também quebra com IA/clone: Luiz já roda clone com essência/princípios pros funcionários do agro.
+
+## 2. Níveis de consciência (Schwartz, como falado) — pitch só no 3-4
+1. Totalmente inconsciente: não sabe do problema nem da solução.
+2. Consciente do problema: sabe da dor (dor no peito sem saber que é coração entupido).
+3. Consciente da solução: sabe que existe saída (alimentar melhor, mudar estilo de vida).
+4. Consciente do produto: produto é a solução comprável (personal + alimentação + hormonal).
+5. Totalmente consciente: quando compra [rótulo como falado; não fundir em silêncio com o "most aware" clássico nem com o nível 6 do Poder da Pergunta — são escalas diferentes, ver §9].
+- Oferta boa + público errado não vende: picanha R$100/kg por R$9,90 pra vegetariano.
+- Oferta boa + nível errado também não: pitch no 1-2 converte muito pouco; pitch no 3-4 converte muito mais.
+- Lives de consciência (5-7 dias) existiam pra subir 1→3/4 antes do pitch: gestão emocional/casamento, financeiro/gastar mais que ganha, até "eu quero".
+- Diagnóstico antes de mudar oferta: perguntas + pesquisa + conversa definem nível; script por nível sobe o nível; só então oferta. Ficar mudando oferta quando o problema é nível é o erro nomeado.
+- **A pergunta revela o nível** (peça central): "como faz 1 milhão" revela quem não tem/não sabe o que é 1 milhão; "tem modelo de LOI" revela quem sabe carta de intenção e nomenclatura de M&A. Cada fala/comentário revela consciência. Não decorar 5 perguntinhas: 150-200 pessoas, cada uma diferente; copia-e-cola atende 20%.
+
+## 3. Chefe de cozinha vs passo a passo
+- Pedir passo a passo = passivo, operador médio, POP: resposta pronta caindo no colo. Exemplo: médico lotar agenda explicado 1h; arquiteto pergunta como ele lota — só trocar a palavra.
+- Autodidata ≠ aprender sozinho: curiosidade + maiêutica, próprias perguntas, parto de ideias. Veio de baixo, sem sobrenome: ficar puto com a realidade e se perguntar.
+- Dispensa mental = ingredientes/ativos: conhecimento, network, quem contratar/recrutar, consultorias, influenciadores, patrimônio, dinheiro, frota, galpão. Na Rússia sem ler rótulo: experimentar cada ingrediente (sal, polvilho, azeite).
+- Clientes: olhar a cara (asiático/peixe, massa) ou perguntar — perguntar é a pesquisa de nível de consciência: o que querem comer, do que gostam, tem mais ingrediente?
+- Clima = mercado: calor pede fresco (ceviche/peixe), frio pede quente (fondue/pasta). Mercado = concorrentes, juros, oferta dos concorrentes. Prato/oferta adaptado ao clima destaca; prato certo no clima errado não vende.
+- Desafio define prato: trazer 3.000 vendedores ≠ vender 100M de infoproduto ≠ logística barata.
+- Playbook tem teto: 0→100M tem playbook; 100M→1B não tem receitinha. Iniciante 0→30/40/50M: framework e executar bem, sem inventar roda. Alto nível: capacidade de execução sobre princípios. [Números relato MP.]
+- Empresa é bolo multifatorial: ovo, farinha, azeite, leite — ingrediente só não faz bolo. Pergunta com muitas variáveis não tem resposta única.
+- Solução válida é a executável por quem executa: MP faria X com ingredientes/capacidade dele; passar pra quem não tangibiliza invalida a solução pra aquela pessoa. Vários pratos servem a mesma fome; melhor não é absoluto, é por capacidade de execução.
+- Ficar inteligente = encher a dispensa (mastermind, repertório lateral). Repertório responde antes da emoção: TB, notícia de destruição → 1 Coríntios reconciliação já lido. Quem não sabe nada digita fórmula pronta ("4 maneiras de vencer na vida") que no contexto não funciona.
+- Mentor é por fase: padaria/papel de pão salvou TB pós-quebra de agência; hoje não serve. Contexto define com quem andar e de quem pedir conselho.
+
+## 4. Contexto é rei; mapa ≠ território; visão progressiva
+- Sutiã ≠ construtor; mesmo princípio, prato diferente por nicho/nível/objeções/maturidade.
+- Mapa de mundo ≠ território (Google Maps sem buracos/placas/árvores). Opinião de conselheiro é mapa dele: CFO funding (dinheiro) vs founder (aprendizado de 6 meses; dinheiro que rouba energia/aprendizado custa caro). Multidão de conselheiros = sobrepor plantas hidráulica/elétrica/civil até aproximar do território.
+- Decisão com pouco contexto/mapa único = enviesada. Reversível: reverte, não pensar tanto. Irreversível/cara: prudência.
+- "Deu errado" pode ter dado certo: TB professores via stories (1.300 inscrições, limpa 321, fã sem currículo/caráter) mostrou o canal errado e gerou a pergunta certa (quem me representa? aquário = igreja; pastor auxiliar fenômeno, 2 meses de visão, mano a mano > 7M de seguidores). Briefar-se como "deu errado" brifa errado.
+- Visão progressiva: farol SP→Rio ilumina 200m; anda 200m, vê mais 200m. Boas ideias/canais não vêm de primeira; andar os primeiros 200m. Escala depois do acerto: 20-30 igrejas, briefing, 20 auxiliares × 10 cultos/dia = 100/dia, 3.000/mês, ~200 bons, só selecionados chegam.
+- Canal certo é contextual: Love Seguros não usou imagem do Marçal pra vender 10-20k seguros a superfãs (acaba, CAC > lucro, fruta baixa); usou pra recrutar vendedores (modelo Flávio Augusto pandemia: live, 2-3k vendedores de curso de inglês no WhatsApp). 1.000 vendedores × 1 venda/semana = 4.000/mês, 48.000/ano. Atraiu digital, vendeu porta a porta/WhatsApp; hoje digital > executivo. Ficou 2h calado analisando antes de opinar: ingrediente da dispensa que os outros não tinham.
+
+## 5. Inevitáveis e confiança (quem cozinha)
+- Conta bancária da confiança: resultado acumulado → confiança. Vergonha de palco → fono + palestras pelo Brasil. Não nadava (afogou criança) → Ironman 3,8km. Quebrado → dinheiro. Energia/apetite vem de fábrica/DNA [crença MP] + fisiologia (alimentação, sono); canalizar sem arrogância.
+- Inevitável (investidor Vale do Silício): não é se, é quando (2/5/10/20 anos); investidor só antecipa com dinheiro/network.
+- Habilidades: proatividade (água/café antes de pedir; pegar demanda dos outros), humildade intelectual (perguntar botão/livro; vergonha de perguntar = orgulho; assumir não saber), curiosidade lateralizada (estudou Flávio Augusto, usou 2-3 anos depois; inovação = trem de outra indústria; têxtil só com têxtil empobrece), autodidata (pesquisar Google/Claude/GPT/livro), resiliência (15 nãos/conversão, 30 nãos/2 vendas; humilhação não para), correr risco, indesistível sem insistir no erro (tenta outro lugar; TB vira amigo de quem vai vencer).
+
+## 6. Medir nível com o próprio dado (médico) — método executável
+1. Exportar conversas WhatsApp em TXT (500/1.000) + gravar próximas 50 ligações do comercial e transcrever.
+2. IA como copywriter sênior de pesquisa de mercado: contexto (quem atende, closer, ticket médio) + corpus → categorizar níveis Schwartz + ranking estatístico de chegada (exemplo falado: 200 conversas, 120 nível 2, 30 nível 3).
+3. Com contexto: criar 5 perguntas que identificam nível + simular respostas por nível. Parametrizar atendimento.
+4. Segundo prompt CRO/head de marketing: funil atual descrito → sugestões de otimização, mas "faça quantas perguntas necessárias antes de responder" — IA pergunta, humano instrui, só então instrução.
+5. IA já substitui comercial em casos dele: vende seguro e imóvel com IA [relato]. Clone do Luiz idem (§1).
+
+## 7. Oferta: comunidade, Grand Slam, marginal decrescente
+- Comunidade agrega valor e retém (family office: viagens, filhos, colônia de férias; taxa commodity vira LTV; Juliano não muda pela comunidade), mas execução muda tudo e um diferencial só pode não bastar.
+- Fonte nomeada: Alex Hormozi, *100M Offers*, Grand Slam. Empilhar diferenciais de custo marginal decrescente: ebook/curso online custa igual pra 1 ou 1 milhão de alunos; brinde gera valor sem custo proporcional.
+- Pergunta abrangente não tem resposta pronta: 2 semanas pesquisando/modelando, 1-3 hipóteses, amostra, testar aderência, depois dose cavalar. Só teste diz se comunidade faz preferir o seu produto. (Rio Verde: 2.700 lotes, 1.300 lançados, ~9.000 concorrentes, 250 mil habitantes, renda per capita 70 mil, 5 mil chegando/ano, VGV 500M absorvido [relato; "falta 100" não fecha com 2.700/1.300].)
+
+## 8. Posicionamento: para quem → troféus → conquistar/documentar → onde o público está
+- Desce de nível declarado: posicionamento é framework de iniciante; estratégia contextual é nível alto. Não confundir os dois registros.
+- Storytelling da exposição > posse do objeto. Troféus: financeiro (carro, avião, casa, Ferrari vendida), profissional (podcast, revista, jornal, livro Veja, evento lotado, indústria cheia), pessoal (família, saúde, shape, maratona/Ironman, visitar a mãe). Financeiro é ponta do iceberg; 1/3 se forem três.
+- Para quem define troféu: empresário (faturamento, funcionários, sede, liberdade geográfica, saúde com dieta), cristão/muro, jovem Gen Z/bebida, massa/voto. Estratégia agrada o público, não o dono; conforto pessoal filtra o que faz.
+- Conquistar antes de documentar: medalha do Ironman de Cozumel no peito do Cristian não dá mérito, vira chacota; treinar todo dia postando Garmin/alimentação/evolução e expor a prova compra a palavra.
+- Ser bom, parecer bom, mostrar que é bom: mais conhecido vence melhor (McDonald's não é melhor sanduíche). Não gosta de expor: expõe profissional/financeiro.
+- Onde expor ≠ Instagram por padrão: onde o para quem está. Mulheres 65+ Facebook, 15-18 material escolar TikTok, C-level LinkedIn. Pergunta certa conduz à resposta.
+- Superficial é ótica: nível 5 pro cliente nível 2 é salto 2→5 maravilhoso; pro nível 8 é superficial; cliente nem acredita em 2→8 (visão progressiva, canhão em passarinho). Quem revela: frutos, tempo de mercado, reclamação, NPS. TB: básico financeiro que o salvou há 12 anos hoje parece superficial; mentor por fase.
+
+## 9. Lançamento: lista → evento → produto; perspectiva e etapas
+- Pergunta abrangente → resposta abrangente; especificidade volta especificidade.
+- Lista (contato direto, WhatsApp ou presencial) → evento (hora de começar/acabar, atenção presa; casa/Zoom dispersa com criança/cachorro) → produto no final, com atenção pra argumentar.
+- Narrativa deles: melhor investimento é você, segundo é terra; 3.000 no auditório por imagem forte. Justificativa = Grand Slam no-brainer: sai mais caro não comprar; dinheiro parado em poupança, diversificar. Atrair lista pra quem o motivo faz sentido.
+- Perspectiva sem mentir: 100 pessoas em auditório de 80 = bombou (20 em pé); em auditório de 2.000 = fracasso. "Vendeu em 48h" pode ser 2 lotes. Melhor ângulo narrativo, sem mentir.
+- Etapas criam demanda reprimida/FOMO: 600 lotes em 200/200/200, primeira esgota em 2 semanas, barulho, segunda depois. 200 vendidos > 300 com 100 sobrando (gato pingado = imagem negativa). Não sobrepor método que já funciona: complementar/potencializar.
+
+## 10. Conexão com o sistema Walter (ranking epistemológico)
+Arquivo: `01-Sistemas/RANKING-EPISTEMOLOGICO-PRINCIPIOS.md`. Esta skill não substitui camada nenhuma; ela é o modo de cozinhar entre camadas.
+- Camada 0 (como puxar): mapa ≠ território = resumo/conversa não é fonte; sobrepor mapas = gatilho → arquivo → trecho → eval com mais de uma fonte primária. Letra quando perguntou letra, número quando perguntou número = responder no registro pedido, sem enrolar.
+- Camada 1 (matéria-prima) + **atrito TOP 1**: a pergunta "passo a passo" é o atrito que revela nível; erro/decisão vividos (stories 1.300→321, funding recusado, imagem não usada pra vender seguro) são coluna 1 dough. Sem atrito, prato vira receita copiada. Dispensa = Cofre/banco de insights + pesquisa verbatim; clima = temperatura/sede lidas em comentários/respostas/dados de mercado; fala de Walter entra como dado de pesquisa dele e rankeia junto.
+- Camada 2 (consciência): Schwartz 1-5 daqui decide pitch (3-4) e script de subida; Poder da Pergunta 1-6 decide pergunta-escudo/verdadeira e nível 6 rotina/personalidade/franqueza. **Não fundir as escalas**: Schwartz mede consciência de problema/solução/produto; nível 6 mede percepção de técnica/máscara. Usar as duas, nomeando qual.
+- Camada 3 (crença): pergunta revela nível = comentário revela microcrença instalada; script por nível = micro primária por consciência, pular com critério.
+- Camada 5 (prova/valor): conquistar/documentar = demonstrar > argumentar + teste/primeira vitória; troféu documentado é prova com nome; comentário é resultado (emoção/intenção instaladas), não captura.
+- Camada 6 (oferta): Grand Slam Hormozi já é a skill `oferta-100m`; aqui entra o porquê contextual: empilhar marginal decrescente, comunidade como diferencial testável, no-brainer por motivo do para quem, hipótese → amostra → escala.
+- Camada 7 (formato): lista→evento→produto é veículo; onde expor = formato nativo onde o para quem está (Betina), não rede da moda.
+- Camada 8 (pós-compra): comunidade/LTV, upsell como próximo prato da mesma dispensa; loop volta atrito novo pro Cofre.
+- Método do médico (§6) é o aquecimento por ontologia aplicado: corpus próprio (conversas/comentários) → categorizar por nível → ranking estatístico → 5 perguntas diagnósticas com respostas simuladas → só então estratégia, com IA perguntando antes de responder.
+
+## 11. Aplicação limpeza inglês (infoproduto US$19) — cozinhar com o dado que já existe
+Perguntas fixas por vídeo/comentário (Walter): qual nível de consciência aqui? que pensamento se repete? evoca ação? comentário mostra sede ou só dor? nível de quem comenta?
+Leitura já feita no YouTube logado (2026-12-15), temperatura ≠ views:
+- Bertha, piso pegajoso/opaco após mop: nível 4-5, sede altíssima dose/superfície (LVP, vinil, terrazzo, madeira, cerâmica; óleo de cozinha; só água basta?); concorrente já vende método escrito no comentário fixado. Prato mais perto do pitch 3-4: dose certa por superfície.
+- That Awkward Mom, tentou todas as rotinas: nível 4, fadiga de método; pede sistema com estrutura mas não rígido + reset day. Sede de sistema que sustenta vida real.
+- Kellsie, sem dias de limpeza de 4 horas: nível 2-4, massa; all-or-nothing, timer 15min vs zonas vs cômodo/dia. Topo/meio: subir nível antes de ofertar.
+- Edge Cleaning, vidro do box: executou e elogiou; medida/diluição, agitar, rotular frasco, enxaguar antes. Módulo receita segura dentro do produto.
+- RotoClean, produtos que arruínam hardwood, 25,5mi views: nível 1-3, medo/dor, sede latente por lista segura. Hook/ângulo, não fechamento.
+- Clutterbug, casa sempre bagunçada: dor/identidade (vergonha, ADHD, tomorrow-me), ação emocional, compra direta fraca salvo posicionamento overwhelm/reset gentil.
+Regra de cozinha aqui: não servir pitch pra nível 1-2 do medo viral; servir pergunta/teste que sobe nível, e oferta que responde a pergunta nível 5 (minha superfície, minha dose, meu reset) sem assustar o nível 2. Atrito TOP 1 dela: limpo e continua errado/pegajoso; método não sustenta minha vida; perco 4 horas e deixo pra tomorrow-me.
+
+## 12. Execução (eval antes de entregar)
+1. Para quem? (público, não dono) Qual nível Schwartz revelado pela pergunta/comentário dela — citar fala verbatim com fonte.
+2. Clima: temperatura/sede por repetição independente (HOT/SUPER/ULTRA), cético separado; comentário-palavra lido como resultado de crença instalada, não só captura.
+3. Dispensa: ativos reais disponíveis agora (pesquisa, skills, prova, canal, caixa zero/baixo, capacidade de execução de Walter) — ingrediente que não tem não entra no prato.
+4. Atrito TOP 1 nomeado: erro/decisão/atrito vivido ou dela; sem ele, refazer.
+5. Prato: uma estratégia executável por quem executa, hipótese testável em amostra antes de escala; reversível primeiro, 200m de cada vez.
+6. Pitch só se nível 3-4; se 1-2, peça sobe nível (pergunta, teste, demonstração) e não finge fechamento.
+7. Dentro/fora: técnica, escala e fonte ficam dentro; fora só cena/pergunta/escolha/teste/oferta.
+Contrato: É diagnóstico de contexto/nível + montagem de prato executável. NÃO É receita pronta, playbook copia-e-cola, nem promessa de número de relato alheio. NÃO SONHAR ingrediente, nível, sede ou troféu sem dado; falta = [FALTA]. NÃO TIRAR atrito, nível, clima, dispensa ou capacidade de execução porque a peça ficou curta.
