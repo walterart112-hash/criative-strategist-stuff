@@ -24,3 +24,6 @@ Cópia integral de cada SKILL.md, sem resumo. Fonte viva: ~/workspace/custom-ski
 - [[skills/web-app-seguro-vercel]] — `04-Copy/skills/web-app-seguro-vercel.md` — origem `~/workspace/custom-skills/web-app-seguro-vercel/SKILL.md`
 - [[skills/keyword-ads-scaling]] — `04-Copy/skills/keyword-ads-scaling.md` + `04-Copy/skills/keyword-ads-scaling/referencias/exemplo-limpeza-50.md` — origem `~/workspace/custom-skills/keyword-ads-scaling/SKILL.md`
 - [[skills/ad-psychology-4-sales]] — `04-Copy/skills/ad-psychology-4-sales.md` + `04-Copy/skills/ad-psychology-4-sales/SKILL.md` — origem `~/workspace/custom-skills/ad-psychology-4-sales/SKILL.md`
+
+## 2026-12-17
+- ganchos-visuais-criativos (North Scale), upsell-quiz-franklim, social-growth-vince, almanaque-naval, fechamento-invertido, chefe-cozinha-contexto-consciencia — ver 01-Sistemas/ATUALIZACAO-2026-12-17-NORTH-SCALE-FUNIL-SIMPLES.md

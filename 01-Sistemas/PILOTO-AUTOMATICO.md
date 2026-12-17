@@ -14,6 +14,22 @@ CHECKPOINTS: promessa / preço / gasto — aprovar antes de seguir
 
 Sem destino+limites, não liga o piloto. Campo faltando = `[FALTA]`, perguntar uma vez, não sonhar.
 
+### Intenção de comando (backend, toda janela/rotina nasce assim)
+
+Primeiros princípios = fundamento: É / Não É / Não sonhar / Não tirar + fonte primária pelo gatilho.
+Intenção de comando = o que tem de ser verdade no fim mesmo se o plano quebrar. Não manda o como.
+
+```text
+Propósito: por que existe, em 1 frase
+Tarefas-chave: 2-3 coisas que têm de acontecer; resto negociável
+Estado final: foto conferível do pronto
+Limites: É / Não é / Não sonhar / Não tirar + teto
+Parar só em: promessa / preço / gasto
+Como: livre, dentro dos limites
+```
+
+Se fonte, plano ou rota cair, troca o caminho — intenção não muda. Tarefa pode morrer; intenção continua mandando.
+
 ## 2. Quem troca as marchas
 
 - **Beto (Integrador)** — decide próximo passo, confere coerência com sistema/marca, fecha ciclo. Não substitui Walter nos 3 pedágios.

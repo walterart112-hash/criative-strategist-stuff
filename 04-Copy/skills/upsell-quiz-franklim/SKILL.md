@@ -1,0 +1,1 @@
+Upsell Franklim Gui: página obrigado quiz modelando concorrente, produto enviado verifique email antes oferta, identidade visual principal, expert autoridade/podcast, quiz clicar opção avança sem confirmar, print área membros, inserir lugares funil, nome descrição plataforma, capa 1920x1080.
