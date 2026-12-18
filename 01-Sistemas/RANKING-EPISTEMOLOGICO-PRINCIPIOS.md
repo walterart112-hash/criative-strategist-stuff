@@ -20,6 +20,7 @@ Nosso cruzamento (registrado 15/12): rotina gera atrito, personalidade = opiniã
 | 0.2 | É / NÃO É / NÃO SONHAR / NÃO TIRAR; pular com critério ≠ apagar do mapa | `01-Sistemas/SISTEMA-INTERLIGADO.md` §7; ontologias `01-Sistemas/ontologia/` | 0.1 | todos |
 | 0.3 | Não inventar: verbatim com fonte, fato/referência/hipótese separados, [FALTA] onde falta | `SISTEMA-INTERLIGADO.md` §2,§4 | 0.1 | pesquisa, prova, oferta |
 | 0.4 | Dentro/fora: técnica, nome e fonte ficam dentro; fora só cena/pergunta/escolha/teste/oferta | `MAPA-GATILHOS` regra 3; correção Walter 13/12 | 0.2 | VSL, advertorial, conteúdo |
+| 0.5 | Trava de uso imediato: informação só entra amarrada a uso imediato e consistente, o mais rápido possível; prioridade é usar framework de conteúdo existente pra gerar peça pronta pra publicar e melhorar já no ar; acúmulo sem uso é rejeitado/perde prioridade | decisão Walter 2026-12-18; `01-Sistemas/PILOTO-AUTOMATICO.md` §11 | 0.1 | toda pesquisa, extração e fila de trabalho |
 
 ### Camada 1 — Matéria-prima (o que existe antes da peça)
 | # | Princípio | Fonte | Depende de | Alimenta |
@@ -113,6 +114,9 @@ Nosso cruzamento (registrado 15/12): rotina gera atrito, personalidade = opiniã
 
 ## Filtro de alocação da hora (camada 0, decisão Walter 2026-12-17)
 Antes de puxar qualquer camada, classificar quem faz pelo **filtro único de R$ 25.300/hora** para o julgamento do Walter (retorno criado/destravado em ativo dele, não consultoria). Todas as decisões usam só essa perspectiva de valor para a hora dele. Walter só entra em decisão de mercado/produto/promessa/preço/mecanismo/ângulo/gasto; o que não exige o julgamento dele, Neto executa ou automatiza; sem caminho plausível para sustentar o filtro e sem função de sustentação, elimina. Valor nasce de responsabilidade + concentração + propriedade + alavancagem (mídia/código/IA), sem risco de ruína. Detalhe e exemplos de retorno: `01-Sistemas/PILOTO-AUTOMATICO.md` §10.
+
+## Trava de uso imediato (camada 0, decisão Walter 2026-12-18)
+Informação só é puxada amarrada a **uso imediato e consistente, o mais rápido possível**: antes de pesquisar, extrair ou acumular, nomear onde entra agora, em qual peça/decisão, e qual é o próximo uso concreto. **Prioridade máxima é usar os frameworks de conteúdo que já existem** para gerar tudo rápido — peça pronta para publicar (publish-ready) — e melhorar já no ar com dado real, em vez de esperar a dispensa ficar perfeita. **Acúmulo sem uso é rejeitado / perde prioridade**: pesquisa, extração, swipe ou nota sem uso imediato nomeado sai da frente da fila e só volta com uso concreto amarrado. A trava acelera gerar e deixar pronto; **não fura os pedágios** — postar/publicar continua exigindo aprovação, e promessa/preço/gasto continuam decisão do Walter (`PILOTO-AUTOMATICO.md` §4 e §11). Pronto para publicar ≠ publicado; melhorar já no ar vale para o que já foi aprovado e está no ar. Pelo filtro único de R$ 25.300/hora acima, acumular sem usar é hora barata; destravar peça pronta e melhoria com dado é o que pode sustentar o filtro.
 
 ## Lacunas registradas (não inventar)
 - Microcrenças: nota tem 12, skill tem 6 — reler iCloud e transcrever integral.

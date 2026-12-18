@@ -113,3 +113,11 @@ Comando não se repete. Integra no sistema e demonstra funcionando, com resultad
   - **Neto executa/automatiza:** pesquisa, extração, montagem, rotina e registro — tudo que não exige o julgamento do Walter.
   - **Elimina:** tarefa sem caminho plausível para sustentar o filtro de R$ 25.300/hora e sem função de sustentação do sistema.
 - Preparação infinita protegendo imagem = hora barata. Publicar imperfeito, ouvir não, ajustar com dado = risco certo.
+
+## 11. Trava de uso imediato (decisão Walter, 2026-12-18)
+
+- **Informação só entra amarrada a uso imediato e consistente, o mais rápido possível.** Pegar informação é permitido; guardar sem usar, não. Antes de pesquisar, extrair ou acumular, nomear: onde isso entra agora, em qual peça/decisão, e qual é o próximo uso concreto.
+- **Prioridade máxima: usar os frameworks de conteúdo que já existem** para gerar tudo rápido — peça pronta para publicar (publish-ready), depois melhorar já no ar com dado real. Framework parado na dispensa não vale mais que framework rodando numa peça.
+- **Acúmulo sem uso é rejeitado / perde prioridade.** Pesquisa, extração, swipe ou nota sem uso imediato nomeado sai da frente da fila; só volta quando tiver uso concreto amarrado. Não confundir dispensa cheia com sistema andando: sistema andando = peça gerada, pronta, melhorando no ar.
+- **A trava não fura os pedágios.** Uso imediato acelera gerar e deixar pronto; não autoriza publicar/postar sem aprovação, nem decidir promessa, preço ou gasto sem Walter (§4). Pronto para publicar ≠ publicado. Melhoria já no ar vale para o que já foi aprovado e está no ar.
+- **Leitura junto do §10:** pelo filtro único de R$ 25.300/hora, hora gasta acumulando informação sem uso imediato é hora barata; hora que destrava peça pronta e melhoria com dado é a que pode sustentar o filtro.
