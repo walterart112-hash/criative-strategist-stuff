@@ -1,5 +1,5 @@
 # Extração integral — 5 Leis, AIDA, BP, Spy, Matriz de Hooks e Tendências
-Fonte: material colado por Walter em 2026-12-18. Título/alegação da fonte: “9 a cada 10 Copywriters Que Assistem Essa Aula Acertam 87% Mais Ads” [alegação da fonte, não verificada]. Autor não nomeado no trecho [FALTA]. Saúde: alegações preservadas como estratégia nomeada da fonte, não como fato verificado.
+Fonte: material colado por Walter em 2026-12-18. Fonte Google Doc enviada por Walter em 2026-12-18: https://docs.google.com/document/d/1t6uN_l-yKADLaVrXCIyjN_vvWlEm7Ip6OTLZmWC3epo/edit?usp=sharing . Conferência de divergência contra material colado: [FALTA] leitura do Doc retornou 403 nesta tentativa; não afirmar igualdade até leitura integral. Título/alegação da fonte: “9 a cada 10 Copywriters Que Assistem Essa Aula Acertam 87% Mais Ads” [alegação da fonte, não verificada]. Autor não nomeado no trecho [FALTA]. Saúde: alegações preservadas como estratégia nomeada da fonte, não como fato verificado.
 
 ## 5 Leis que regem um bom anúncio
 Checklist mental de revisão: se falta uma lei, perguntar o que falta ou retirar.
