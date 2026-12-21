@@ -106,3 +106,29 @@ Comando não se repete. Integra no sistema e demonstra funcionando, com resultad
 
 ## Constituição primeiros princípios v2 (aprovada Walter 2026-12-21 05:40 -03)
 8 princípios em `PRIMEIROS-PRINCIPIOS-CONSTITUICAO.md` / skill `primeiros-principios-constituicao`. Gate: elo da cadeia + entrada anterior + métrica + corte antes de produzir; framework sem métrica+corte = biblioteca; nenhuma peça sem distribuição+denominador. Governança e pedágios intactos.
+## 10. Filtro oficial da hora do Walter — R$ 25.300 (decisão Walter, 2026-12-17)
+
+- **Filtro único de todas as decisões:** hora do Walter valendo **R$ 25.300**. Não é preço de consultoria cobrado hoje; é o retorno que 1 hora de julgamento dele precisa criar ou destravar num ativo dele. Nenhuma decisão usa outra perspectiva de valor para a hora dele.
+- **Como o valor aparece:** responsabilidade (accountability: nome, promessa, produto e placar dele), concentração (um mercado/audiência/oferta até prova repetível), propriedade (produto, audiência, lista, dados, marca, participação nas vendas — taxa fixa põe teto), alavancagem (mídia, código, IA e distribuição replicam o julgamento sem mais horas). Risco é de responsabilidade/concentração/propriedade, **sem risco de ruína**: nada de dívida ou aposta que quebre a família; capital entra depois da prova, reinvestindo lucro.
+- **Exemplos de caminho de retorno de 1 hora:** produto US$ 19 deixando ~R$ 80 líquidos/venda → ~317 vendas atribuíveis à decisão; oferta de ticket maior → vendas suficientes para somar R$ 25.300 líquidos; participação de 10% → destravar R$ 253 mil em vendas.
+- **Classificação de toda tarefa pelo filtro de R$ 25.300/hora:**
+  - **Walter decide:** mercado, produto, promessa, preço, mecanismo, ângulo, gasto — os pedágios e o julgamento que só ele tem, sempre julgados pelo retorno em ativo que a decisão pode criar ou destravar.
+  - **Neto executa/automatiza:** pesquisa, extração, montagem, rotina e registro — tudo que não exige o julgamento do Walter.
+  - **Elimina:** tarefa sem caminho plausível para sustentar o filtro de R$ 25.300/hora e sem função de sustentação do sistema.
+- Preparação infinita protegendo imagem = hora barata. Publicar imperfeito, ouvir não, ajustar com dado = risco certo.
+
+## 11. Trava de uso imediato (decisão Walter, 2026-12-18)
+
+- **Informação só entra amarrada a uso imediato e consistente, o mais rápido possível.** Pegar informação é permitido; guardar sem usar, não. Antes de pesquisar, extrair ou acumular, nomear: onde isso entra agora, em qual peça/decisão, e qual é o próximo uso concreto.
+- **Prioridade máxima: usar os frameworks de conteúdo que já existem** para gerar tudo rápido — peça pronta para publicar (publish-ready), depois melhorar já no ar com dado real. Framework parado na dispensa não vale mais que framework rodando numa peça.
+- **Acúmulo sem uso é rejeitado / perde prioridade.** Pesquisa, extração, swipe ou nota sem uso imediato nomeado sai da frente da fila; só volta quando tiver uso concreto amarrado. Não confundir dispensa cheia com sistema andando: sistema andando = peça gerada, pronta, melhorando no ar.
+- **A trava não fura os pedágios.** Uso imediato acelera gerar e deixar pronto; não autoriza publicar/postar sem aprovação, nem decidir promessa, preço ou gasto sem Walter (§4). Pronto para publicar ≠ publicado. Melhoria já no ar vale para o que já foi aprovado e está no ar.
+- **Leitura junto do §10:** pelo filtro único de R$ 25.300/hora, hora gasta acumulando informação sem uso imediato é hora barata; hora que destrava peça pronta e melhoria com dado é a que pode sustentar o filtro.
+
+## 12. Crítica: útil × status — sem ruminação (insight Walter, 2026-12-18; Naval)
+
+- **Fonte:** *O Almanaque de Naval Ravikant*, p. 31: status é lugar na hierarquia social; quem disputa status conquista status atacando quem cria riqueza. Walter, 2026-12-18: perceber o jogo de soma zero tira o valor da ruminação mental que a crítica pode causar.
+- **Classificar antes de reagir:** crítica **útil** aponta fato verificável, erro concreto ou melhoria na coisa — mesmo dura, mesmo pública. Crítica de **status/plateia** precisa principalmente rebaixar alguém diante do grupo para subir posição relativa, sinalizar lucidez/moralidade e colher aprovação; não cria ativo.
+- **Status não recebe ruminação nem tempo.** Não defender imagem, não montar réplica mental, não revisitar. Pelo filtro R$ 25.300/hora (§10) e trava de uso imediato (§11), ruminação sobre status é hora barata sem ativo, sem alavanca e sem uso.
+- **Extrair só a correção factual, se houver:** separar qualquer fato verificável embutido, corrigir o que for verdade com uso imediato nomeado e descartar o resto. Sem fato novo, nada entra na fila.
+- **Voltar ao ativo/uso:** próxima ação é a peça, decisão ou melhoria já nomeada. A pergunta de fechamento não é “como respondo?”, é “qual correção factual entra onde, agora?” — sem resposta, encerra.

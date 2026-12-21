@@ -26,5 +26,22 @@ Filtro único R$ 25.300/hora + uso imediato: modelo só entra se muda uma decis�
 12. **Recomendação:** opção, por quê, probabilidades/faixas, desconhecidos que mudariam a escolha, próximo passo reversível e data/gatilho de revisão.
 13. **Decision journal:** contexto, frame, variáveis, complicações, alternativas rejeitadas, faixa de resultados, previsão+probabilidades, estado físico/mental, custo de oportunidade, pior caso.
 14. **Revisão:** comparar previsão × resultado sem reescrever memória; separar sorte/habilidade/processo; atualizar base rate e regra/default. Acerto por motivo errado também é erro de processo.
+## Acréscimos lente 5 Leis (2026-12-18)
+- **Lead domino + most important thing:** nomear a decisão que derruba as próximas e a única prioridade antes de gerar opções.
+- **When to decide:** parar de coletar quando custo de esperar supera valor provável da informação; informação só entra se pode mudar escolha.
+- **Owning frame:** testar frame herdado e reenquadrar para expandir opções; declarar anti-avatar/não-uso.
+- **Mapping across time/easy mode:** preferir decisão que cria menos problemas futuros e melhora posição, não heroísmo repetido.
+- **Informação poderosa:** escolher fonte/cartógrafo, filtrar incentivo e fazer pergunta de alto rendimento antes de pesquisar mais.
+- **Alavancar melhor pensamento:** transformar conclusão em default/checklist/regra pré-decidida; anti-consumo passivo, progresso tangível na decisão real.
+- **Commit/execute/assess:** dono, prazo, comunicação, critério de sucesso e próximo gargalo após revisão.
 ## Formato de resposta ao Walter
 Decisão em uma frase → recomendação → opções → probabilidades/desconhecidos → reversibilidade/margem → pré-mortem curto → próximo passo → journal/revisão. Linguagem simples; modelo nomeado só quando ajuda a decidir.
+
+## Nomes X Almanaque — uso imediato (2026-12-18)
+Verificação completa em `references/nomes-x-almanaque-verificacao.md`; X direto nem sempre indexou, espelhos marcados.
+- Naval: específico nasce de consequência; copy/produto hard to vary ou é genérico.
+- Shane: velocidade só onde reversível; ação cria informação; no list maior que yes list; disagree then commit.
+- Tim/Jason: decidir perto da informação que muda escolha; eliminar antes de automatizar.
+- Elad: dobrar concentração só com evidência composta + mercado grande; não copiar risco VC.
+- Scott Adams: framing/sistema de persuasão; conta atual é legado/equipe, não sinal vivo pessoal.
+- Eric: extrair princípio de decisão, empacotar como ativo, reinvestir prova.
