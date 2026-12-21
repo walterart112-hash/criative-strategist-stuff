@@ -58,6 +58,10 @@
 
 - Add nothing the source does not contain without labeling it as your inference and getting the user approval to keep it.
 
+- Label every framework, list or decision you deliver by provenance at delivery time, as stated in a named source document, brought by the user, or your own synthesis applying a model, and never present your synthesis as the named authority decision.
+
+- Credit the user for a source or idea they brought and build on it, instead of re-teaching it back as new information or as your own finding.
+
 - Define what the derived skill is and what it is not, so later runs do not insert material outside its scope or delete material inside it.
 
 ## Reconcile the counts and the compression

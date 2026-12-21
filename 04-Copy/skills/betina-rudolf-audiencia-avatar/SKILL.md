@@ -44,9 +44,9 @@ Servir sua audiência; não se apaixonar pela ideia de produto; alinhar os astro
 06 Simples escala, proativo cresce — básico bem feito, antecipar, princípio fixo e formato novo.
 
 ## Integração com o sistema Walter
-- **Audiência-primeiro ganha autora e corpo**: texto trazido por Walter em 2026-12-14 é desta conversa (Betina, MPC). Atualizar `01-Sistemas/audiencia-primeiro.md` — autor deixa de ser [FALTA].
+- **Audiência-primeiro ganha autora e corpo**: o texto trazido por Walter em 2026-12-14 é desta conversa (Betina, MPC); ela é a autora da formulação audiência-primeiro no sistema.
 - Derick/Schwartz/Collier: canalizar desejo existente; Betina operacionaliza em produto, conteúdo e formato por rede. Hormozi (mercado antes da oferta) e Gary Vaynerchuk (formato/contexto) são linhagem, não fonte dela — ver `audiencia-primeiro-autores.md`.
-- Crenças sociais limpeza/prosperidade: pia era ideia nossa, inventário travado é crença dela — mesmo erro que ela nomeia (apaixonar-se pelo produto). DM dela = comentário verbatim nosso; hipótese → validar em outro canal (stories/pesquisa fria) = HOT independente nosso.
+- Aplicação atual: horta em casa é a concentração principal desde 2026-12-18 e limpeza é Teste B secundário; nos dois, ideia nossa sem crença dela medida é o erro que ela nomeia (apaixonar-se pelo produto). DM dela = comentário verbatim nosso; hipótese → validar em outro canal (stories/pesquisa fria) = HOT independente nosso.
 - Primeira oferta caseira conversa com teste orgânico zero gasto e pedágios: promessa/preço/gasto seguem de Walter; caseiro não autoriza publicar sem aprovação.
 - Simplicidade escala reforça legibilidade da VSL (fonte grande, poucos cliques/escolhas, zero saída negativa no meio) e mini-VSL/advertorial rotina: escada de conhecimento organizada, um degrau por bloco.
 - Proatividade = piloto automático das 13 janelas: antecipar furo (gatilho não ligado, sobreposição na abertura) antes de Walter pedir; "já fiz" com evidência, sem ecoar comando.
@@ -54,3 +54,18 @@ Servir sua audiência; não se apaixonar pela ideia de produto; alinhar os astro
 
 ## Eval antes de entregar (falhou = refaz)
 Dor/desejo verbatim com repetição? O que mudou no produto/conteúdo por causa dela? Astros: mercado × habilidade × dor, lacuna registrada? Formato nasceu nativo da rede (duração/gancho/legenda/CTA) ou é transplante? Avatar de DM/comentário real, hipótese validada em segundo canal? Primeira oferta/teste pequeno antes de profissionalizar? Plantou (relação/autoridade/consciência/desejo) antes de colher? Simples o bastante para escalar (poucos cliques, língua dela, sem jargão)? Princípio separado de tática da casa anterior? Número citado marcado relato/unverified?
+
+## Servir informação + curiosidade + porta aberta (Walter, 2026-12-19)
+Toda peça/entrega: resposta completa útil agora + curiosidade servida pelo critério + uma única porta específica para a próxima informação importante, gerando esperança/desejo pela próxima decisão real. Retenção e loop sinestésico permitidos: desenhar a percepção vê→ouve/lê→sente→imagina. Nunca reter segurança, fonte, limite, contraindicação ou metade da decisão atual para forçar continuação, nem inventar sensação/prova. Se ela parar na peça, precisa ter saído servida.
+
+
+## Constituição primeiros princípios v2 (aprovada Walter 2026-12-21)
+Gate obrigatório: `~/workspace/custom-skills/primeiros-principios-constituicao/SKILL.md` — 8 princípios, cadeia 1→8, framework é operador com entrada/saída/métrica/corte; sem métrica+corte = biblioteca. Storytelling/produto/valor/retenção-usabilidade/posicionamento/heurísticas vivem dentro dos 8.
+
+## Detail Files
+
+- `references/parte-01-origem-empiricus-meme.md` — origem, Empiricus e o meme, na ordem do podcast. Abrir com `muse.read` antes de citar exemplo, número ou ordem dessa parte.
+- `references/parte-02-transicao-servir-audiencia.md` — transição, servir a audiência, primeira oferta e plantar/colher. Abrir com `muse.read` antes de citar exemplo, número ou ordem dessa parte.
+- `references/parte-03-avatar-simplicidade-proatividade.md` — avatar transformado, obsessão por audiência, simplicidade escala, básico bem feito e proatividade. Abrir com `muse.read` antes de citar exemplo, número ou ordem dessa parte.
+- `references/parte-04-desafios-principios-fecho.md` — desafios atuais, princípios imutáveis × táticas, gestão, hábitos, fracasso, futuro e fecho. Abrir com `muse.read` antes de citar exemplo, número ou ordem dessa parte.
+- `AUDITORIA-COBERTURA.md` — mapa bloco a bloco da transcrição para as quatro partes, com números como relato não verificado. Abrir com `muse.read` para conferir cobertura ou achar onde um tema está antes de afirmar que a extração o perdeu.

@@ -5,7 +5,7 @@ description: Monta briefing estratégico de copy completo — ICP, anti-ICP, dor
 
 # Briefing Estratégico de Copy
 
-Fonte: nota ". Briefing Estratégico de Copy" (11/11/26), iCloud de Walter.
+Fonte: nota ". Briefing Estratégico de Copy" (11/11/26, como datada na nota), iCloud de Walter. A nota original não está nesta pasta [FALTA arquivo]; esta skill é a transcrição operacional dela.
 Regra-mãe: exemplos da nota são placeholder de profundidade, não texto pra copiar. Eles mostram o nível de detalhe exigido em cada campo; o conteúdo vem da pesquisa do público real. Nunca inventar depoimento, número ou estudo; verbatim com fonte, inferência rotulada, [FALTA] o que não veio. Conclusão primeiro.
 
 ## Campos obrigatórios (nenhum vazio sem [FALTA])
@@ -71,3 +71,11 @@ Saída: briefing nos 10 campos, conclusão primeiro, cada afirmação marcada fa
 - **NÃO É:** Copy final, persona inventada ou cópia dos exemplos-placeholder da nota.
 - **NÃO SONHAR:** ICP, dor, desejo, mecanismo ou credibilidade sem pesquisa; exemplo da nota como se fosse o público real. Sem autorização de Walter, não acrescentar etapa, promessa, prova, número ou regra nova; faltou dado, marcar `[FALTA]`.
 - **NÃO TIRAR:** Anti-ICP, objeção ou limitação/humildade porque enfraquece o pitch; são fronteira e confiança. Sem autorização de Walter, não remover parte do sistema só porque numa execução pareceu sobrar; mudança só com registro em `~/workspace/agentes/REGISTRO-MUDANCAS.md` (o que mudou, por quê, quem aprovou).
+
+
+## Constituição primeiros princípios v2 (aprovada Walter 2026-12-21)
+Gate obrigatório: `~/workspace/custom-skills/primeiros-principios-constituicao/SKILL.md` — 8 princípios, cadeia 1→8, framework é operador com entrada/saída/métrica/corte; sem métrica+corte = biblioteca. Storytelling/produto/valor/retenção-usabilidade/posicionamento/heurísticas vivem dentro dos 8.
+
+## Detail Files
+
+Nenhum arquivo de detalhe nesta pasta: os 10 campos, a ordem RMBC, a execução e a auditoria estão inteiros acima. A nota original do iCloud não foi copiada para cá [FALTA arquivo] — abrir com `muse.read` apenas este `SKILL.md` ao montar um briefing.

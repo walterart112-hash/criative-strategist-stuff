@@ -1,2 +1,22 @@
-# AGENTS
-Leia primeiro: 01-Sistemas/MIGRACAO-GROK.md (prompt mestre, foco, gates, pendentes). Branch de trabalho: master. Não postar/comprar/gastar sem aprovação de Walter; parar só em promessa, preço e gasto.
+# AGENTS — porta de entrada (Grok / qualquer agente)
+
+**Branch de trabalho: `master`.** A branch padrão do GitHub ainda é `main` (antiga, `0464969`) — se você abriu o repo e viu material velho, troque para `master` antes de ler qualquer coisa. Todo o trabalho vivo está em `master`.
+
+## Leia primeiro, nesta ordem
+1. `01-Sistemas/MIGRACAO-GROK.md` — prompt mestre completo: foco, regras, gates, decisões tomadas, pendentes e onde cada ativo vive. É a fonte de verdade operacional.
+2. `01-Sistemas/PRIMEIROS-PRINCIPIOS-CONSTITUICAO.md` — constituição v2 aprovada por Walter em 2026-12-21.
+3. `01-Sistemas/PILOTO-AUTOMATICO.md` — como executar sem parar (destino/limites uma vez; parar só em promessa, preço e gasto).
+4. `01-Sistemas/MAPA-GATILHOS-EPISTEMOLOGICOS.md` — qual fonte primária abrir para cada gatilho (fonte exata, não resumo).
+5. `04-Copy/SKILLS-INDICE.md` — índice das 55 skills (texto integral em `04-Copy/skills/`).
+6. `01-Sistemas/migracao-grok-21-12/` — pacote da migração: prompt mestre, inventário e limites, manifesto de arquivos, teste comparativo.
+
+## Regras duras (resumo — detalhe no MIGRACAO-GROK.md)
+- pt-BR, linguagem simples. Não repita o comando de Walter de volta: integre e demonstre funcionando.
+- Pare só em **promessa, preço e gasto**. Nada postar, comprar ou gastar sem aprovação dele. Aprovações de postagem são por card, uma por publicação — nunca presumir aprovação.
+- Foco: horta em casa, South Florida zonas 10–11, dezembro tomate/pimenta primeiro. Limpeza só Teste B secundário. Appyon descartado, não reviver.
+- Filtro único: R$ 25.300/hora. Uso imediato: acumular sem uso nomeado perde prioridade.
+- Copy na ordem Atenção → Confiança → Venda, sem avançar sem sinal de saída. Gate pré-copy de storytelling obrigatório antes de qualquer formato.
+- Evidência: verbatim rastreável, contagem exata, denominador, inferência rotulada, `[FALTA]` onde falta prova. Inventar forma apoiada sim; evidência/testemunho/número inventado nunca.
+- Decisões: resumir simples, uma por vez, Walter decide. Não concordar por agradar.
+- Este repo é **público**: nenhum segredo, credencial, token ou dado pessoal sensível entra aqui, nunca.
+- O que NÃO está neste repo (artefatos vivos/Banco, crons, conectores sociais, memória viva, iCloud integral) está mapeado no MIGRACAO-GROK.md — não finja que migrou.

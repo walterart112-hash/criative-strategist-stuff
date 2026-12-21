@@ -13,6 +13,28 @@ inversão, escudo, identidade, autoridade calma, ritmo, future pacing), superfí
 trocada e guardrails nossos (fonte literal, inferência rotulada, pequena vitória,
 cético mantido, preço/promessa = pedágio).
 
+Escopo do lugar único: vale para peça/série (enquadramento repetido). Para pessoa/onboarding/follow-up, vale a correção Walter de 20/12/2026 no fim desta skill: a âncora é a rotina inteira dela, não um lugar só.
+
+## É / NÃO É / NÃO SONHAR / NÃO TIRAR
+- **É:** estrutura de ancoragem por necessidade: lugar-assinatura + objeto-estado +
+  mapa verbatim → sentido, nome, microcrença, inversão, reason why, teste,
+  future pacing, pergunta viva.
+- **NÃO É:** persona Doug, terapia, diagnóstico PNL, promessa de prosperidade,
+  nem prova de que âncora sensorial causa compra (efeito a medir no teste orgânico).
+- **NÃO SONHAR:** necessidade sem verbatim, sentido sem cena real, autoridade sem
+  fonte, prazo/urgência sem fato, preço/garantia (pedágio Walter).
+- **NÃO TIRAR:** cético, limite honesto, teste-vitória e separação crença×efeito
+  porque "quebram o clima". Quebrar o clima é o que separa estrutura de transe.
+
+Fontes internas: `01-Sistemas/doug-raw-desmonte-sinestesia.md`,
+`04-Copy/skills/sinestesia-universo.md`, `01-Sistemas/nomes-nomes-nomes.md`,
+`02-Ofertas/PACOTE-AUTOPILOTO-PROSPERIDADE.md` (superestrutura + valor),
+`05-Pesquisa/PROSPERIDADE-CASA-LIMPA-AUDITADO.md`, Poder da Pergunta §1–§6,
+Marcas 04–05/09/33–35, velocity-spike, advertorial-moderno-inversao.
+
+## Constituição primeiros princípios v2 (aprovada Walter 2026-12-21)
+Gate obrigatório: `~/workspace/custom-skills/primeiros-principios-constituicao/SKILL.md` — 8 princípios, cadeia 1→8, framework é operador com entrada/saída/métrica/corte; sem métrica+corte = biblioteca. Storytelling/produto/valor/retenção-usabilidade/posicionamento/heurísticas vivem dentro dos 8.
+
 ## O que ele faz, em uma frase
 
 Ele não ancora "a persona" em geral. Ancora **cada necessidade nomeada dela** num
@@ -101,53 +123,8 @@ medo cai (N5) → confiança por contenção (N7×N8×N9) → compromisso sentid
 Punchline permitida = inversão condensada com nome no bloco. Frase forte nossa
 sem nome/fonte = opinião, corta ou rotula.
 
-## Demonstração — Vídeo 4 BR reescrito nesta estrutura (MAPA, orgânico zero)
-
-Lugar único: cozinha à noite, câmera apoiada, pia em primeiro plano. Só o estado
-do objeto muda. Fala curta, pausa entre blocos, nome dito em voz alta.
-
-1. **[N1 · V pia cheia + A nome · micro 01 · loop]** (pia cheia, luz quente)
-   "O Pai Nito falou: 'Essa louça suja pode estar matando o seu dinheiro!'
-   180 mil curtidas. Por que a pia?"
-2. **[N2 · K corpo parado · micro 01→02 · espelhamento]** (ela na porta, mão no batente)
-   "'Eu fico muito nervosa com bagunça, muitas vezes sem vontade de arrumar.'
-   Comentário real. Não é falta de vontade."
-3. **[Inversão 1 · micro 02]** (mesma pia, câmera igual)
-   "A louça volta porque o dia nunca fecha. Pia cheia e objeto guardado são
-   sintoma de casa sem ordem de fechamento." [hipótese rotulada na legenda]
-4. **[N3 · V luz baixa + K ombro · micro 04 · consequência]** (chegando tarde)
-   "'Trabalho 6x1 e em dois empregos não rola.' Ritual longo falha por tempo,
-   não por fé."
-5. **[N6 · K peso do saco · micro 03 · reason why]** (saco ao lado da pia enchendo)
-   "Antes de solução, inventário: planta morta, espelho quebrado, relógio parado —
-   a Marcia Luz listou. O João Bidu chamou de '7 hábitos que podem afastar a
-   prosperidade'. Conta os seus: quantos quebrados você guarda 'vai que precisa'?"
-6. **[N7×N8 · A frase + V olhar · micro 05 · confiança]** (vassoura encostada, silêncio)
-   "Padre Gabriel Richard: 'Põe tua casa em ordem' — isso é a crença dita.
-   Separado: UCLA, 2010, casa descrita bagunçada, cortisol achatado. Crença é
-   crença, efeito é efeito. Não misturo."
-7. **[N9 · V pia vazia + A verbatim · micro 05 · contra-tipo]** (pia vazia, olha câmera)
-   "'Não tenho nada dessas coisas e mesmo assim o dinheiro não para.' Verdade.
-   Casa limpa não enriquece ninguém."
-8. **[N10 · Inversão 2 + teste · micro 06]** (esponja seca apoiada, luz apagando)
-   "Você não vira organizada pra fechar a pia. Uma pia fechada hoje produz a
-   ordem. Teste de hoje, como a Mestra Lian propôs: pia vazia antes de dormir."
-9. **[Future pacing custo/benefício + pergunta viva + CTA]** (mesma cozinha, luz de sábado)
-   "Sábado que vem essa pia pode estar igual — ou fechada desde a noite anterior.
-   O que na sua casa nunca termina? Comenta MAPA que eu mando o mapa por cômodo."
-
-Legenda IG: "Mesma pia, toda noite. Pai Nito: louça suja matando seu dinheiro
-(180 mil). Padre Gabriel Richard: põe tua casa em ordem. UCLA: efeito prático,
-separado da crença. Casa limpa não enriquece ninguém — mas dia que fecha muda o
-sábado. Teste hoje: pia vazia antes de dormir. Comenta MAPA."
-Legenda FB: "'Trabalho 6x1 e em dois empregos não rola' — comentário real. O
-problema não é esforço, é casa sem ordem de fechamento. Inventário primeiro:
-objeto quebrado guardado, pia que nunca fecha. João Bidu listou 7 hábitos que
-afastam a prosperidade; eu te mostro a ordem por cômodo. Comenta MAPA."
-
-Métrica: % MAPA, inventário "tenho objeto X" e pergunta medida/superfície =
-comprador; debate fé×cético = alcance, contado separado. Retenção por bloco se a
-plataforma der: bloco que sobe retenção e derruba MAPA = entretenimento.
+## Demonstração
+Peça completa (Vídeo 4 BR, MAPA, orgânico zero), legendas IG/FB e métrica: `references/demonstracao-video-4-br.md`. Abrir ao escrever peça nesta estrutura.
 
 ## Eval — riscos dependência e certeza (rodar antes de publicar)
 
@@ -170,23 +147,6 @@ Superfície (não copiar Doug):
 - [ ] Sem mesa de café, rubrica de mentor, punchline de guru, hierarquia de valores dele.
 - [ ] Lugar, objeto, frase e nome são do nosso nicho auditado — se trocar o nicho e a
       peça continuar igual, é cópia de superfície, refaz.
-
-## É / NÃO É / NÃO SONHAR / NÃO TIRAR
-- **É:** estrutura de ancoragem por necessidade: lugar-assinatura + objeto-estado +
-  mapa verbatim → sentido, nome, microcrença, inversão, reason why, teste,
-  future pacing, pergunta viva.
-- **NÃO É:** persona Doug, terapia, diagnóstico PNL, promessa de prosperidade,
-  nem prova de que âncora sensorial causa compra (efeito a medir no teste orgânico).
-- **NÃO SONHAR:** necessidade sem verbatim, sentido sem cena real, autoridade sem
-  fonte, prazo/urgência sem fato, preço/garantia (pedágio Walter).
-- **NÃO TIRAR:** cético, limite honesto, teste-vitória e separação crença×efeito
-  porque "quebram o clima". Quebrar o clima é o que separa estrutura de transe.
-
-Fontes internas: `01-Sistemas/doug-raw-desmonte-sinestesia.md`,
-`04-Copy/skills/sinestesia-universo.md`, `01-Sistemas/nomes-nomes-nomes.md`,
-`02-Ofertas/PACOTE-AUTOPILOTO-PROSPERIDADE.md` (superestrutura + valor),
-`05-Pesquisa/PROSPERIDADE-CASA-LIMPA-AUDITADO.md`, Poder da Pergunta §1–§6,
-Marcas 04–05/09/33–35, velocity-spike, advertorial-moderno-inversao.
 
 ## Combinação com Iceberg (2026-12-13)
 
@@ -254,3 +214,9 @@ Guardrails anti-manipulação: sem leitura de mente, sem certeza psicológica,
 sem romantizar sofrimento, sem esconder que há oferta (Nível 6 franqueza),
 cético/limite dentro da peça, sair é sempre opção nomeada. Clareza convidada
 ≠ clareza forçada: se ela precisa concordar pra cena continuar, virou coerção.
+
+## Aplicação onboarding Mapa3 — rotina, não um lugar (correção Walter 20/12/2026)
+Lugar-assinatura único vale pra peça/série (enquadramento repetido). Pra pessoa/onboarding/follow-up, correção Walter: ela tem rotina inteira, vive como todo mundo, rotina completamente consistente com o que ela diz — âncora é a rede de momentos reais dela (horário, cena, objeto na mão, pessoa citada por ela), objeto viajando entre nós, necessidade/portão em posição fixa em cada cena. Canto da planta = um nó. Coletar momentos no onboarding; pessoa/cena não citada não entra. Consistência diz×faz como eval: mensagem fora de momento real = mensagem errada. Desenho: `~/workspace/proactivity/mapa3-onboarding-followup-20-12/ONBOARDING-FOLLOWUP-SINESTESICO-MAPA3.md`.
+
+## Detail Files
+- `references/demonstracao-video-4-br.md` — demonstração completa do Vídeo 4 BR reescrito nesta estrutura: 9 blocos com necessidade/sentido/micro por bloco, legendas IG e FB e métrica (% MAPA, inventário, retenção). Abrir com `muse.read` ao escrever peça nesta estrutura ou conferir a entrada de cada necessidade em cena.

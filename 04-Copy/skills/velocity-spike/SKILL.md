@@ -53,14 +53,14 @@ Entrada: peça (anúncio/VSL/página), blocos na ordem, pesquisa verbatim/HOT do
 5. Leitura (Luus): retenção por bloco + conversão; pico que sobe retenção e derruba conversão é entretenimento, não spike de oferta [critério de teste, hipótese].
 
 ## Ligações no sistema
-- Ontologia: `01-Sistemas/ontologia/oferta-vsl-funil.md` (VSL demonstra, 80% crença/20% close — velocity spike é como os 20% não matam os 80%).
+- Ontologia: `~/workspace/obsidian-walter/01-Sistemas/ontologia/oferta-vsl-funil.md` (VSL demonstra, 80% crença/20% close — velocity spike é como os 20% não matam os 80%).
 - Ad-psychology: venda do valor e do impulso são onde o spike do fechamento mora; venda do conteúdo é captura, spike é renovação.
 - Micro-crenças: cada micro-crença instalada pode ser um pico; bloco sem crença nova tende a adaptação.
 - Ganchos virais: Degrau 3/paradoxo = gatilho 3; ponte choque→mecanismo obrigatória.
 - Ferrari: reason why do preço dialoga com assimetria de troca e consenso de valor — preço explicado como oportunidade, não como tabela.
 
 ## Demonstração — fechamento limpeza/prosperidade (só dados auditados GitHub)
-Base: `05-Pesquisa/PROSPERIDADE-CASA-LIMPA-AUDITADO.md` (2026-12-13). Fatos usados, nada além: louça suja na pia à noite ligada a dinheiro/prosperidade em 4 canais independentes (Renata 200K, Pai Nito 180K "Essa louça suja pode estar matando o seu dinheiro!", Fala Bello 72K, Mestra Lian 56K); número+objetos/hábitos que bloqueiam em 7 headlines independentes; inventário conferido item a item nos comentários ("tinha um relógio parado um monte de planta seca e coisas velhas joguei tudo fora"); barreira verbatim "trabalho 6x1 e em dois empregos não rola"; cético verbatim "Não tenho nada dessas coisas em casa e mesmo assim o dinheiro não para". Preço/garantia/prova própria: `[FALTA]` — pedágio de Walter, não inventar. Crença relatada ≠ eficácia endossada; não prometer enriquecimento.
+Base: `~/workspace/obsidian-walter/05-Pesquisa/PROSPERIDADE-CASA-LIMPA-AUDITADO.md` (2026-12-13). Limpeza é Teste B secundário desde 2026-12-18; a demonstração vale como exemplo do método, não como frente atual. Fatos usados, nada além: louça suja na pia à noite ligada a dinheiro/prosperidade em 4 canais independentes (Renata 200K, Pai Nito 180K "Essa louça suja pode estar matando o seu dinheiro!", Fala Bello 72K, Mestra Lian 56K); número+objetos/hábitos que bloqueiam em 7 headlines independentes; inventário conferido item a item nos comentários ("tinha um relógio parado um monte de planta seca e coisas velhas joguei tudo fora"); barreira verbatim "trabalho 6x1 e em dois empregos não rola"; cético verbatim "Não tenho nada dessas coisas em casa e mesmo assim o dinheiro não para". Preço/garantia/prova própria: `[FALTA]` — pedágio de Walter, não inventar. Crença relatada ≠ eficácia endossada; não prometer enriquecimento.
 
 Fechamento redesenhado como sequência de picos (hipótese de teste, não copy aprovada):
 1. Loop (gatilho 1): reabrir o inventário que o público já confere — objetos que bloqueiam, item a item — e deixar um item sem resposta até o mapa. Base: estrutura literal das 7 headlines.
@@ -76,3 +76,18 @@ Leitura do teste: retenção no bloco do fechamento + % palavra-chave + pergunta
 - Fechamento continua entretenimento ou virou catálogo?
 - Inventei prova, preço, número, cena do público? Apagar, `[FALTA]`.
 - Relato de Walter marcado como relato, não fato?
+
+## Ordem Walter — servir informação + curiosidade + porta aberta (19/12/2026)
+Toda peça/entrega: resposta completa útil agora + curiosidade servida pelo critério + uma única porta específica para a próxima informação importante, gerando esperança/desejo. Nunca reter segurança, fonte, limite, contraindicação ou metade da decisão atual para forçar continuação, nem inventar sensação/prova. Se ela parar na peça, precisa ter saído servida; a porta é a próxima decisão real. Retenção e loop de curiosidade são permitidos nesses termos, desenhando a percepção vê→ouve/lê→sente→imagina.
+
+## Quebra expectativa + amigo que testou (Walter 19/12/2026)
+Previsível entedia: cada bloco quebra ordem (cena→veredito contrário→nota/critério→razão→limite→próxima porta), mesmo tom 2 blocos=reescrever. Não parecer venda: superfície cena/veredito amigo gostou/odiou com critério/fonte, produto/preço consequência. Nunca teste pessoal/depoimento inventado; amigo-revisor honesto sobre decisão auditada até prova real.
+
+
+## Constituição primeiros princípios v2
+Gate obrigatório: `~/workspace/custom-skills/primeiros-principios-constituicao/SKILL.md` — 8 princípios, cadeia 1→8, framework é operador com entrada/saída/métrica/corte; sem métrica+corte = biblioteca. Storytelling/produto/valor/retenção-usabilidade/posicionamento/heurísticas vivem dentro dos 8. Status: v2 aprovada por Walter em 2026-12-21 05:40 -03 ("Aprovo v2").
+
+## Detail Files
+- `~/workspace/obsidian-walter/01-Sistemas/ontologia/oferta-vsl-funil.md` — ontologia oferta/VSL/funil (VSL demonstra, 80% crença/20% close). Abrir com `muse.read` ao posicionar o spike no fechamento.
+- `~/workspace/obsidian-walter/05-Pesquisa/PROSPERIDADE-CASA-LIMPA-AUDITADO.md` — base auditada (2026-12-13) da demonstração de fechamento acima. Abrir com `muse.read` antes de reusar qualquer fato dela.
+- `~/workspace/custom-skills/primeiros-principios-constituicao/SKILL.md` — constituição v2 aprovada e gate obrigatório. Abrir com `muse.read` antes de produzir peça, produto ou rotina.

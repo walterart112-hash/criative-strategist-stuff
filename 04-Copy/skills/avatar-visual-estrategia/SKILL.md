@@ -13,6 +13,15 @@ Fonte primária: 10 imagens que Walter trouxe em 2026-12-16, salvas em `referenc
 - NÃO SONHAR: não inventar número, depoimento ou resultado das referências como se fosse nosso.
 - NÃO TIRAR: nenhuma das 4 partes (framework, DOUG.EXE, Passo 3, storyboard) sai da entrega.
 
+## Gate pré-copy obrigatório — storytelling (Walter, 2026-12-21)
+Storytelling = **conflito, mudança e significado**. Nenhuma peça/copy/imagem/vídeo nasce sem, nesta ordem e nomeados antes do formato:
+1. **Trava mental** dela (crença que mantém o erro) + **tensão** viva;
+2. **Contraste visual** legível em 1s (antes×depois, morto×vivo, errado×certo) — sem contraste, não gera;
+3. **Conflito** explícito, **mudança** que a cena prova/mostra e **significado** (o que muda na identidade/decisão dela);
+4. **Gatilho primário aberto** (fonte/referência exata lida, não resumo/memória) com linha referência→parte→forma→risco→métrica;
+5. **Eval contra outlier** validado (≥2x quando aplicável): nossa peça tem tensão/contraste/mudança comparáveis ou é escova de dentes contra tigre? Sem eval, não entrega como pronta.
+Formato, imagem, POV, nota e cosmética só depois do gate. Falhou um item = parar, nomear o furo, refazer a cena — nunca compensar com produção bonita.
+
 ## 1. Framework — modelo fora da curva (estratégia escrita)
 - Padrão invisível: os casos não viralizam por "estética diferente"; viralizam porque exploram **tensões sociais reais + identidade forte + conflito explícito**.
 - Se tentar criar só uma "IA diferente", vira mais do mesmo e morre em 3 semanas.

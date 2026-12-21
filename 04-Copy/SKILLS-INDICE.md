@@ -1,29 +1,61 @@
-# Skills — índice
+# Skills — índice (migração Grok, 2026-12-21)
 
-Cópia integral de cada SKILL.md, sem resumo. Fonte viva: ~/workspace/custom-skills/
+Fonte viva original: `~/workspace/custom-skills/` no Neto. Esta pasta `04-Copy/skills/` é a cópia de texto integral sincronizada em 2026-12-21 para o Grok ler pelo GitHub (branch `master`). Binários fora de propósito: PDF de livro, imagens de referência, fontes .ttf, XML e __pycache__ não entraram (ver `01-Sistemas/MIGRACAO-GROK.md`). Onde a referência integral já existente no repo era mais longa que a atual (25 arquivos parte-*/transcrição), a versão integral foi preservada e os arquivos detalhe atuais foram somados — nada foi tirado. Cópias derivadas anteriores continuam no histórico git.
 
-- [[skills/briefing-estrategico-copy]] — `04-Copy/skills/briefing-estrategico-copy.md` — origem `~/workspace/custom-skills/briefing-estrategico-copy/SKILL.md`
-- [[skills/cofre-de-insights]] — `04-Copy/skills/cofre-de-insights.md` — origem `~/workspace/custom-skills/cofre-de-insights/SKILL.md`
-- [[skills/editor-ninja]] — `04-Copy/skills/editor-ninja.md` — origem `~/workspace/custom-skills/editor-ninja/SKILL.md`
-- [[skills/engenharia-reversa-crencas]] — `04-Copy/skills/engenharia-reversa-crencas.md` — origem `~/workspace/custom-skills/engenharia-reversa-crencas/SKILL.md`
-- [[skills/iceberg-advertorial]] — `04-Copy/skills/iceberg-advertorial.md` — origem `~/workspace/custom-skills/iceberg-advertorial/SKILL.md`
-- [[skills/low_ticket_audience_research]] — `04-Copy/skills/low_ticket_audience_research.md` — origem `~/workspace/custom-skills/low_ticket_audience_research/SKILL.md`
-- [[skills/marcas-copy]] — `04-Copy/skills/marcas-copy.md` — origem `~/workspace/custom-skills/marcas-copy/SKILL.md`
-- [[skills/marcas-fundamentos]] — `04-Copy/skills/marcas-fundamentos.md` — origem `~/workspace/custom-skills/marcas-fundamentos/SKILL.md`
-- [[skills/marcas-hero-brand]] — `04-Copy/skills/marcas-hero-brand.md` — origem `~/workspace/custom-skills/marcas-hero-brand/SKILL.md`
-- [[skills/marcas-irresistiveis]] — `04-Copy/skills/marcas-irresistiveis.md` — origem `~/workspace/custom-skills/marcas-irresistiveis/SKILL.md`
-- [[skills/marcas-pos-venda]] — `04-Copy/skills/marcas-pos-venda.md` — origem `~/workspace/custom-skills/marcas-pos-venda/SKILL.md`
-- [[skills/marcas-prova]] — `04-Copy/skills/marcas-prova.md` — origem `~/workspace/custom-skills/marcas-prova/SKILL.md`
-- [[skills/marcas-universo]] — `04-Copy/skills/marcas-universo.md` — origem `~/workspace/custom-skills/marcas-universo/SKILL.md`
-- [[skills/micro-crencas-dtc]] — `04-Copy/skills/micro-crencas-dtc.md` — origem `~/workspace/custom-skills/micro-crencas-dtc/SKILL.md`
-- [[skills/model_winning_reels_and_write_dtc_copy]] — `04-Copy/skills/model_winning_reels_and_write_dtc_copy.md` — origem `~/workspace/custom-skills/model_winning_reels_and_write_dtc_copy/SKILL.md`
-- [[skills/modo-compra]] — `04-Copy/skills/modo-compra.md` — origem `~/workspace/custom-skills/modo-compra/SKILL.md`
-- [[skills/poder_pergunta_nivel6]] — `04-Copy/skills/poder_pergunta_nivel6.md` — origem `~/workspace/custom-skills/poder_pergunta_nivel6/SKILL.md`
-- [[skills/skills-60-ofertas]] — `04-Copy/skills/skills-60-ofertas.md` — origem `~/workspace/custom-skills/skills-60-ofertas/SKILL.md`
-- [[skills/tomada-decisao-gancho]] — `04-Copy/skills/tomada-decisao-gancho.md` — origem `~/workspace/custom-skills/tomada-decisao-gancho/SKILL.md`
-- [[skills/web-app-seguro-vercel]] — `04-Copy/skills/web-app-seguro-vercel.md` — origem `~/workspace/custom-skills/web-app-seguro-vercel/SKILL.md`
-- [[skills/keyword-ads-scaling]] — `04-Copy/skills/keyword-ads-scaling.md` + `04-Copy/skills/keyword-ads-scaling/referencias/exemplo-limpeza-50.md` — origem `~/workspace/custom-skills/keyword-ads-scaling/SKILL.md`
-- [[skills/ad-psychology-4-sales]] — `04-Copy/skills/ad-psychology-4-sales.md` + `04-Copy/skills/ad-psychology-4-sales/SKILL.md` — origem `~/workspace/custom-skills/ad-psychology-4-sales/SKILL.md`
+Total: 55 skills com SKILL.md.
 
-## 2026-12-17
-- ganchos-visuais-criativos (North Scale), upsell-quiz-franklim, social-growth-vince, almanaque-naval, fechamento-invertido, chefe-cozinha-contexto-consciencia — ver 01-Sistemas/ATUALIZACAO-2026-12-17-NORTH-SCALE-FUNIL-SIMPLES.md
+- `ad-psychology-4-sales` — `04-Copy/skills/ad-psychology-4-sales/SKILL.md` (1 arquivos de texto)
+- `almanaque-naval` — `04-Copy/skills/almanaque-naval/SKILL.md` (1 arquivos de texto)
+- `audience_grounded_creative_audit` — `04-Copy/skills/audience_grounded_creative_audit/SKILL.md` (2 arquivos de texto)
+- `avatar-visual-estrategia` — `04-Copy/skills/avatar-visual-estrategia/SKILL.md` (1 arquivos de texto)
+- `betina-rudolf-audiencia-avatar` — `04-Copy/skills/betina-rudolf-audiencia-avatar/SKILL.md` (6 arquivos de texto)
+- `briefing-estrategico-copy` — `04-Copy/skills/briefing-estrategico-copy/SKILL.md` (1 arquivos de texto)
+- `chefe-cozinha-contexto-consciencia` — `04-Copy/skills/chefe-cozinha-contexto-consciencia/SKILL.md` (7 arquivos de texto)
+- `cofre-de-insights` — `04-Copy/skills/cofre-de-insights/SKILL.md` (1 arquivos de texto)
+- `connected_artifact_system_build` — `04-Copy/skills/connected_artifact_system_build/SKILL.md` (2 arquivos de texto)
+- `copywriting-canalizar-desejo` — `04-Copy/skills/copywriting-canalizar-desejo/SKILL.md` (29 arquivos de texto)
+- `design-ios-vidro-botoes` — `04-Copy/skills/design-ios-vidro-botoes/SKILL.md` (2 arquivos de texto)
+- `editor-ninja` — `04-Copy/skills/editor-ninja/SKILL.md` (28 arquivos de texto)
+- `engenharia-reversa-crencas` — `04-Copy/skills/engenharia-reversa-crencas/SKILL.md` (1 arquivos de texto)
+- `escala-1mm-dia-infoprodutos` — `04-Copy/skills/escala-1mm-dia-infoprodutos/SKILL.md` (20 arquivos de texto)
+- `escala-infoproduto-1-expert` — `04-Copy/skills/escala-infoproduto-1-expert/SKILL.md` (27 arquivos de texto)
+- `estrutura-ancoragem-persona` — `04-Copy/skills/estrutura-ancoragem-persona/SKILL.md` (2 arquivos de texto)
+- `farnam-street-parceiro-decisao` — `04-Copy/skills/farnam-street-parceiro-decisao/SKILL.md` (5 arquivos de texto)
+- `fechamento-invertido` — `04-Copy/skills/fechamento-invertido/SKILL.md` (1 arquivos de texto)
+- `funil-inevitavel-vsl` — `04-Copy/skills/funil-inevitavel-vsl/SKILL.md` (24 arquivos de texto)
+- `ganchos-visuais-criativos` — `04-Copy/skills/ganchos-visuais-criativos/SKILL.md` (1 arquivos de texto)
+- `iceberg-advertorial` — `04-Copy/skills/iceberg-advertorial/SKILL.md` (1 arquivos de texto)
+- `keyword-ads-scaling` — `04-Copy/skills/keyword-ads-scaling/SKILL.md` (2 arquivos de texto)
+- `lancamento-pago-hubla` — `04-Copy/skills/lancamento-pago-hubla/SKILL.md` (1 arquivos de texto)
+- `leads-100m` — `04-Copy/skills/leads-100m/SKILL.md` (1 arquivos de texto)
+- `leis-anuncio-aida-matriz-hooks` — `04-Copy/skills/leis-anuncio-aida-matriz-hooks/SKILL.md` (2 arquivos de texto)
+- `low_ticket_audience_research` — `04-Copy/skills/low_ticket_audience_research/SKILL.md` (2 arquivos de texto)
+- `marcas-copy` — `04-Copy/skills/marcas-copy/SKILL.md` (1 arquivos de texto)
+- `marcas-fundamentos` — `04-Copy/skills/marcas-fundamentos/SKILL.md` (1 arquivos de texto)
+- `marcas-hero-brand` — `04-Copy/skills/marcas-hero-brand/SKILL.md` (1 arquivos de texto)
+- `marcas-irresistiveis` — `04-Copy/skills/marcas-irresistiveis/SKILL.md` (1 arquivos de texto)
+- `marcas-pos-venda` — `04-Copy/skills/marcas-pos-venda/SKILL.md` (1 arquivos de texto)
+- `marcas-prova` — `04-Copy/skills/marcas-prova/SKILL.md` (1 arquivos de texto)
+- `marcas-universo` — `04-Copy/skills/marcas-universo/SKILL.md` (1 arquivos de texto)
+- `marcos-paulo-balbi-house` — `04-Copy/skills/marcos-paulo-balbi-house/SKILL.md` (11 arquivos de texto)
+- `marcos-paulo-conc-revenue` — `04-Copy/skills/marcos-paulo-conc-revenue/SKILL.md` (4 arquivos de texto)
+- `micro-crencas-dtc` — `04-Copy/skills/micro-crencas-dtc/SKILL.md` (2 arquivos de texto)
+- `micro-crencas-memoria-escala` — `04-Copy/skills/micro-crencas-memoria-escala/SKILL.md` (1 arquivos de texto)
+- `model_winning_reels_and_write_dtc_copy` — `04-Copy/skills/model_winning_reels_and_write_dtc_copy/SKILL.md` (2 arquivos de texto)
+- `modo-compra` — `04-Copy/skills/modo-compra/SKILL.md` (1 arquivos de texto)
+- `oferta-100m` — `04-Copy/skills/oferta-100m/SKILL.md` (1 arquivos de texto)
+- `poder_pergunta_nivel6` — `04-Copy/skills/poder_pergunta_nivel6/SKILL.md` (2 arquivos de texto)
+- `primeiros-principios-constituicao` — `04-Copy/skills/primeiros-principios-constituicao/SKILL.md` (3 arquivos de texto)
+- `screen-pack-edicoes` — `04-Copy/skills/screen-pack-edicoes/SKILL.md` (1 arquivos de texto)
+- `simple_sequential_decisions` — `04-Copy/skills/simple_sequential_decisions/SKILL.md` (2 arquivos de texto)
+- `sinestesia-universo` — `04-Copy/skills/sinestesia-universo/SKILL.md` (1 arquivos de texto)
+- `skills-60-ofertas` — `04-Copy/skills/skills-60-ofertas/SKILL.md` (1 arquivos de texto)
+- `social-growth-vince` — `04-Copy/skills/social-growth-vince/SKILL.md` (10 arquivos de texto)
+- `source_to_skill_coverage` — `04-Copy/skills/source_to_skill_coverage/SKILL.md` (2 arquivos de texto)
+- `tomada-decisao-gancho` — `04-Copy/skills/tomada-decisao-gancho/SKILL.md` (1 arquivos de texto)
+- `upsell-quiz-franklim` — `04-Copy/skills/upsell-quiz-franklim/SKILL.md` (1 arquivos de texto)
+- `vaca-roxa` — `04-Copy/skills/vaca-roxa/SKILL.md` (1 arquivos de texto)
+- `velocity-spike` — `04-Copy/skills/velocity-spike/SKILL.md` (1 arquivos de texto)
+- `vsl-alta-conversao` — `04-Copy/skills/vsl-alta-conversao/SKILL.md` (5 arquivos de texto)
+- `web-app-seguro-vercel` — `04-Copy/skills/web-app-seguro-vercel/SKILL.md` (1 arquivos de texto)
+- `webinar-vsl-consciencia` — `04-Copy/skills/webinar-vsl-consciencia/SKILL.md` (2 arquivos de texto)

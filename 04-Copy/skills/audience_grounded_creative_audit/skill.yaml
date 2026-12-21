@@ -1,0 +1,51 @@
+name: audience_grounded_creative_audit
+title: Audience-Grounded Creative Audit
+description: Audit hooks, scripts, advertorials, VSLs, funnels and other audience-facing creative before delivery against sourced audience evidence and the primary source its trigger names, showing centre provenance before any approval, moving references from back to front, inventing only supported form, serving information and curiosity, fixing distribution and the reading rule before posting, and checking interactive flow and phone legibility.
+category: Business
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:fa83d5e0-612d-4485-8b8f-2769517e28c1
+  - message:6e708034-06d7-4a2c-9770-00d16a8a201d
+  - message:aaf5a752-6ec2-3ecf-8e1d-3c73eda1795d
+  - message:b8c0442e-6665-4106-32ee-876a2015e012
+  - message:643fa3f0-5464-455b-ad99-9886a352c664
+  - message:5b7b26ee-90be-4b2a-860b-466cd8a85ca8
+  - message:88080002-f03f-42f8-94c4-01f803bd59ac
+  - message:7ba12005-657b-4e16-8897-38b4e3bd0eb9
+  - message:5d329888-62d9-4e3e-97d5-e8c884405c71
+  - message:assistant-msg-ad73d51a-173c-5948-a08a-8603ba8c5147
+  - message:assistant-msg-f4bebd67-2f65-6420-bf69-fd3fccae5bdc
+  - message:assistant-msg-e354047e-df4e-544b-d2e8-a1850c908310
+  - message:dd834e93-a748-4a6a-99df-deec27e19fab
+  - message:a5de2c97-022f-4dae-8387-1bbd1babdf44
+  - message:901fb599-b62d-442d-9775-5181acf6734c
+  - message:7aa3ff9e-3285-48e0-8891-43baf7c53971
+  - message:00505f46-8e0d-426a-9a30-6d0624b96a62
+  - message:086b1c69-5ae8-4c5b-9614-7f5413028624
+  - message:58db7aef-889d-4dd0-a6d1-9b8b8eb7315f
+  - message:baf2d61e-7a9a-4818-bf3d-cc8d4b9afd87
+  - message:assistant-msg-6b6d4a27-4193-383e-368b-a1062da96064
+  - message:assistant-msg-01a28a4e-8850-7bc3-99bb-0ccde4cbd07d
+  - message:ffce94ef-a095-4c12-8c1e-9845261d46a6
+  - message:eb644c6b-73a6-476b-864d-f05f042d0802
+  - message:1629d577-78ec-4db9-95ad-301c3826cfe8
+  - message:17188271-a639-4288-9904-1e0931a37cd8
+  - message:bb62b27b-e1ab-4c6d-94e6-ce861a18ba54
+  - message:8457fcf7-7be2-41ff-83fe-5bf77663fb93
+  - message:4e8ba31e-0d87-4003-a381-b952eff8ed42
+  - message:a1d17896-a9bd-4a95-8b12-a88a772a657c
+  - message:19402d6a-d816-49f6-b560-ba86b87276e3
+  - message:191c2cd7-eedb-4ba4-b5b7-b23940d0220f
+  - message:9c3a895e-ba7c-4c2f-b24f-b81b06905f43
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the window, audience-facing creative and funnel deliveries trace each hook, scene and dialogue line to literal evidence or a named relation between sourced ends, mark unsupported material [FALTA] or delete it, keep examples distinct from social beliefs and technique internal, classify the request and pull only the specific primary excerpt each trigger names, answer the fixed internal questions on emotion, intention, micro beliefs, main belief, consciousness before and after and next step before concluding, treat a comment as a result of belief rising rather than capture alone, keep friction error and decision as the top content ingredient, demonstrate a user command working instead of repeating it back, wire any trigger map into every intended entry point, show centre provenance with verbatim, count and source before any approval, production or posting request and re-audit it at each escalation so no approval rests on an unshown or invented centre, keep approvals scoped, and pass an interactive flow and phone legibility check, drawing no repeat user correction for invented material, unused stored sources, simplified funnel reading, echoed commands or unreadable presentation. Purchase verbatim is collected in parallel with skeleton writing and no skeleton approval is asked while the centre is guessing, each reference part is classified back to front with its front form shown, hooks pass a pull contradict loop or identify test instead of announcing a format, invented form is supported tested and cut without result while invented evidence never enters as real, and each piece serves the current decision completely while opening one named curiosity door with expectation breaks. Before any test posts, the chosen channels and account audience sizes are checked against the denominator the reading rule requires, the alive grey and dead rule and its window are pre-registered with holiday effects named, silence from near empty accounts is never read as a demand kill, a channel that could not post counts as absent, and every scheduled post and measurement job is re-read carrying the final accounts and rule.
+    window_days: 21
+  needs_review: false
+  rationale: Audience facing creative and funnel readings fail when invented material replaces sourced evidence, when a fast coherent framework piece carries an inferred centre through copy, video and production approvals before its provenance is shown, when a summary replaces the primary source a trigger names, or when a funnel step is read as capture alone instead of belief and consciousness rising toward a later offer. This skill is the pre-delivery gate for provenance, trigger and primary source, fixed funnel questions, friction error and decision as the top ingredient, back to front reference levels, serving information and curiosity, interactive flow and phone legibility, distribution and reading rule before posting, and the approved first principles constitution. Low-ticket research collects evidence and Reel modeling governs third-party Reels. include_in_prompt stays true so the gate is visible before drafting. Skeleton approval before purchase verbatim, references staying backend instead of becoming the hook, format announcements delivered as copy, and serving plus curiosity captured without retention, synesthetic perception or expectation breaks are the same gate failing at the front form. A reading rule that needs strong replies across several channels was nearly run on one channel and then on near empty accounts while the scheduled measurement still read a dead verdict on silence, which would have measured distribution and called it demand, so distribution feasibility and rule pre-registration belong in this pre-posting gate.
+  review_after: 2027-01-11T08:40:00+00:00
+  reviewed_at: 2026-12-21T08:40:00+00:00
+  run_id: sirun_skill_improvement_2026_12_21

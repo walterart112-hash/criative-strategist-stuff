@@ -1,0 +1,26 @@
+name: simple_sequential_decisions
+title: Simple Sequential Decisions
+description: Present prepared work as one simple decision at a time in plain words so the user decides fast, for use whenever several choices block a next step.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:eafb41be-9ca6-4d27-919b-aaf4ab10cf90
+  - message:9d283d56-2ade-4836-9a64-cdf79da8d6a8
+  - message:839f14b0-630e-4228-a0cb-ab7d9feac030
+  - message:3d9f043d-a6f7-4b2c-9a5e-e201e11bab90
+  - message:19402d6a-d816-49f6-b560-ba86b87276e3
+  - message:c1882a9b-e6e5-44ad-a5f6-5487affbe64e
+  - message:c8f33988-8a6a-416a-a825-190e7ad1ec95
+  - message:85486c4b-b5c1-4bf9-9394-92b424f435fa
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the window, work blocked on user choices is presented as one simple plain word decision at a time with concrete options and the supporting document behind it, what blocks now is separated from what only blocks a later step, a conflict between a new choice and a fixed rule is flagged before the next question, each answer is recorded and applied to every prepared file, schedule and measurement rule it touches, bounded delegations are decided without re-asking, and the user does not have to ask again for decisions to be summarized simply.
+    window_days: 21
+  needs_review: false
+  rationale: Decision documents carrying several choices at once sat unanswered while the same decisions taken one at a time in plain words were answered in minutes, including a channel conflict the user then corrected toward several acquisition channels and a bounded delegation of timing. Preparation depth was not the failure, presentation was, so this skill owns the simple sequential form while source coverage keeps exact words for valuable sources and the audience audit keeps creative provenance. include_in_prompt stays true so the form is visible before any decision is presented.
+  review_after: 2027-01-11T08:40:00+00:00
+  reviewed_at: 2026-12-21T08:40:00+00:00
+  run_id: sirun_skill_improvement_2026_12_21

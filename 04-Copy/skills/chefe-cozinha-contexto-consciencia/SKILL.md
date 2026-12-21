@@ -1,6 +1,6 @@
 ---
 name: chefe-cozinha-contexto-consciencia
-description: Chefe de cozinha, contexto é rei, níveis de consciência Schwartz — Marcos Paulo no mastermind de Thiago Brunet (transcrição Walter 2026-12-15). Use quando pedido for estratégia/oferta/funil/conteúdo sem receita pronta: diagnosticar nível pela pergunta/comentário, inventariar dispensa (ativos), ler clima (mercado/temperatura/sede), montar prato executável por quem vai executar. Conecta ranking epistemológico, atrito TOP 1, limpeza inglês.
+description: Chefe de cozinha, contexto é rei, níveis de consciência Schwartz — Marcos Paulo no mastermind de Thiago Brunet (transcrição Walter 2026-12-15). Use quando pedido for estratégia/oferta/funil/conteúdo sem receita pronta: diagnosticar nível pela pergunta/comentário, inventariar dispensa (ativos), ler clima (mercado/temperatura/sede), montar prato executável por quem vai executar. Conecta ranking epistemológico e atrito TOP 1; aplicação ao sistema (horta/Mapa3, limpeza Teste B) em references/aplicacao-sistema-walter.md.
 ---
 
 # Chefe de Cozinha — Contexto e Consciência
@@ -85,30 +85,13 @@ Não existe receita pronta acima de certo nível: existe dispensa (ativos/ingred
 - Perspectiva sem mentir: 100 pessoas em auditório de 80 = bombou (20 em pé); em auditório de 2.000 = fracasso. "Vendeu em 48h" pode ser 2 lotes. Melhor ângulo narrativo, sem mentir.
 - Etapas criam demanda reprimida/FOMO: 600 lotes em 200/200/200, primeira esgota em 2 semanas, barulho, segunda depois. 200 vendidos > 300 com 100 sobrando (gato pingado = imagem negativa). Não sobrepor método que já funciona: complementar/potencializar.
 
-## 10. Conexão com o sistema Walter (ranking epistemológico)
-Arquivo: `01-Sistemas/RANKING-EPISTEMOLOGICO-PRINCIPIOS.md`. Esta skill não substitui camada nenhuma; ela é o modo de cozinhar entre camadas.
-- Camada 0 (como puxar): mapa ≠ território = resumo/conversa não é fonte; sobrepor mapas = gatilho → arquivo → trecho → eval com mais de uma fonte primária. Letra quando perguntou letra, número quando perguntou número = responder no registro pedido, sem enrolar.
-- Camada 1 (matéria-prima) + **atrito TOP 1**: a pergunta "passo a passo" é o atrito que revela nível; erro/decisão vividos (stories 1.300→321, funding recusado, imagem não usada pra vender seguro) são coluna 1 dough. Sem atrito, prato vira receita copiada. Dispensa = Cofre/banco de insights + pesquisa verbatim; clima = temperatura/sede lidas em comentários/respostas/dados de mercado; fala de Walter entra como dado de pesquisa dele e rankeia junto.
-- Camada 2 (consciência): Schwartz 1-5 daqui decide pitch (3-4) e script de subida; Poder da Pergunta 1-6 decide pergunta-escudo/verdadeira e nível 6 rotina/personalidade/franqueza. **Não fundir as escalas**: Schwartz mede consciência de problema/solução/produto; nível 6 mede percepção de técnica/máscara. Usar as duas, nomeando qual.
-- Camada 3 (crença): pergunta revela nível = comentário revela microcrença instalada; script por nível = micro primária por consciência, pular com critério.
-- Camada 5 (prova/valor): conquistar/documentar = demonstrar > argumentar + teste/primeira vitória; troféu documentado é prova com nome; comentário é resultado (emoção/intenção instaladas), não captura.
-- Camada 6 (oferta): Grand Slam Hormozi já é a skill `oferta-100m`; aqui entra o porquê contextual: empilhar marginal decrescente, comunidade como diferencial testável, no-brainer por motivo do para quem, hipótese → amostra → escala.
-- Camada 7 (formato): lista→evento→produto é veículo; onde expor = formato nativo onde o para quem está (Betina), não rede da moda.
-- Camada 8 (pós-compra): comunidade/LTV, upsell como próximo prato da mesma dispensa; loop volta atrito novo pro Cofre.
-- Método do médico (§6) é o aquecimento por ontologia aplicado: corpus próprio (conversas/comentários) → categorizar por nível → ranking estatístico → 5 perguntas diagnósticas com respostas simuladas → só então estratégia, com IA perguntando antes de responder.
+## 10. Aplicação ao sistema Walter (resumo; detalhe no arquivo apontado)
+- Esta skill é o modo de cozinhar entre as camadas do ranking epistemológico: dispensa = Cofre/banco + pesquisa verbatim; clima = temperatura/sede em comentários e mercado; atrito TOP 1 (erro/decisão) é a coluna 1, sem ele o prato vira receita copiada.
+- Schwartz 1-5 (pitch só no 3-4) e Poder da Pergunta 1-6 são escalas diferentes — usar as duas nomeando qual; não fundir.
+- Estado atual: horta em casa é a concentração principal desde 2026-12-18 (Mapa 3 Portões South); limpeza é Teste B secundário e o prato de limpeza foi arquivado em 2026-12-18, postagem bloqueada. A leitura por vídeo de limpeza (2026-12-15) e a escada Mapa3/webinar×VSL (2026-12-19) estão no detalhe.
+- Detalhe: `references/aplicacao-sistema-walter.md` — conexão camada a camada, leitura de limpeza por vídeo e escada Mapa3. Abrir antes de aplicar a uma peça do sistema.
 
-## 11. Aplicação limpeza inglês (infoproduto US$19) — cozinhar com o dado que já existe
-Perguntas fixas por vídeo/comentário (Walter): qual nível de consciência aqui? que pensamento se repete? evoca ação? comentário mostra sede ou só dor? nível de quem comenta?
-Leitura já feita no YouTube logado (2026-12-15), temperatura ≠ views:
-- Bertha, piso pegajoso/opaco após mop: nível 4-5, sede altíssima dose/superfície (LVP, vinil, terrazzo, madeira, cerâmica; óleo de cozinha; só água basta?); concorrente já vende método escrito no comentário fixado. Prato mais perto do pitch 3-4: dose certa por superfície.
-- That Awkward Mom, tentou todas as rotinas: nível 4, fadiga de método; pede sistema com estrutura mas não rígido + reset day. Sede de sistema que sustenta vida real.
-- Kellsie, sem dias de limpeza de 4 horas: nível 2-4, massa; all-or-nothing, timer 15min vs zonas vs cômodo/dia. Topo/meio: subir nível antes de ofertar.
-- Edge Cleaning, vidro do box: executou e elogiou; medida/diluição, agitar, rotular frasco, enxaguar antes. Módulo receita segura dentro do produto.
-- RotoClean, produtos que arruínam hardwood, 25,5mi views: nível 1-3, medo/dor, sede latente por lista segura. Hook/ângulo, não fechamento.
-- Clutterbug, casa sempre bagunçada: dor/identidade (vergonha, ADHD, tomorrow-me), ação emocional, compra direta fraca salvo posicionamento overwhelm/reset gentil.
-Regra de cozinha aqui: não servir pitch pra nível 1-2 do medo viral; servir pergunta/teste que sobe nível, e oferta que responde a pergunta nível 5 (minha superfície, minha dose, meu reset) sem assustar o nível 2. Atrito TOP 1 dela: limpo e continua errado/pegajoso; método não sustenta minha vida; perco 4 horas e deixo pra tomorrow-me.
-
-## 12. Execução (eval antes de entregar)
+## 11. Execução (eval antes de entregar)
 1. Para quem? (público, não dono) Qual nível Schwartz revelado pela pergunta/comentário dela — citar fala verbatim com fonte.
 2. Clima: temperatura/sede por repetição independente (HOT/SUPER/ULTRA), cético separado; comentário-palavra lido como resultado de crença instalada, não só captura.
 3. Dispensa: ativos reais disponíveis agora (pesquisa, skills, prova, canal, caixa zero/baixo, capacidade de execução de Walter) — ingrediente que não tem não entra no prato.
@@ -117,3 +100,25 @@ Regra de cozinha aqui: não servir pitch pra nível 1-2 do medo viral; servir pe
 6. Pitch só se nível 3-4; se 1-2, peça sobe nível (pergunta, teste, demonstração) e não finge fechamento.
 7. Dentro/fora: técnica, escala e fonte ficam dentro; fora só cena/pergunta/escolha/teste/oferta.
 Contrato: É diagnóstico de contexto/nível + montagem de prato executável. NÃO É receita pronta, playbook copia-e-cola, nem promessa de número de relato alheio. NÃO SONHAR ingrediente, nível, sede ou troféu sem dado; falta = [FALTA]. NÃO TIRAR atrito, nível, clima, dispensa ou capacidade de execução porque a peça ficou curta.
+
+## Servir informação + curiosidade + porta aberta (Walter, 2026-12-19)
+Toda peça/entrega: resposta completa útil agora + curiosidade servida pelo critério + uma única porta específica para a próxima informação importante, gerando esperança/desejo pela próxima decisão real. Retenção e loop sinestésico permitidos: desenhar a percepção vê→ouve/lê→sente→imagina. Nunca reter segurança, fonte, limite, contraindicação ou metade da decisão atual para forçar continuação, nem inventar sensação/prova. Se ela parar na peça, precisa ter saído servida.
+
+
+## Constituição primeiros princípios v2 (aprovada Walter 2026-12-21)
+Gate obrigatório: `~/workspace/custom-skills/primeiros-principios-constituicao/SKILL.md` — 8 princípios, cadeia 1→8, framework é operador com entrada/saída/métrica/corte; sem métrica+corte = biblioteca. Storytelling/produto/valor/retenção-usabilidade/posicionamento/heurísticas vivem dentro dos 8.
+
+## Detail Files
+
+- `references/aplicacao-sistema-walter.md` — conexão com o ranking epistemológico camada a camada, leitura de limpeza inglês por vídeo (2026-12-15, Teste B arquivado) e escada Mapa3/webinar×VSL (2026-12-19). Abrir com `muse.read` antes de aplicar a skill a uma peça do sistema ou citar a leitura por vídeo.
+- `references/extracao-01-abertura-cerebros-consciencia.md` — extração integral 1/4, pontos 1–61: abertura, dois cérebros e consciência. Abrir com `muse.read` antes de citar frase, número ou exemplo exatos desse trecho.
+- `references/extracao-02-chefe-contexto-canal.md` — extração integral 2/4, pontos 62–144: chefe de cozinha, contexto, canal e visão progressiva. Abrir com `muse.read` antes de citar frase, número ou exemplo exatos desse trecho.
+- `references/extracao-03-confianca-inevitaveis-metodo-oferta.md` — extração integral 3/4, pontos 145–193: confiança, inevitáveis, método do médico, comunidade e Grand Slam. Abrir com `muse.read` antes de citar frase, número ou exemplo exatos desse trecho.
+- `references/extracao-04-posicionamento-superficial-lancamento.md` — extração integral 4/4, pontos 194–247: posicionamento, superficial, lançamento, fechamento e divergências. Abrir com `muse.read` antes de citar frase, número ou exemplo exatos desse trecho.
+- `references/extracao-integral.md` — índice da extração integral dos 247 pontos por bloco, com divergências e limites. Abrir com `muse.read` para localizar um tema antes de abrir a parte correspondente.
+
+## Sistema Atenção → Confiança → Venda (Walter, 2026-12-21) — gate de ordem
+Documento: `~/workspace/proactivity/atencao-confianca-venda-21-12/SISTEMA-ATENCAO-CONFIANCA-VENDA.md`. Ordem obrigatória: 1 Atenção (conflito/contraste, micro 01; produto/preço proibidos na superfície) → 2 Confiança (causa/prova/limite, micro 02–05; preço antes de veredito útil proibido) → 3 Venda (micro 06, risco nosso, só com sinal de confiança ou pedido dela). Sem sinal de saída da fase, não avança. Toda peça declara fase, micro primária, entrada, saída esperada, métrica e corte.
+
+## Fatia prática de consciência South (Walter, 2026-12-21)
+Antes de gravar/escrever: declarar Schwartz + Poder Pergunta + micro primária + fase Atenção/Confiança/Venda usando `~/workspace/proactivity/atencao-confianca-venda-21-12/MAPA-FATIA-CONSCIENCIA-SOUTH.md` — palavras/cena naturais dela, pergunta que revela nível, pulo proibido, sinal de saída. Comunicar = tornar comum da perspectiva dela. Fatia dominante South hoje: Schwartz 2, Fase Atenção; pitch só Schwartz 3–4.

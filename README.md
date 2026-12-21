@@ -1,5 +1,7 @@
 # Vault Walter
 
+> **Agente (Grok/qualquer um): branch de trabalho é `master`** — a branch padrão `main` é antiga. Leia `AGENTS.md` e depois `01-Sistemas/MIGRACAO-GROK.md` antes de tudo. Estado atual e pendentes vivem lá; a seção "Estado em 2026-12-11" abaixo é histórica.
+
 Estrutura intuitiva:
 - 00-Inbox: captura rápida, sem organizar
 - 01-Sistemas: frameworks que executam (Cofre de Insights, Modo Compra, Poder da Pergunta)

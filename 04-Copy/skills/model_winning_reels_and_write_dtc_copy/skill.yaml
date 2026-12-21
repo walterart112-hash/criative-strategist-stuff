@@ -1,0 +1,28 @@
+name: model_winning_reels_and_write_dtc_copy
+title: Model Third-Party Winning Reels and Draft DTC Copy
+description: Watch third-party winning Reels scene by scene and draft a version from their invisible structure with exact sampled metrics, persisted verbatim comments counted comment by comment and an unaltered prescribed filter, for Reel modeling only and not for paid campaign planning or launch.
+category: Creation
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-01a25683-be67-720c-b2e1-57ff29b126d3
+  - message:84a11459-2c7a-40c7-b449-27bc77ed2ad6
+  - message:assistant-msg-01a2568a-0d44-7f52-9c35-e1c0ea767637
+  - message:20df9663-8b06-4ea0-a504-a1057af6b397
+  - message:assistant-msg-01a2568a-9236-783e-8b67-ce27149c007e
+  - message:assistant-msg-6bf047c7-c445-30c3-002c-e96fe7aa19b7
+  - message:assistant-msg-01a25601-3a6a-7b99-baf5-75cadc0ecdd2
+  - message:assistant-msg-678d5801-5639-787f-f515-924929657ec8
+  - message:0d8e5bed-c382-47d7-aec1-2c0de1724b90
+  - message:8a21c1af-1b4e-4aec-a1d7-abb4a11a829b
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the window, Conteudo do dia, copy-modeling and comment-research deliveries show comments persisted verbatim with likes and traceable per comment to their source video before counting, repetition coded comment by comment from that persisted list with exact count and denominator, any adapted feeling labeled as inference with verbatim base counts shown, verified versus unverified coverage stated with no result claimed for unverified channels, and no repeat user correction for invented prospect speech, paraphrased or unpersisted comments, uncounted most repeated claims, or unverified-coverage claims, alongside the original watched-skeleton, exact-filter and sampled-numbers criteria.
+    window_days: 21
+  needs_review: false
+  rationale: Reel modeling and its comment samples fail when prospect speech is invented, comments are paraphrased or never persisted, or a most repeated pattern is claimed without a comment by comment count. This skill carries the watched skeleton, exact filter, verbatim persistence and counting gate for those runs. The full research protocol for choosing purchase driving examples lives in low_ticket_audience_research.
+  review_after: 2027-01-06T03:35:00+00:00
+  reviewed_at: 2026-12-16T03:35:00+00:00
+  run_id: sirun_28a78bfc77d642bab1aa7273f1c512cd

@@ -13,3 +13,4 @@ Consulta oficial 2026-12-18. Síntese própria; abrir fonte antes de citar frase
 - Sources of Stupidity — https://fs.blog/sources-of-stupidity/ — fadiga, fixação, emoção, pressa, distração, grupo, ambiente novo, informação falha, modelo errado, ótica>resultado, má posição.
 ## Tradução para Walter
 Posição boa = ativo, distribuição, caixa/opções e tempo para pensar. Modelo sem uso imediato não entra. Decisão consequente vira journal; experimento reversível vira peça no ar aguardando aprovação, métrica e revisão.
+- Lente 5 Leis 2026-12-18: análise em `~/workspace/proactivity/farnam-street-18-12/lente-5-leis-farnam.md`; fontes smart-decisions, decision-by-design, mental-models, start, best-articles, decision-journal.

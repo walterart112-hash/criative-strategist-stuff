@@ -1,0 +1,36 @@
+name: low_ticket_audience_research
+title: Low-Ticket Audience Research
+description: Run emotional audience research for a low-ticket offer from real audience words with a source per phrase, exact comment by comment repetition counts from persisted most liked comments, widening sources to a named stopping rule when evidence is thin, marking gaps and never inventing evidence.
+category: Business
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:38dd689b-77e8-488b-aada-eefb933c4d6d
+  - message:30786f8e-cc15-4aa0-8fa2-099e54a9bcac
+  - message:assistant-msg-bd5b69c4-4caa-e25c-0861-403e6f47d1c9
+  - message:assistant-msg-01a25b28-89ed-7754-9e88-491216af3cee
+  - message:80e33e71-a727-4267-912d-9de6fb9a814c
+  - message:assistant-msg-571ca246-7bdb-944c-3010-61778da5ade3
+  - message:17309222-099e-4d2b-8bfd-4609ed9c794d
+  - message:assistant-msg-678d5801-5639-787f-f515-924929657ec8
+  - message:assistant-msg-c176c034-ee8e-5f17-63e4-95b205b25495
+  - message:0d8e5bed-c382-47d7-aec1-2c0de1724b90
+  - message:8a21c1af-1b4e-4aec-a1d7-abb4a11a829b
+  - message:1aa62a18-a3f8-41ad-93e7-b7979ec07ab7
+  - message:7c7045e1-43b2-47c2-ae44-04a331e2fef1
+  - message:d9fa0b8b-60b1-4cbd-8d88-5bdb11d0919e
+  - message:a9856581-65c9-4db4-b8f9-e99a3cc3812f
+  - message:0101e142-2ac4-4d83-847b-650ae943c777
+  - message:8af631af-3d02-4647-8b28-e28292e4a668
+  - message:0914dc4a-b6de-48f4-ab1e-293cd671b666
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the window, low-ticket audience research deliveries use examples that drive the studied outcome on the networks where the audience concentrates, persist every comment verbatim with likes and source before counting, sample most liked comments first with the loaded and ranked scope stated, report each repeated theme or question with an exact comment by comment count, denominator and independent video count, bring the raw list to choose together, audit out invented pattern subsets by name and size, correct wrong counts in the open, derive product content from what people asked and what the video said that made them ask, and draw no repeat user correction for uncounted most repeated claims, unpersisted comments, wrong examples or an inferred starting point. A failed evaluation widens sources and denominators until a named stopping rule instead of ending the research, purchase verbatim is collected in parallel with draft work, and conclusions stay inside the format and sample actually covered instead of condemning the whole category.
+    window_days: 21
+  needs_review: false
+  rationale: Audience research only supports a narrative when its examples drive the studied outcome, every comment is persisted verbatim with likes and source, repetition is counted comment by comment from most liked comments, and product content follows what people asked and what the video said that made them ask. Without that, approximate counts, unpersisted comments and convenience samples produce conclusions the evidence cannot carry. This skill owns that counting and derivation protocol. Stopping after a failed evaluation and overgeneralising a weak format finding to the whole category are the same scope error, so widening to a stopping rule and keeping conclusions inside the covered format belong in this protocol.
+  review_after: 2027-01-10T06:49:00+00:00
+  reviewed_at: 2026-12-20T06:49:00+00:00
+  run_id: sirun_016c2fa5a71147c4801b03253cdfdc10

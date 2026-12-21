@@ -1,0 +1,36 @@
+name: source_to_skill_coverage
+title: Convert, Extract or Answer From a Source With Coverage Audit
+description: Convert a user document, note set, transcript, book, framework or set of validated examples into a skill, system or extraction, answer point by point from such a source, or apply a named framework, with a full source read, integral first coverage, exact words beside paraphrase, per item enumeration, provenance separation and reconciled counts.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:514c82cc-8703-4777-a12f-7465a03313b6
+  - message:075a95bd-3484-499d-993d-f722e70e4ffe
+  - message:341052ba-58cd-4dce-b736-89eb0cc5f0b7
+  - message:dfca67fe-d53e-40ee-910b-4f353a3adbde
+  - message:83df9755-e084-492c-88d6-d3d1129dd9e2
+  - message:32383126-7e5c-4e99-bcc7-c82996320582
+  - message:73bd611f-ac62-4a8d-97d9-2028e057e530
+  - message:7b06ac54-9bd7-4e94-bbb1-41e3c18e12b6
+  - message:f95d8ce6-fc10-4bd6-8328-d335df077205
+  - message:508b7f51-ecc3-4a35-bcbe-9546e288b8c4
+  - message:4d02021e-ecca-43da-a7e8-92ece14701e6
+  - message:c3f34464-6974-42ac-9994-7bcbf5715330
+  - message:d4f0a10a-a0b5-41e2-a497-fcb017967938
+  - message:c068f7aa-70b2-4b90-a6b0-d41e4d5639bf
+  - message:1b5673c3-ad70-42e9-9e65-231622affb5a
+  - message:34d26462-4a8e-4c17-a316-f1d191ceff0b
+  - message:fa33a304-33dd-4026-80d2-70c2ca9d04bd
+  - message:5844e78a-0eac-4b4d-b7e4-c0f203bbbcef
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the window, every conversion, extraction or point by point answer from a valuable user source is delivered integral first or with an explicitly approved shorter scope, enumerates each item or variation before any common pattern, shows the author exact chosen words beside paraphrase with page or location wherever they can be shown and states any reproduction limit up front, leads with what the source informed instead of what was not informed, gives a substantive return instead of mere agreement, separates source author content from the user prior system and from inference, reconciles source and derived counts and compression, and draws zero repeat user corrections that material was summarized, exact words were hidden, examples or way of thinking were lost, variations were collapsed, or authorship was mixed. Every delivered framework, list or decision is labelled at delivery as source stated, user brought, or own synthesis applying a model, with no synthesis presented as the named authority decision and no user brought source re-taught as new.
+    window_days: 30
+  needs_review: false
+  rationale: A valuable source loses its value when it arrives summarized, when paraphrase stands in for the author exact chosen words, when agreement hides that a derived skill rewrites communication, or when authorship mixes with the user prior system. This skill is the one home for the integral first, point by point, exact words beside paraphrase, provenance and count reconciliation gate, covering conversion, extraction and answering from a source. include_in_prompt stays true so the gate is visible before drafting. Provenance labelling therefore applies when applying a framework as well as when extracting it, because synthesis dressed as a named authority and a user brought source re-taught as new mix authorship in the same way.
+  review_after: 2027-01-19T06:49:00+00:00
+  reviewed_at: 2026-12-20T06:49:00+00:00
+  run_id: sirun_4551a32be8fc4ddea84411e22a860150

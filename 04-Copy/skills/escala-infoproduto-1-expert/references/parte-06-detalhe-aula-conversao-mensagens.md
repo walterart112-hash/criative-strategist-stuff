@@ -1,0 +1,333 @@
+# Parte 06 — detalhe: aula, conversão, carrinho e cadência de mensagens
+
+> Seções integrais 10–18 da parte-06 (transcrição linhas 4101–4897, ~04:02:56–04:50:51), em checklist pt-BR com palavras próprias: estrutura em três momentos e retenção, conversão, janela do carrinho, reaproveitar audiência, gravado × ao vivo, experiência do entrevistador, martelar mensagens, cadência exata sem e-mail e a pergunta sobre psicologia da aula. Preservar números, nomes, ressalvas, dúvidas, contradições e limites ditos; não transformar hipótese, piada ou crença pessoal em fato comprovado; quando os falantes corrigem um número ou admitem não lembrar, as duas versões ficam registradas. Números são relato não verificado.
+
+## 10. Estrutura da aula em três momentos
+
+- [ ] A aula é dividida em três momentos.
+- [ ] É a mesma lógica da VSL, o que é tratado como coincidência.
+- [ ] O primeiro momento é a aula propriamente dita.
+- [ ] Ela dura cerca de uma hora, ou uma hora e quinze.
+- [ ] É uma hora a 1h15 de conteúdo.
+- [ ] O conteúdo é muito prático.
+- [ ] Isso é considerado realmente importante.
+- [ ] É conteúdo mão na massa, de arregaçar as mangas.
+- [ ] A métrica acompanhada na aula é a retenção.
+- [ ] A retenção é a métrica de sucesso de uma boa aula.
+- [ ] Ela é medida a partir do pico de alunos ao vivo.
+- [ ] Exemplo: pico de 1.500 pessoas ao vivo.
+- [ ] Para simplificar, usa-se o exemplo de 1.000 pessoas no pico.
+- [ ] Mede-se do pico até a introdução do pitch.
+- [ ] Ou seja, até começar a apresentar o programa principal.
+- [ ] A pergunta é: que porcentagem caiu nesse intervalo?
+- [ ] Quando começaram os webinars, perdiam de 25% a 30%.
+- [ ] Hoje, eles dominam a aula.
+- [ ] O domínio veio de observar onde as pessoas saíam.
+- [ ] E de ler as perguntas no chat.
+- [ ] Muitas perguntas sobre um tema indicavam tema difícil demais.
+- [ ] Tema difícil demais fazia as pessoas saírem.
+- [ ] Hoje a queda é de 5%.
+- [ ] Com 1.000 no pico, chegam cerca de 950 ao pitch.
+- [ ] Algo como 930, variando.
+- [ ] A faixa fica entre 90% e 95% de retenção até o pitch.
+- [ ] O pitch dura cerca de 15 minutos.
+- [ ] Depois do pitch, há uma sessão de perguntas e respostas de uma hora.
+- [ ] Quem conduz o Q&A é o convidado, não o expert.
+- [ ] Isso dá um descanso ao expert.
+- [ ] E traz um rosto novo para a tela.
+- [ ] Isso é considerado interessante.
+- [ ] A audiência já viu o expert por cerca de 1h30.
+- [ ] Então o convidado entra.
+- [ ] Ele responde às perguntas principais e mais frequentes.
+- [ ] Exemplos de dúvidas recorrentes são listados.
+- [ ] Qual é a diferença entre o front-end e este produto?
+- [ ] E entre o upsell e este produto?
+- [ ] Quem comprou o front-end tem desconto neste produto?
+- [ ] E quanto ao upsell, há desconto?
+- [ ] Também entram as dúvidas mais universais.
+- [ ] “Não tenho tempo.”
+- [ ] “Tenho tal idade.”
+- [ ] “Sou de tal lugar.”
+- [ ] É ali que quebram essas objeções.
+- [ ] “Tem garantia?”
+- [ ] “Posso pagar no cartão?”
+- [ ] Ele esclarece todas as dúvidas.
+- [ ] Gasta uma hora nisso.
+- [ ] Essa hora é considerada muito importante.
+- [ ] Essa é, basicamente, a estrutura completa.
+
+## 11. Conversão do webinar
+
+- [ ] A conversão é medida sobre o pico de alunos.
+- [ ] Não é medida sobre quem restou no pitch.
+- [ ] É sobre o pico.
+- [ ] A conversão fica entre 20% e 25% do pico.
+- [ ] Isso para um ticket de R$ 1.000.
+- [ ] É considerado bastante alto.
+- [ ] Como aproximadamente metade dos alunos entra ao vivo, um pouco menos da metade, a conversão geral fica entre 10% e 12%.
+- [ ] Essa conversão geral é sobre o total de alunos.
+- [ ] O entrevistador reage: é bem bom.
+- [ ] O convidado confirma e segue para a janela de venda.
+
+## 12. Janela do carrinho: da meia-noite às cerca de 26 horas
+
+- [ ] Na aula, dizem que a condição vale só até a meia-noite.
+- [ ] Frequentemente há casos de gente tentando pagar à noite.
+- [ ] O banco estranha a transação e bloqueia ou dificulta.
+- [ ] Por isso, criaram o hábito de deixar aberto até o dia seguinte.
+- [ ] Deixam aberto o dia inteiro seguinte.
+- [ ] Tecnicamente, o carrinho fica aberto por cerca de 26 horas.
+- [ ] Ele abre tarde da noite, por volta das 21h30.
+- [ ] Fecha à meia-noite do dia seguinte.
+- [ ] Fica aberto por aproximadamente 26 horas e meia.
+- [ ] Depois o carrinho fecha.
+- [ ] E é isso, para aquela turma.
+- [ ] Atenção: antes foi dito “carrinho aberto por um dia”.
+- [ ] O detalhamento posterior é o das 26 a 26,5 horas.
+
+## 13. Reaproveitar a audiência em webinars de outros temas
+
+- [ ] Vem então um insight considerado muito bom.
+- [ ] Quem assistiu a essa aula, chamada de aula um, tema um, não precisa ficar abandonado.
+- [ ] Dá para convidar essas pessoas para webinars de outros temas de que gostem.
+- [ ] É o que eles vêm fazendo.
+- [ ] A mesma pessoa já entrou em dois ou três webinars diferentes.
+- [ ] No fim, vende-se a mesma coisa, na primeira formulação.
+- [ ] O entrevistador pondera: pode ser o mesmo produto ou outro.
+- [ ] Na verdade, ele sugere outro produto.
+- [ ] A experiência deles é que as pessoas continuam entrando.
+- [ ] Mas, com o mesmo pitch, elas saem na hora do pitch.
+- [ ] E quase não convertem.
+- [ ] Por isso, um produto diferente é melhor.
+- [ ] Pode ser até o upsell de novo.
+- [ ] Dá para trabalhar com isso.
+- [ ] O convidado registra que entendeu.
+- [ ] O tempo de tela acumulado dessa pessoa é descrito como absurdo.
+- [ ] Com esse tempo de tela, conseguiriam vender o que quisessem para ela.
+- [ ] Isso está funcionando muito bem.
+- [ ] O time de vendas também entra nesse desenho.
+- [ ] O time recupera quem assistiu ao webinar e não comprou.
+- [ ] Também recupera quem está no grupo e não comprou.
+- [ ] Basicamente, é isso.
+
+## 14. Webinar gravado em vez de ao vivo
+
+- [ ] O entrevistador pergunta por que rodam webinars “ao vivo” e não gravados.
+- [ ] A correção vem na hora: eles são pré-gravados.
+- [ ] O webinar atual é pré-gravado.
+- [ ] Quando o convidado diz que “entra” no Q&A, é a gravação dele que roda.
+- [ ] Antes, era ao vivo.
+- [ ] Era ao vivo até pouco tempo atrás.
+- [ ] Por que mudaram?
+- [ ] Dependendo de como se faz, o gravado converte até melhor.
+- [ ] E com muito menos esforço.
+- [ ] O entrevistador concorda: sem dúvida, muito menos esforço.
+- [ ] Quando faziam ao vivo, mesmo sendo uma ascensão que não dependia daquilo para a operação ser lucrativa, ainda havia uma ansiedade.
+- [ ] Contexto de rentabilidade dado nesse momento.
+- [ ] Somando front-end e upsells, costumam fechar o mês com ROI em torno de 3 nessa escala.
+- [ ] Front-end e upsells sozinhos dão ROI em torno de 2 a 2,2.
+- [ ] Com o webinar, sobe para 3.
+- [ ] Front-end e upsells já são bem lucrativos.
+- [ ] Mas o webinar é importante.
+- [ ] Mesmo ao vivo, sem precisar daquilo para lucrar, havia tensão.
+- [ ] Duas mil pessoas apareciam.
+- [ ] A pessoa ficava pensando: “nossa, 2.000 pessoas”.
+- [ ] Alguém podia mandar algo no chat.
+- [ ] A internet podia cair.
+- [ ] O expert podia estar num dia ruim.
+- [ ] Ele começou a rodar gravado quando o expert precisou viajar.
+- [ ] A viagem era de duas semanas.
+- [ ] Ele pensou que perderia duas semanas de ascensão.
+- [ ] Pegou a gravação do webinar ao vivo e rodou como replay.
+- [ ] Converteu tão bem quanto o ao vivo.
+
+## 15. A experiência do entrevistador com webinars ao vivo
+
+- [ ] O entrevistador conta que fez muitos webinars ao vivo.
+- [ ] Era para vender o produto que o convidado comprou dele.
+- [ ] O convidado pergunta se eram ao vivo mesmo, pois não sabia.
+- [ ] Eram ao vivo.
+- [ ] As pessoas não acreditam.
+- [ ] A regra dele: se diz que é ao vivo, é ao vivo.
+- [ ] Se diz que não é, não é.
+- [ ] Exemplo dado: este podcast não é ao vivo.
+- [ ] É gravado.
+- [ ] E editado.
+- [ ] As besteiras que falaram, o público não faz ideia.
+- [ ] Ele brinca com Will, que está atrás das câmeras.
+- [ ] Especialmente o Will.
+- [ ] Nos webinars dele, tudo era ao vivo.
+- [ ] Ele entrava ao vivo e falava um monte de coisas.
+- [ ] Cumprimentava todo mundo e improvisava.
+- [ ] Todo dia alguém dizia que aquilo não era ao vivo de verdade.
+- [ ] Ele respondia que era, e mostrava.
+- [ ] A pessoa insistia que era impossível.
+- [ ] Ele fez isso toda quinta-feira.
+- [ ] Por uns cinco meses, pelo que lembra.
+- [ ] Toda quinta, João entrava.
+- [ ] Ficou claro para ele que a energia que colocava no webinar impactava totalmente a conversão.
+- [ ] Ele não lembra a conversão exata.
+- [ ] Acha que era algo como 10%.
+- [ ] Media contra os inscritos, ou algo assim.
+- [ ] Ou contra o número de pessoas que apareceram.
+- [ ] Não lembra direito, e isso fica registrado como incerteza.
+- [ ] Alguns dias ele estava “pegando fogo” e vendia muito.
+- [ ] Outros dias, não.
+- [ ] Por que ele começou a fazer ao vivo?
+- [ ] Para ler o chat.
+- [ ] Depois baixar o chat com as coisas que disse.
+- [ ] E assim mudar o conteúdo facilmente.
+- [ ] Adicionar mais slides na apresentação seguinte.
+- [ ] E matar as objeções que apareciam.
+- [ ] Isso é algo que Russell Brunson recomenda fazer, segundo ele.
+- [ ] Por isso ele fez assim.
+- [ ] Mas é muito trabalho.
+- [ ] Honestamente, é intenso.
+- [ ] É complicado.
+
+## 16. Frequência das mensagens: martelar é necessário
+
+- [ ] O entrevistador volta ao fluxo de mensagens.
+- [ ] Há mensagens para convidar a pessoa ao webinar.
+- [ ] Há o envio pela API oficial do WhatsApp.
+- [ ] Há um monte de lembretes para levar a pessoa ao webinar.
+- [ ] Depois há as recuperações.
+- [ ] Recuperação para quem ainda não foi ao webinar, para que vá.
+- [ ] Recuperação para quem foi, para que compre.
+- [ ] Pelo que entendeu, essas mensagens são enviadas em frequência bem alta.
+- [ ] “O webinar é hoje”, “faltam tantas horas”, “falta uma hora”.
+- [ ] É martelar, incomodar a pessoa, para levá-la ao webinar.
+- [ ] Esse fluxo de mensagens é considerado importante.
+- [ ] Se fosse uma mensagem só, do tipo “o webinar é hoje”, o desempenho seria pior.
+- [ ] Seria pior do que com esse monte de mensagens.
+- [ ] Ele pede mais detalhes dessas mensagens.
+- [ ] Ou onde o convidado aprendeu isso.
+- [ ] Quer que quem assiste entenda a importância dessa comunicação de lembrete.
+- [ ] Às vezes a gente acha que está incomodando.
+- [ ] Mas é necessário dar esse empurrãozinho na pessoa.
+- [ ] Sempre achamos: “eu disse aquilo e a pessoa entendeu”.
+- [ ] Não, as pessoas não entendem.
+- [ ] Exemplo: Lucas dizia no webinar que um link de cashback chegaria no WhatsApp.
+- [ ] Mesmo assim, a pessoa compra pelo link bem na frente dela.
+- [ ] As pessoas não entendem, é bizarro.
+- [ ] A pessoa pode não estar prestando atenção.
+- [ ] A pessoa funciona como um filtro.
+- [ ] Você manda a mensagem.
+- [ ] Ela precisa ver o que você disse.
+- [ ] Precisa entender.
+- [ ] Só então consegue agir.
+- [ ] Essa parte da comunicação é difícil.
+- [ ] Há muita fricção nela.
+- [ ] Ele pede mais detalhes sobre o volume dessas mensagens.
+- [ ] A hipótese dele é que isso vem do Lançamento Meteórico.
+- [ ] Lá, estão sempre martelando mensagens.
+- [ ] Ele não sabe quem criou isso.
+- [ ] Não sabe se é um curso.
+- [ ] Sabe que ficou famoso no mercado digital.
+- [ ] Quem criou, parabéns, fez algo legal.
+- [ ] Pede então mais sobre a frequência das mensagens.
+- [ ] Depois perguntará sobre a aula em si.
+
+## 17. Cadência exata das mensagens e ausência de e-mail
+
+- [ ] Sobre as mensagens, aprenderam com lançamentos, o padrão.
+- [ ] No dia anterior são duas mensagens.
+- [ ] Uma de boas-vindas.
+- [ ] Outra avisando que é amanhã à noite.
+- [ ] A de boas-vindas sai de manhã.
+- [ ] No dia do webinar, a sequência é maior.
+- [ ] “É hoje”, pela manhã.
+- [ ] “Faltam quatro horas”.
+- [ ] “Falta uma hora”.
+- [ ] “Faltam 15 minutos”.
+- [ ] “Estamos ao vivo agora”.
+- [ ] Depois as mensagens de “onde você está?”.
+- [ ] São uma, duas, três mensagens de “onde você está?”.
+- [ ] O entrevistador se surpreende: três mensagens assim?
+- [ ] Sim, três.
+- [ ] Cada uma com cinco a sete minutos de intervalo.
+- [ ] Isso termina por volta das 20h20.
+- [ ] Por volta das 21h30, o carrinho abre.
+- [ ] No dia seguinte, enviam cerca de sete mensagens de venda.
+- [ ] De manhã, anunciam que prorrogaram o carrinho.
+- [ ] O carrinho deveria ter fechado no dia anterior.
+- [ ] O restante é basicamente depoimentos.
+- [ ] Quebra de objeções.
+- [ ] E encaminhamento para o time de vendas, entre outras coisas.
+- [ ] Tudo pelo WhatsApp?
+- [ ] Tudo no WhatsApp, pelo grupo e também pela API oficial.
+- [ ] Não há e-mail?
+- [ ] Não, nenhuma plataforma de e-mail.
+- [ ] O entrevistador se espanta.
+- [ ] Acha isso maluco.
+- [ ] Pergunta-se se e-mail funciona ou não.
+- [ ] Muita gente diz que não funciona.
+- [ ] A explicação do convidado é o volume enorme da operação.
+- [ ] Só o front-end tem 150.000 alunos.
+- [ ] A taxa de abertura da API oficial é tão alta que as aberturas extras do e-mail não compensariam nesse volume.
+- [ ] Pelo menos, é o que ele acha.
+- [ ] Ele não imagina alguém checando e-mail e não WhatsApp.
+- [ ] Não sabe ao certo.
+- [ ] Ele mesmo não usa e-mail.
+- [ ] O entrevistador também não usa.
+- [ ] Mas as pessoas são realmente malucas, então não dá para saber.
+- [ ] Como é um sistema que só precisa ser montado uma vez, o entrevistador acha que vale testar.
+- [ ] Pode funcionar muito bem.
+- [ ] Fica registrado como sugestão não testada nessa operação.
+
+## 18. Psicologia da aula versus psicologia da VSL
+
+- [ ] O entrevistador muda para a aula em si.
+- [ ] A aula dura de uma hora a 1h15.
+- [ ] Precisa ter conteúdo prático.
+- [ ] Na VSL, ele entende a estrutura já conversada.
+- [ ] Há uma lead.
+- [ ] Depois fala-se de um problema.
+- [ ] Depois, do que fazer para resolver esse problema.
+- [ ] Depois mostra-se o produto que resolve o problema.
+- [ ] Tudo faz sentido.
+- [ ] Nessa aula, porém, ele não enxerga de imediato o sentido da venda.
+- [ ] Não enxerga a parte psicológica.
+- [ ] Ele conta como fazia o webinar dele, aquele que o convidado comprou.
+- [ ] Começava com uma lead.
+- [ ] “Vou te ensinar isso e aquilo.”
+- [ ] “Haverá três formas de fazer tal coisa.”
+- [ ] Depois dizia o que a pessoa precisava fazer.
+- [ ] Por exemplo: rodar testes A/B.
+- [ ] E como fazer isso, passo a passo.
+- [ ] No fim, dizia: “entenderam? É assim que se faz”.
+- [ ] Mas aquilo era só um pouco do que ele podia ensinar.
+- [ ] Havia muito mais que ele poderia ensinar.
+- [ ] Então perguntava se podia fazer uma oferta.
+- [ ] “Vocês me permitem?”
+- [ ] Pedia permissão.
+- [ ] De onde ele tirou isso?
+- [ ] Do livro Perfect Webinar, na primeira lembrança.
+- [ ] Na verdade, Perfect Webinar é a fórmula.
+- [ ] Há o livro Expert Secrets.
+- [ ] Expert Secrets, de Russell Brunson, aparece na tela.
+- [ ] Há também One To Many, livro de Jason Fladlien, também na tela.
+- [ ] Jason Fladlien é descrito como o maior nome de webinars.
+- [ ] Curiosamente, o entrevistador gravou um podcast sobre webinars com Jason Fladlien na VTurb.
+- [ ] Esse podcast aparecerá na tela para o público.
+- [ ] O convidado não sabia disso.
+- [ ] Jason já foi rapper.
+- [ ] O entrevistador também já fez rap.
+- [ ] Têm isso em comum.
+- [ ] Atualmente, Jason está rodando o webinar de Iman Gadzhi.
+- [ ] Jason é descrito como um cara muito legal.
+- [ ] Voltando ao método do entrevistador: a lógica do pitch era entregar o que a pessoa queria.
+- [ ] E dizer: “quer muito mais do que isso? Posso te dar também”.
+- [ ] Então fazia a oferta que o convidado comprou.
+- [ ] Com toda a ancoragem e o empilhamento de valor.
+- [ ] Isso é parecido com o fechamento da VSL deles.
+- [ ] A dúvida permanece.
+- [ ] Nessa aula de uma hora a 1h15, com conteúdo prático, como funciona a persuasão?
+- [ ] Como estruturar um webinar assim para quem assiste de casa?
+- [ ] Parece diferente de uma VSL.
+- [ ] Na VSL não há esse conteúdo prático.
+- [ ] As pessoas podem ficar confusas.
+- [ ] Que dica dar para criar esse conteúdo?
+- [ ] Não o conteúdo em si, mas o webinar, a mensagem de venda.
+- [ ] Para que seja persuasivo.
+- [ ] E destrave o back-end.

@@ -26,3 +26,9 @@ Fôlego R$10-20k antes ofertar; sem dinheiro investe tempo 12-20h. Errar=empatar
 Derick escreve blocos/prova, Diego formato/gancho, Luus retenção/criativo teste. Liga swipe validado: ordem micro preservada, verbatim/causa/números por pesquisa.
 ## Auditoria
 5 blocos? demonstração cada bloco? lead baixa guarda? mecanismo desenhável? prova antes oferta? formato = hábito público? entregável mata objeção? números relato marcados?
+
+## Quebra expectativa + amigo que testou (Walter 19/12/2026)
+Previsível entedia: cada bloco quebra ordem (cena→veredito contrário→nota/critério→razão→limite→próxima porta), mesmo tom 2 blocos=reescrever. Não parecer venda: superfície cena/veredito amigo gostou/odiou com critério/fonte, produto/preço consequência. Nunca teste pessoal/depoimento inventado; amigo-revisor honesto sobre decisão auditada até prova real.
+
+## Hormozi VSSL 5P + webinar (Walter 19/12/2026)
+Skill `webinar-vsl-consciencia`, extração integral references. VSL intro promise/pain/proof/plan+método nomeado 90s-3min, objeções 1-5 think→wrong→right→proof, 2º vídeo mesmos exemplos trocados só CTA muda. Webinar sobe S3→4 interativo, reunião/DFY converte; não trocar reunião por VSL antes prova/pagamento.

@@ -60,6 +60,8 @@
 
 - [GitHub](/opt/hatch/connectors/github/CONNECTOR.md) for searching the stored source bank before building a new area.
 
+- [GitHub amendment](~/workspace/custom-connectors/custom.github/CONNECTOR.md) for proving pushed material on the branch the user will actually open.
+
 - Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
 
 - If nothing here fits, look on the web for a maintained API or MCP server and set it up with [Custom Connectors and MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), or build a custom connector.

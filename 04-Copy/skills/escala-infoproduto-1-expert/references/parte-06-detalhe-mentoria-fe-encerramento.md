@@ -1,0 +1,323 @@
+# Parte 06 — detalhe: mentoria, mensagem de fé e encerramento
+
+> Seções integrais 26–31 da parte-06 (transcrição linhas 4101–4897, ~04:02:56–04:50:51), em checklist pt-BR com palavras próprias: fim das perguntas e Instagram, mentoria (3% da receita), recomendação final, religião como centro da vida, argumento da ressurreição e trilema de C. S. Lewis, encerramento do episódio. Preservar números, nomes, ressalvas, dúvidas, contradições e limites ditos; não transformar hipótese, piada ou crença pessoal em fato comprovado; quando os falantes corrigem um número ou admitem não lembrar, as duas versões ficam registradas. Números são relato não verificado.
+
+## 26. Fim das perguntas e agradecimento
+
+- [ ] O entrevistador diz que, bizarramente, curiosamente, incrivelmente, ficou sem perguntas.
+- [ ] Agradece o tempo do convidado no podcast.
+- [ ] Agradece a generosidade de compartilhar esse conteúdo.
+- [ ] Ele sabe que paga um monte de coisas para o convidado.
+- [ ] Hotel, almoço e outras coisas.
+- [ ] Mas a realidade é que o convidado é a estrela ali.
+- [ ] Sem ele, e sem os convidados em geral, como continuaria inventando coisas da própria cabeça?
+- [ ] Poderia inventar.
+- [ ] Mas seria tudo uma grande besteira.
+- [ ] Agradece muito pelo tempo.
+- [ ] Pergunta qual é o Instagram dele de novo.
+- [ ] É @lucasramos1_.
+- [ ] Não é o melhor nome de usuário.
+- [ ] Ele demorou para criar uma conta.
+- [ ] Quer pegar só “Lucas Ramos” puro.
+- [ ] Se já estiver ocupado, paciência.
+- [ ] Por enquanto, é @lucasramos1_.
+- [ ] Pegar “João Campos” vai ser difícil para o entrevistador.
+- [ ] João Campos é o prefeito do Recife.
+- [ ] É complicado conseguir esse Instagram.
+- [ ] O Instagram do convidado aparecerá na tela.
+- [ ] @lucasramos1_.
+- [ ] O podcast anterior dele foi super bem.
+- [ ] O entrevistador gosta quando o convidado ajuda a educar a audiência da VTurb.
+- [ ] Isso acontece de duas formas.
+- [ ] A parte gratuita, que foi o que fizeram ali.
+- [ ] Foram mais de quatro horas conversando.
+- [ ] E a parte paga.
+- [ ] A parte paga não é com o entrevistador, é com o convidado.
+- [ ] Se ele tiver uma parte paga.
+- [ ] No caso dele, o entrevistador sabe que ele pelo menos tinha mentoria.
+- [ ] Hoje, acha que ainda tem mentorias.
+- [ ] É verdade?
+
+## 27. Mentoria: 3% da receita, feita mais para ajudar
+
+- [ ] Sim, ele ainda tem mentorias.
+- [ ] Como essas mentorias funcionam?
+- [ ] Quem pode se candidatar?
+- [ ] Como se candidatar?
+- [ ] Ele pode fazer um pequeno pitch de si mesmo?
+- [ ] Isso ajudaria o entrevistador a reduzir o churn da audiência da VTurb.
+- [ ] O convidado lembra uma conversa anterior.
+- [ ] O entrevistador tinha perguntado por que ele vende mentorias se já ganha tanto dinheiro.
+- [ ] É verdade que ele vende bem pouco de mentoria.
+- [ ] A receita de mentoria é só 3% da receita do projeto.
+- [ ] Ele faz mais para ajudar.
+- [ ] Pega vários nichos de que gosta.
+- [ ] Pega pessoas boas.
+- [ ] Praticamente todos os experts católicos estão na mentoria dele, segundo ele.
+- [ ] Faz mais para ajudar, de verdade.
+- [ ] Não tem muito um pitch.
+- [ ] Quem quiser pode chamar.
+- [ ] As pessoas têm ótimos resultados.
+- [ ] É bom.
+- [ ] Quem quiser, manda uma DM.
+- [ ] Ele mostra como funciona.
+- [ ] A mentoria é sobre uma parte específica ou sobre tudo o que conversaram?
+- [ ] É sobre tudo.
+- [ ] É o ecossistema inteiro.
+- [ ] Ele pegaria um expert que não sabe necessariamente o que está fazendo?
+- [ ] Ou que sabe um pouco?
+- [ ] E implementaria o sistema para ele?
+- [ ] Como funciona: ele implementa ou ajuda a implementar?
+- [ ] Ele ajuda a implementar.
+- [ ] Há a mentoria em grupo, que funciona muito bem.
+- [ ] E há a consultoria individual, para players maiores.
+- [ ] Há muita gente da Galaxy e da Hotmart.
+- [ ] Possivelmente os maiores estão na consultoria individual.
+- [ ] Eles constroem o funil inteiro.
+- [ ] A estrutura de tráfego.
+- [ ] A escada de produtos.
+- [ ] Constroem os criativos.
+- [ ] A VSL.
+- [ ] O upsell.
+- [ ] As ascensões.
+- [ ] Tudo isso.
+- [ ] O entrevistador acha legal.
+
+## 28. Recomendação final do entrevistador e prova social esperada
+
+- [ ] O Instagram do Lucas está na tela.
+- [ ] Quem quiser aprender com ele, vale a pena olhar.
+- [ ] Dá para aprender tudo o que conversaram sobre VSL e webinars.
+- [ ] Aplicar no próprio negócio.
+- [ ] Ganhar algum dinheiro.
+- [ ] Viver a vida dos sonhos.
+- [ ] Isso é muito legal.
+- [ ] Se não quiser, tudo bem também.
+- [ ] Há o treinamento gratuito que acabaram de fazer.
+- [ ] Há também o outro podcast do Lucas, que aparecerá na tela.
+- [ ] A pessoa pode pensar que não quer entrar.
+- [ ] Mesmo assim, deve usar esse conteúdo.
+- [ ] Fazer o primeiro dinheiro online.
+- [ ] O primeiro milhão, ou o segundo milhão.
+- [ ] Ganhar algum dinheiro, de qualquer forma.
+- [ ] Depois, eventualmente, virar cliente do Lucas.
+- [ ] Ou de outra pessoa.
+- [ ] Mas fazer alguma coisa, dar um jeito.
+- [ ] Senão, não vai conseguir realizar os sonhos.
+- [ ] Se a pessoa não desistir, há duas opções.
+- [ ] Ou ela morre.
+- [ ] Ou consegue o que quer, porque não desistiu.
+- [ ] É mais provável conseguir o que quer do que morrer.
+- [ ] A menos que haja algum caso especial, que ele não conhece.
+- [ ] Agradece de novo ao Lucas pelo tempo.
+- [ ] O Instagram do Lucas aparecerá na tela mais uma vez.
+- [ ] O entrevistador ficou muito feliz com uma notícia.
+- [ ] A de que o pessoal da Galaxy está fazendo consultoria com o Lucas.
+- [ ] Porque, eventualmente, eles virarão clientes dele também.
+- [ ] O convidado concorda.
+- [ ] Se o pessoal da Galaxy começar a virar cliente da VTurb, os iniciantes verão o que estão fazendo.
+- [ ] Vão querer copiar.
+- [ ] Porque pensarão: se alguém tão grande está fazendo isso, eu deveria fazer também.
+- [ ] Isso é uma ótima notícia.
+- [ ] Ele está ainda mais animado.
+- [ ] Coisas boas vêm aí para a VTurb.
+- [ ] O convidado responde: da sua boca para os ouvidos de Deus.
+- [ ] Pede ajuda para pagar as contas.
+- [ ] Para continuar fazendo o que fazem ali.
+- [ ] Inclusive pagar o Will.
+- [ ] O Will já estava enchendo, dizendo que o tempo do podcast acabou.
+- [ ] O entrevistador brinca para ele relaxar.
+- [ ] Diz que está só brincando.
+- [ ] Que ele é um cara legal.
+
+## 29. Mensagem final: religião como centro da vida
+
+- [ ] Para encerrar o podcast, o convidado deixará uma mensagem.
+- [ ] A mensagem é para a audiência da VTurb.
+- [ ] Na vez anterior, ele também deixou uma mensagem.
+- [ ] É o mesmo esquema.
+- [ ] Olhar para a câmera dele.
+- [ ] Dizer algo que ache legal.
+- [ ] Reforçar alguma coisa, se quiser.
+- [ ] Compartilhar um dos valores dele.
+- [ ] Qualquer coisa que ache interessante.
+- [ ] Usar o tempo como quiser.
+- [ ] Ele diz basicamente o que disse no podcast anterior.
+- [ ] O centro da vida dele é a religião.
+- [ ] Não parece, porque ele fala de marketing e quase não menciona religião.
+- [ ] Nem no Instagram dele.
+- [ ] Mas é a grande verdade.
+- [ ] É o que ele busca no trabalho e em tudo na vida.
+- [ ] É o principal valor dele, por assim dizer.
+- [ ] O sentido da vida está muito na moda hoje.
+- [ ] Sentido da vida, propósito, essas coisas.
+- [ ] Isso porque nos afastamos muito de Deus.
+- [ ] Essa é a verdade real, na visão dele.
+- [ ] Houve inúmeros movimentos anticatólicos em geral.
+- [ ] Música, filmes, mídia, escolas e universidades.
+- [ ] Fizeram uma campanha contra isso.
+- [ ] Ao estudar, entende-se que nem tudo é físico.
+- [ ] Nem tudo é material.
+- [ ] Há uma realidade metafísica que governa este mundo.
+- [ ] Não é ele quem diz isso.
+- [ ] Os gregos já sabiam disso, antes mesmo de Cristo.
+- [ ] Percebe-se que não dá para ser ateu, na conclusão dele.
+- [ ] Há realidades imateriais governando as coisas.
+- [ ] Exemplo: um triângulo precisa do teorema de Pitágoras para existir.
+- [ ] O teorema de Pitágoras sempre existiu e nunca deixará de existir.
+- [ ] Na transcrição, a frase seguinte sai como “realidade material”.
+- [ ] Pelo contexto do argumento, trata-se de realidade imaterial; o deslize fica registrado.
+- [ ] Há realidades desse tipo governando este mundo.
+- [ ] A grande realidade criadora de tudo é o próprio Deus.
+- [ ] A maioria das pessoas será agnóstica, na avaliação dele.
+- [ ] Acreditará em algo maior.
+- [ ] Talvez uma energia, uma força, um Deus.
+- [ ] A pergunta é qual Deus é esse.
+- [ ] O convite dele não é como apologista católico.
+- [ ] É como um garoto de 22 anos que descobriu isso também.
+- [ ] Graças a Deus e a alguns ótimos exemplos.
+- [ ] O convite é tentar entender sem preconceito.
+- [ ] Ele tinha um preconceito enorme.
+- [ ] Achava que igreja era para gente meio louca e crédula.
+- [ ] Gente que acreditava em qualquer coisa.
+- [ ] Ou pessoas intelectualmente inferiores.
+- [ ] Que precisavam acreditar em algo maior.
+- [ ] E não acreditavam em ciência, e assim por diante.
+- [ ] Depois ele viu que os maiores cientistas eram católicos.
+- [ ] Ou pelo menos cristãos.
+- [ ] As melhores pessoas que conheceu, com quem passou o tempo mais generoso e gentil, eram católicas.
+- [ ] Talvez a maior referência dele, sem dúvida, na internet, seja Italo Marsili.
+- [ ] Italo Marsili é católico.
+- [ ] Ele é o motivo da conversão do convidado.
+- [ ] A conversão aconteceu durante uma live que Italo fez no dia em que o pai dele faleceu.
+- [ ] Há um comentário nessa live que vale a pena ver.
+- [ ] Alguém diz não saber muito sobre catolicismo.
+- [ ] Não entender nada daquilo.
+- [ ] Mas, depois de assistir à live, vai pesquisar.
+- [ ] Porque aquilo o tocou muito.
+- [ ] Pelo jeito como Italo lidou com a situação.
+- [ ] Pela força que mostrou.
+- [ ] Pela esperança que tinha.
+- [ ] Basicamente, o convite é olhar para isso e aprender mais.
+- [ ] Ele não está dizendo que é melhor que ninguém.
+- [ ] É só um garoto de 22 anos que teve a sorte de ser exposto a isso.
+- [ ] Graças a Deus.
+- [ ] E encontrou a verdade.
+- [ ] Entendendo que há algo superior, anterior a Cristo, resta saber qual religião é a verdadeira.
+- [ ] Temos muita sorte, uma providência talvez, de ter nascido no Brasil.
+- [ ] Um país majoritariamente católico.
+- [ ] Fomos expostos à religião verdadeira desde crianças, na visão dele.
+- [ ] Ela está bem na frente de todos.
+- [ ] Olhando a história do país, ele foi fundado e moldado pela Igreja Católica.
+- [ ] Ele não compra os mitos bobos que espalham sobre a Igreja.
+- [ ] Há uma campanha enorme contra a Igreja.
+- [ ] Basta estudar a própria História.
+- [ ] É fato que Jesus existiu, segundo ele.
+- [ ] Eles já falaram disso uma vez.
+- [ ] Há inúmeros historiadores romanos da época que mostram isso.
+- [ ] Talvez o maior ateu, um estudioso bíblico ateu do século XX, tenha escrito sobre isso.
+- [ ] Ele esqueceu o nome agora.
+- [ ] Acha que é algo como “Bart”.
+- [ ] Esse autor escreveu um livro chamado, em inglês, “Did Jesus Exist?”.
+- [ ] Sobre se Jesus realmente existiu.
+- [ ] O autor é agnóstico.
+- [ ] No livro, diz que as evidências mostram que Jesus realmente existiu como pessoa.
+- [ ] Não que ele seja Deus, claro, pois o autor é agnóstico.
+- [ ] Mas que Jesus realmente existiu.
+
+## 30. Argumento da ressurreição, milagres e trilema de C. S. Lewis
+
+- [ ] Se Jesus existiu, há algumas possibilidades.
+- [ ] Se Jesus existiu e foi crucificado, há relatos disso.
+- [ ] Relatos de Josefo e de vários outros historiadores.
+- [ ] Dizem que ele foi realmente crucificado e sepultado.
+- [ ] E realmente ressuscitou no terceiro dia.
+- [ ] Ou ele saiu por conta própria.
+- [ ] Isso seria muito difícil, coberto de feridas e hematomas.
+- [ ] Ou os soldados romanos o soltaram.
+- [ ] Isso não seria plausível, pois seriam responsabilizados nominalmente.
+- [ ] Ou os apóstolos o tiraram de lá.
+- [ ] Isso seria ainda mais impossível.
+- [ ] Eles estavam cheios de medo e aterrorizados.
+- [ ] Trancados.
+- [ ] Não conseguiriam fazer isso sem os soldados verem.
+- [ ] É muito estranho sabermos que Jesus existiu.
+- [ ] Que morreu.
+- [ ] Que afirmou ser Deus.
+- [ ] E não há corpo, nenhum vestígio, nada.
+- [ ] Nunca foi encontrado.
+- [ ] É algo para pensar.
+- [ ] Somam-se inúmeros milagres conhecidos.
+- [ ] Milagres que existem até hoje.
+- [ ] Milagres eucarísticos.
+- [ ] Aparições marianas.
+- [ ] Somam-se 12 homens muito simples.
+- [ ] Eles construíram e fundaram, por ordem de Cristo, uma religião que venceu o Império Romano.
+- [ ] O grande império da época.
+- [ ] Mesmo com 300 anos de perseguição.
+- [ ] Imaginar uma aposta dessas: quem venceria, o Império ou 12 apóstolos?
+- [ ] Apóstolos que eram completos ninguéns.
+- [ ] Mas tinham a força do Espírito Santo.
+- [ ] Eles venceram e tornaram o Império Romano cristão.
+- [ ] Basicamente todo o Ocidente tem valores cristãos.
+- [ ] Basta comparar valores ocidentais com valores orientais para ver qual é melhor, na visão dele.
+- [ ] O chamado dele é estudar essas coisas.
+- [ ] Aprender mais sobre elas.
+- [ ] Porque é isso que dá sentido à vida.
+- [ ] Tudo passa.
+- [ ] Estão ali falando de dinheiro e negócios.
+- [ ] Mas a verdade é que a felicidade neste mundo é parcial e finita.
+- [ ] É muito triste envelhecer sem fé.
+- [ ] Fé é basicamente confiança em uma pessoa.
+- [ ] A pessoa que venceu a morte: Cristo.
+- [ ] Esse é o chamado dele.
+- [ ] Para fechar essa parte, ele gosta muito do trilema de C. S. Lewis.
+- [ ] C. S. Lewis escreveu As Crônicas de Nárnia.
+- [ ] Era anglicano, um cristão.
+- [ ] O que o converteu foi esse trilema.
+- [ ] Ou Cristo estava fora de si, louco.
+- [ ] Isso é difícil, porque ele disse coisas bonitas.
+- [ ] Amar os inimigos, por exemplo.
+- [ ] Parecia uma pessoa muito sã.
+- [ ] Ou ele era um mentiroso.
+- [ ] Ou ele era o próprio Deus.
+- [ ] Está na moda dizer que gosta de Jesus como grande sábio.
+- [ ] Que ele disse coisas interessantes, mas não era Deus.
+- [ ] “Não sou cristão, mas Jesus era um cara sábio.”
+- [ ] Ele rejeita essa saída.
+- [ ] Se ele mesmo dissesse no podcast que é o caminho, a verdade e a vida, que ninguém vem ao Pai senão por ele, que é a lei de Moisés e assim por diante, o chamariam de louco.
+- [ ] Porque ele não é Deus.
+- [ ] Mas Cristo era, na convicção dele.
+- [ ] Tudo aponta para isso.
+- [ ] Vemos milagres até hoje.
+- [ ] É a maior religião do mundo.
+- [ ] Isso, por si, não é razão para acreditar ou não.
+- [ ] O que resta é o empurrão, o chamado, para estudar.
+- [ ] Olhando as melhores e mais inteligentes pessoas que ele conheceu, dentro e fora desse mercado, a maioria é católica, segundo a experiência dele.
+- [ ] O entrevistador reage positivamente: “muito bom”.
+
+## 31. Encerramento do episódio
+
+- [ ] Esse foi mais um episódio do podcast Scaling Secrets.
+- [ ] Quem gostou, deve deixar um like, se possível.
+- [ ] O Instagram do Lucas aparecerá na tela de novo.
+- [ ] O entrevistador não vai nem perguntar sobre o que ele disse.
+- [ ] Honestamente, o podcast duraria mais três horas.
+- [ ] Mas ele anotou algumas coisas para pesquisar.
+- [ ] Pede que todos se cuidem.
+- [ ] Agradece.
+- [ ] Até a próxima.
+- [ ] Segue um encerramento adicional, em tom de outro episódio ou chamada.
+- [ ] Agradecimento por assistir a mais um episódio de Scaling Secrets.
+- [ ] Quem gostou, não deve esquecer de deixar o like.
+- [ ] E de se inscrever no canal da VTurb.
+- [ ] Assim, futuros episódios chegam ao feed.
+- [ ] Isso significa muito para eles.
+- [ ] Se a pessoa se inscrever, ele promete continuar trazendo os maiores líderes do setor.
+- [ ] Compartilhando insights de alto nível, como os daquele episódio.
+- [ ] Quem procura mais episódios pode ver dois episódios linkados na tela.
+- [ ] São episódios de Scaling Secrets para conferir.
+- [ ] Basta clicar neles e assistir.
+- [ ] Vale a pena.
+- [ ] Um grande abraço.
+- [ ] Até a próxima.

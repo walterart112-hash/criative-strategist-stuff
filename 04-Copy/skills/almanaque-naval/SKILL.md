@@ -5,7 +5,7 @@ description: O Almanaque de Naval Ravikant (Eric Jorgenson, Intrínseca 2022, tr
 
 # Almanaque de Naval — skill
 
-Fonte: PDF Walter `references/O-almanaque-de-Naval-Ravikant_Eric-Jorgenson_EBOOK_v01.pdf` (240p, ~47 mil palavras extraídas). Livro compilado de transcrições/tuítes editados, nem tudo fonte primária, tradução PT — palavra exata é da tradutora. Esta skill é **paráfrase ponto a ponto**, citações curtas só; não substitui o livro. Cobertura: Parte I Riqueza pp.29-122 integral em paráfrase condensada; Parte II Felicidade pp.125-204 idem; bônus leituras pp.205-232 só como ponteiro [ler no original]. Números/cases são relato Naval, não fato verificado.
+Fonte: PDF de Walter (leitura começada em 2026-12-17) `references/O-almanaque-de-Naval-Ravikant_Eric-Jorgenson_EBOOK_v01.pdf` (240p, ~47 mil palavras extraídas). Livro compilado de transcrições/tuítes editados, nem tudo fonte primária, tradução PT — palavra exata é da tradutora. Esta skill é **paráfrase ponto a ponto**, citações curtas só; não substitui o livro. Cobertura: Parte I Riqueza pp.29-122 integral em paráfrase condensada; Parte II Felicidade pp.125-204 idem; bônus leituras pp.205-232 só como ponteiro [ler no original]. Números/cases são relato Naval, não fato verificado.
 
 ## É / NÃO É / NÃO SONHAR / NÃO TIRAR
 - É: filtro de decisão — onde apostar conhecimento específico × responsabilidade × alavancagem, com discernimento e paciência, sem trocar felicidade/saúde por status.
@@ -64,10 +64,10 @@ Fonte: PDF Walter `references/O-almanaque-de-Naval-Ravikant_Eric-Jorgenson_EBOOK
 ## 4. Aplicação Walter — plano único + dispensa (inferência nossa, não Naval)
 Dispensa cheia (Banco, Sistema, Ads/Produto/Funil, Marca, Base, Agenda, GitHub/skills North Scale/Criativos/Social Growth) é **capital de conhecimento**, não riqueza ainda. Naval audita assim:
 - **Conhecimento específico Walter candidato** [confirmar com ele]: ler sistema inteiro e ligar padrão (copy/crença/consciência/comentário verbatim), nomear mecanismo, transformar pesquisa em prato/produto. Parece diversão pra ele (madrugada North Scale) e trabalho pros outros — sinal forte, não prova.
-- **Produtizar você mesmo** = plano único: esse conhecimento vira produto sem custo marginal (mapa celular US$19, copy/vídeo synthetic performer, mídia) — alavancagem código+mídia sem permissão, não mão de obra/capital primeiro.
+- **Produtizar você mesmo** = plano único: esse conhecimento vira produto sem custo marginal (Mapa 3 Portões horta South, US$19 depois de decisão útil; copy/vídeo synthetic performer; mídia) — alavancagem código+mídia sem permissão, não mão de obra/capital primeiro.
 - **Responsabilidade**: nome próprio na promessa/preço/decisão; prato aprovado por Walter, não escondido atrás artefato/IA. Fracasso público orgânico é barato agora — assumir mais.
-- **Discernimento pago**: decisão certa nicho/produto/avatar vale mais que 28 passos executados rápido; direção antes velocidade; 1-2 dias pensar sem reunião/tela nova.
-- **1% apostar tudo**: limpeza inglês é o 1% atual; Tier horta/maquiagem/eye patch/synthetic são lente estrutura, não 4 produtos. Se virar desejo paralelo, corta.
+- **Discernimento pago**: decisão certa nicho/produto/avatar vale mais que muitos passos executados rápido; direção antes velocidade; 1-2 dias pensar sem reunião/tela nova.
+- **1% apostar tudo**: desde 2026-12-18 o foco principal é horta em casa (Mapa 3 Portões South); limpeza é Teste B secundário, sem post/gasto/preço/promessa nova. Tier/maquiagem/synthetic são lente de estrutura, não produtos paralelos. Se virar desejo paralelo, corta.
 - **Um desejo por vez**: paz/liberdade não vem de 6 artefatos perfeitos; desejo grande único = primeira venda/prova, resto aceita/deixa.
 - **Risco ruína**: gasto zero orgânico, não apostar capital que não tem, saúde/sono antes madrugada infinita, alegação só com responsabilidade nome.
 - **Longo prazo**: reputação/comentário verbatim/confiança compõem; jogo status (views, artefato bonito) soma zero, jogo cliente soma positiva (Social Growth mesma direção).
@@ -91,3 +91,11 @@ Dispensa cheia (Banco, Sistema, Ads/Produto/Funil, Marca, Base, Agenda, GitHub/s
 
 ## Eval antes entregar plano/pergunta
 Conhecimento específico demonstrado ou [FALTA]? Alavancagem sem permissão nomeada? Responsabilidade nome Walter? Ruína evitada? Um desejo só? Direção antes velocidade? Status disfarçado de riqueza? Se falhar, refazer pergunta, não encher dispensa.
+
+
+## Constituição primeiros princípios v2 (aprovada Walter 2026-12-21)
+Gate obrigatório: `~/workspace/custom-skills/primeiros-principios-constituicao/SKILL.md` — 8 princípios, cadeia 1→8, framework é operador com entrada/saída/métrica/corte; sem métrica+corte = biblioteca. Storytelling/produto/valor/retenção-usabilidade/posicionamento/heurísticas vivem dentro dos 8.
+
+## Detail Files
+
+- `references/O-almanaque-de-Naval-Ravikant_Eric-Jorgenson_EBOOK_v01.pdf` — o livro inteiro (240p), fonte primária desta paráfrase, incluindo o bônus de leituras (pp.205-232) que a skill só aponta. Abrir com `muse.read` antes de citar frase exata, conferir página ou usar o bônus; a palavra exata em português é da tradutora Paula Diniz.

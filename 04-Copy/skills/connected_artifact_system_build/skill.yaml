@@ -1,0 +1,33 @@
+name: connected_artifact_system_build
+title: Connected Artifact System Build
+description: Build or regroup interconnected artifacts, spaces and routines from the existing source inventory, keeping backend machinery off screen, wiring and proving every feed, and preserving decided ingredients, for use whenever a new area joins a system the user already has.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:5d18146f-533a-4951-a8b0-2b0eb56cd3f8
+  - message:aa8f6834-d519-43ff-9866-a89203edaf9b
+  - message:2fdc2bfa-0f73-41cc-bcdf-905c3f069f4f
+  - message:66c08ea6-43d8-48a4-aa31-5c7c314ec13e
+  - message:11179f65-bb05-4e43-b0cc-05357b18ce37
+  - message:31328fcb-a952-4add-ba5c-9f5ecfb3144b
+  - message:a41697b7-6e8b-49ec-8d59-42b911547564
+  - message:c77d596b-5890-4adc-9f2b-5b47d4ca4ce8
+  - message:52f52fa7-a196-484d-978a-f130837786f9
+  - message:736c1f74-1657-4fee-80c3-17478a567d8a
+  - message:5c2dd496-0992-4d7e-a3f8-9b07e853af10
+  - message:278a7df6-2246-4101-8a85-d82c0e97fc5c
+  - message:392e115f-27b6-4064-b432-bc12d97b8ff8
+  - message:c01ec88b-4931-4a30-bf01-656831684c18
+  - message:c50bbb5c-6ef7-4018-9805-1c26c82fc28a
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the window, artifact and system deliveries arrive with the existing inventory searched before building, backend machinery kept off screen with only a brief source reference shown, exact user names kept and removed labels staying removed, every consumer fed from its named source under the same qualifying trigger with a read back showing real rows, accepted items becoming permanent artifacts with routines, cousins grouped with duplicates deleted and orphans homed, decided ingredients kept at full strength, hypotheses labelled with exact origin, and no repeat user correction for an unfed area, a copied neighbouring tab, backend dumped on screen, a partial reference set, a silent grey control or a demoted decision.
+    window_days: 21
+  needs_review: false
+  rationale: Interconnected artifact builds fail when a new area is designed without the existing inventory, copied from a neighbouring tab, shown with its backend on screen, or delivered built but unfed, and when decided ingredients are demoted or a hypothesis is presented as a choice. This skill is the build gate for inventory, backend and screen separation, feed wiring with read back proof, grouping completeness and preserving decisions. Audience creative provenance stays in the audience audit skill and phone design detail stays in the user design skill. include_in_prompt is true so the gate is visible before any artifact work starts.
+  review_after: 2027-01-07T03:39:00+00:00
+  reviewed_at: 2026-12-17T03:39:00+00:00
+  run_id: sirun_1797489540554

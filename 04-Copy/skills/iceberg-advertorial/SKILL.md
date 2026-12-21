@@ -116,3 +116,6 @@ custo → inversão oferecida → ela conclui → pequena vitória) em
 trocar de objeto entre séries, nunca dentro da peça; pergunta diagnóstica mora
 na intermediária/profunda, conclusão dela na inception — S3 é conclusão dela,
 não ordem nossa.
+
+## Quebra expectativa + amigo que testou (Walter 19/12/2026)
+Previsível entedia: cada bloco quebra ordem (cena→veredito contrário→nota/critério→razão→limite→próxima porta), mesmo tom 2 blocos=reescrever. Não parecer venda: superfície cena/veredito amigo gostou/odiou com critério/fonte, produto/preço consequência. Nunca teste pessoal/depoimento inventado; amigo-revisor honesto sobre decisão auditada até prova real.

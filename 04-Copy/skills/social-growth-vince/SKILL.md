@@ -29,3 +29,8 @@ Views→clique bio/story/ManyChat CTR qualidade CTA desejo→demanda loja/carrin
 The Vince Code marca empresarial Brand Renaissance 13h+, pessoal 11h, Social Growth 12h, jornada receita, IA personalizada, workshop, mentorias 6 meses, área gênios marketplace, garantia especialista plano 12 meses, preço R$3.997/12x401,31 relato. Cases G4 70% receita orgânica, Vince 36M→70M NPS91 relato, Boca Rosa lançamento. Não usar como fato nosso.
 ## Eval
 Público verbatim? atributo/linha/formato mecanismo? hook emoção? funil inteiro? CTA? métrica até cliente/receita? repetição lembrado? lado direito? Sem isso calendário lixo.
+
+## Ordem Walter — servir informação + curiosidade + porta aberta (19/12/2026)
+Toda peça/entrega: resposta completa útil agora + curiosidade servida pelo critério + uma única porta específica para a próxima informação importante. Nunca reter segurança, fonte, limite, contraindicação ou metade da decisão atual para forçar continuação. Se ela parar na peça, precisa ter saído servida; a porta é a próxima decisão real.
+## Correção Walter 19/12 — retenção/loop sinestésico
+Retenção e looping curiosidade permitidos: servir decisão atual completa, abrir próxima informação nomeada gerando esperança/desejo, desenhar percepção vê→ouve/lê→sente→imagina. Nunca reter segurança/fonte/limite nem inventar sensação/prova.

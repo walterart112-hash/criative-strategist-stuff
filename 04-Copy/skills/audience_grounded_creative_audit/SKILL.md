@@ -28,10 +28,13 @@
 
 - Demonstrate a user command working inside the system with questions or a worked result, and do not repeat or paraphrase the command back as the delivery.
 
-
 ## Build only from the sourced bank
 
 - Pull the user's research bank and source files before drafting any hook, script, advertorial, VSL or offer creative.
+
+- Reopen every bank item the piece will cite and state how many of the expected items were actually found, because a remembered count of copies or comments is not evidence until each item can be read again.
+
+- Mark each missing bank item [FALTA] and block every claim that depends on it, including an exact measure, a repeated pattern or a desire said to come from those items.
 
 - List the literal material first, including exact headlines, exact comments, counted repetition patterns, metrics and named authorities with their sources.
 
@@ -39,7 +42,11 @@
 
 - Name both sourced ends before using a relation, and mark a hypothesis with [FALTA] instead of presenting it as what the audience thinks.
 
-- Delete any scene, visitor, internal dialogue, sensation or hook that carries no tag, and do not polish an invented element into a better sounding one.
+- Delete any scene, visitor, internal dialogue, sensation or hook that carries no tag and no named support, and do not polish an unsupported invented element into a better sounding one.
+
+- Invent form only, such as a hook, scene, name, framing or mechanism label, when prior swipe or audience analysis supports it, name that support in the audit, test it, and cut it when it shows no result.
+
+- Never invent evidence, such as a testimonial, proof, number, desire or belief presented as real, and never use a starter gap or a swipe example as permission to present invented evidence as real.
 
 - Keep unsourced repertoire phrases as hypothesis material only, and never use them as verbatim evidence or proof.
 
@@ -61,11 +68,47 @@
 
 - State the gap plainly when an output does not connect to the prior research, and collect the missing evidence instead of filling the gap with a plausible scene.
 
-- Show the prospect only scene, question, choice and test, and keep technique names, source labels and audit reasoning on the internal side.
+- Show the prospect only scene, question, choice and test, and keep technique names and source labels out of the piece itself.
 
-- Run a final line by line pass over the delivery and remove every line that cannot be traced to literal evidence or to a named relation between sourced ends.
+- Run a final line by line pass over the delivery and remove every line that cannot be traced to literal evidence, to a named relation between sourced ends, or to supported invented form labelled as a hypothesis test.
 
-- Present the provenance audit beside the creative when the user asks where each line came from, and otherwise keep it brief and internal.
+- Show the provenance of the centre before asking the user to approve, produce or post the piece, covering the hook, the desire, the cause or mechanism and the promised benefit, each with its verbatim evidence, exact count and denominator, and source, or labelled inference or [FALTA].
+
+- Collect purchase verbatim in parallel while a skeleton is being written, present the skeleton only as a gap map until that verbatim lands, and do not ask for skeleton or centre approval while serving the audience would still be guessing.
+
+- Treat a filled framework slot, a coherent story, a fast turnaround or an immediate use instruction as form only, and never as evidence that the audience holds the desire or cause placed in that slot.
+
+- Treat keyword comment counts as measured interest in the offered file or answer, and do not present them as measured purchase desire or as proof of the desire behind the hook.
+
+- State the counted basis for any improvement chance or probability attached to a variant, or label it an unmeasured guess and keep it out of the recommendation.
+
+- Re-audit the centre before each escalation from copy to video to production to posting, because approval of an option, a direction or an earlier version does not validate evidence that was never shown.
+
+- Stop the escalation and present the piece as an explicit hypothesis test when its centre is inference, instead of presenting it as ready to approve or produce.
+
+- Void the downstream approvals and block production and posting when a later audit finds the centre was invented, and say plainly which part was invented and which sourced parts remain.
+
+## Move references from back to front
+
+- Classify each part of a stored reference before drafting as front literal, front bridge in the prospect language without the method name, reasoning only, or never front.
+
+- Show that classification in the audit as reference, part, level, front form, source, risk and metric, because a reference that never reaches the front form was not used.
+
+- Let a front bridge carry the idea in prospect language without naming the method, jargon or swipe surface it came from.
+
+- Test every hook before delivery for whether it pulls attention, contradicts a live belief, opens a loop or identifies the prospect in a scene, and rewrite a hook that does none of these.
+
+- Reject a report sentence that announces a method, format or score as copy, because naming the format is not a scene, a contradiction, an identity or a loop.
+
+## Serve information and curiosity
+
+- Serve the current decision completely in the piece, including safety, source, limits and the half of the decision the prospect needs now, and never withhold those to force continuation.
+
+- Open one named door to the next important information after serving the current decision, and let retention and a curiosity loop build hope and desire for that next piece.
+
+- Design how the prospect sees, hears or reads, feels and imagines the next information, so curiosity is carried by perception and not by an artificial secret alone.
+
+- Break the expected order before the piece becomes predictable, and write in the voice of a friend reporting what was tested, liked or hated without inventing a test that did not happen.
 
 ## Audit interactive flow on a phone
 
@@ -83,6 +126,36 @@
 
 - Report the phone check, publication state and any missing promise, price or guarantee separately, and do not present a corrected version as approved before the user checks it.
 
+## When the bank cannot support the piece
+
+- Collect more verbatim comments and literal headlines when the bank cannot support the requested creative, and deliver the counted patterns instead of a draft.
+
+- Use the strongest literal headline as the control version before testing any relation based variant.
+
+- Shorten the creative by cutting untagged blocks whole instead of rewriting them into softer claims.
+
+## Fix distribution and the reading rule before posting
+
+- Check that the chosen channels and accounts can actually reach the denominator the reading rule requires, and flag it before posting when a rule such as a count of strong replies across several channels cannot pass on the channels chosen.
+
+- Read the audience size of each chosen account before the test, and treat silence from a near empty account as evidence about distribution, never as a demand verdict.
+
+- Pre-register the reading rule before posting, covering what counts as alive, grey and dead, the measurement window, and what a holiday or other dead period inside that window does to the verdict.
+
+- Turn the dead verdict off and label the result grey with the reason named when the reachable denominator cannot support it, and repeat the test where the audience already is instead of killing the offer on silence.
+
+- Count a channel that could not post as absent, not as zero demand, and keep it out of the denominator.
+
+- Apply the final accounts, channels and reading rule to every scheduled post and measurement job before they run, and re-read those jobs to confirm no old rule still reads a dead verdict the new rule removed.
+
+## Apply the first principles constitution
+
+- Open `~/workspace/custom-skills/primeiros-principios-constituicao/SKILL.md` with `muse.read` before delivering, and run the piece through its 8 principles as one chain from territory to asset, distribution and feedback.
+
+- Treat every framework as an operator of one principle with a named input, output, metric and cut rule, and keep a framework with no metric and no cut rule in the library instead of production.
+
+- Keep storytelling, product, value, retention and information usability, positioning and heuristics inside the 8 principles, as the user approved in constitution v2 on 2026-12-21, instead of building a separate constitution for each family.
+
 ## Available connectors
 
 - Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
@@ -91,8 +164,12 @@
 
 ## Alternatives for better results
 
-- Collect more verbatim comments and literal headlines when the bank cannot support the requested creative, and deliver the counted patterns instead of a draft.
+- Run the audit on a real piece about to post before approving a framework, because a constitution that fixes no real piece is library material.
 
-- Use the strongest literal headline as the control version before testing any relation based variant.
+- Cut a whole untagged block instead of softening it, and collect the missing verbatim before rewriting.
 
-- Shorten the creative by cutting untagged blocks whole instead of rewriting them into softer claims.
+## Detail Files
+
+- `skill.yaml` holds this skill name, description, success criterion and review window. Open it with `muse.read` only to check the description or criterion, because the audit rules are complete in this file.
+
+- `~/workspace/custom-skills/primeiros-principios-constituicao/SKILL.md` holds the approved 8 principle constitution. Open it with `muse.read` before every delivery, as the constitution section above requires.
