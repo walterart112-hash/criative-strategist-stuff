@@ -116,3 +116,7 @@ Nosso cruzamento (registrado 15/12): rotina gera atrito, personalidade = opiniã
 - Modelagem Vturb: nota não migrada integral; não citar além do inventário.
 - Tese "ser bom não faz você ser escolhido" / 7 pontos: aguardando ok Walter.
 - Palavras exatas de livro: paráfrase fiel + página + PDF original ao lado (direitos autorais); escolha de palavras analisada em `workspace/pesquisa-oferta-100m/ESCOLHA-PALAVRAS-HORMOZI-LIVRO-INTEIRO.md`.
+
+
+## Constituição v2 acima do ranking (aprovada Walter 2026-12-21)
+Ranking é ordem de dependência; constituição de 8 princípios (`PRIMEIROS-PRINCIPIOS-CONSTITUICAO.md`) é o gate. Camada sem elo anterior na cadeia 1→8 não produz.

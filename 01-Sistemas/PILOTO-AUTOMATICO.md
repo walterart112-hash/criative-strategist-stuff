@@ -102,3 +102,7 @@ Uma entrega só, conclusão primeiro:
 
 ## Regra de comando do Walter (2026-12-11)
 Comando não se repete. Integra no sistema e demonstra funcionando, com resultado. Parada só nos pedágios promessa/preço/gasto.
+
+
+## Constituição primeiros princípios v2 (aprovada Walter 2026-12-21 05:40 -03)
+8 princípios em `PRIMEIROS-PRINCIPIOS-CONSTITUICAO.md` / skill `primeiros-principios-constituicao`. Gate: elo da cadeia + entrada anterior + métrica + corte antes de produzir; framework sem métrica+corte = biblioteca; nenhuma peça sem distribuição+denominador. Governança e pedágios intactos.
