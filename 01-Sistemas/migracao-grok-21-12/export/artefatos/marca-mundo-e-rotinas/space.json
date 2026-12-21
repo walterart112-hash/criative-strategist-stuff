@@ -1,0 +1,8 @@
+{
+  "description": "Marca universo bastidor fronteira rotinas aprovação",
+  "entry": "client/dist/index.html",
+  "name": "Marca, Mundo e Rotinas",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "marca-mundo-e-rotinas"
+}

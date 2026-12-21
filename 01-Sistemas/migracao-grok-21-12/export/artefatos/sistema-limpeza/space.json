@@ -1,0 +1,8 @@
+{
+  "description": "Sistema limpeza artefatos juntos abas",
+  "entry": "client/dist/index.html",
+  "name": "Admin Sistema Limpeza",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "sistema-limpeza"
+}

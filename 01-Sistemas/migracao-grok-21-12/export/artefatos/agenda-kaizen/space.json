@@ -1,0 +1,8 @@
+{
+  "description": "Agenda iOS processos Walter melhoria contínua 1%",
+  "entry": "client/dist/index.html",
+  "name": "Super Agenda Kaizen",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "agenda-kaizen"
+}

@@ -24,3 +24,6 @@ feed-pulse-00…23 (diário a cada hora) + profile-image (168h). Runtime-managed
 
 ## Regra Natal ligada à medição
 Fecha qua 23/12 noite; 24–27 só tardio; denominador aberto = cinza-por-feriado, repetir 28/12, nunca kill. Kill/distribuição ainda pendente de decisão (ver DECISOES-CONTAS.md) — cron de medição não deve ler silêncio de conta vazia como kill de demanda sem decisão do Walter.
+
+## CORREÇÃO 21/12 ~20:55 BRT (gatekeeper)
+Texto anterior sobre divergência ahead12/behind18 e checksums/cópia bloqueados está OBSOLETO. Estado atual lido em `obsidian-walter/AGENTS.md` + `01-Sistemas/MIGRACAO-GROK.md` (13.741 B): 55 skills em texto integral sincronizadas em `04-Copy/skills/`, pacote em `01-Sistemas/migracao-grok-21-12/`, push em master com verificação remota relatados por outro agente; divergência local antiga resolvida no master atual; branch padrão continua `main` antiga 0464969 (Walter muda em Settings→Branches ou aceita master como porta). Checksums/cópia de texto feitos read-only nesta correção (ver CHECKSUMS-*.txt e PROACTIVITY-PRIORIDADE-MANIFESTO.md); nenhum código de arquivo executado.

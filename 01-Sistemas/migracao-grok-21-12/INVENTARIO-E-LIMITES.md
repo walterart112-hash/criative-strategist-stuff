@@ -1,6 +1,6 @@
 # Inventário e limites
 - Skills locais: 55 SKILL.md, ~11MB (workspace/custom-skills).
-- Repo local obsidian-walter: 1089 arquivos, ~14MB; master ahead12/behind18, arquivos modificados/não rastreados; remoto GitHub walterart112-hash/criative-strategist-stuff incompleto, default main antiga.
+- Repo local obsidian-walter: 1089 arquivos, ~14MB (foto anterior). Em 21/12 à noite o `master` remoto recebeu AGENTS/MIGRACAO completos, 55 skills em texto e o pacote de migração; default ainda `main` antiga (Walter troca em Settings → Branches).
 - Proactivity: ~19MB documentos/peças recentes.
 - Agentes: 13 janelas em workspace/agentes.
 ## Artefatos vivos (dados não são só arquivo)
@@ -10,4 +10,4 @@ Banco 7h, Conteúdo/Tier/Agenda 8h, primos 9h, dispensa 10:30, Mapa3 post/triage
 ## Contas/conectores (não migram)
 FB Dicas Ty/Walter Junio, IG Sharlen/@aelive.co/@wtf.walt, Threads @wtf.walt, GitHub, Drive, Vercel. Login, consentimento profissional FB e cards aprovação precisam reconectar/aprovar.
 ## Não migra por prompt
-Memória viva completa, aprovações pendentes, estado de buscas Banco, DB artefatos, crons, conectores, push GitHub divergente.
+Memória viva completa, aprovações pendentes, estado de buscas Banco, DB artefatos, crons, conectores.

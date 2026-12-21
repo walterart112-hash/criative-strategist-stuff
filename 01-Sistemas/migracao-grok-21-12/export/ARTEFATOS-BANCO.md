@@ -14,3 +14,17 @@ Englobadores nomeados: Super Agenda Kaizen, Sistema Limpeza, Ads/Produto/Funil, 
 
 ## Goals (17) como mapa de processo
 13-window-agent-system-autopilot, 7-point-universe…, agenda-kaizen-de-processos, avatar-3-visual…, banco-outliers…, cleaning-guide…, cnpj-appyon (histórico, Appyon descartado), conte-do-do-dia…, editor-ninja…, florida-home-garden-brief-and-copies (Mapa3), funil-ads-e-nomes…, icloud-notes…, instagram-unfollow…, low-ticket…, poder-da-pergunta…, screen-pack…, shared-icloud… Cada goal: GOAL.md + crons/ + files/ + hidden_files/.
+
+## CORREÇÃO 21/12 — ações de leitura mapeadas, registros ainda [FALTA]
+Extraído do texto de `server/src/actions.ts`/`schema.ts` (nada executado, app.db nunca aberto). Detalhe em `export/artefatos/acoes-e-schema.json` + `space.json`/`DATA-PLAN.md` copiados por artefato (16 arquivos).
+| artefato | ações | leitura | tabelas |
+|---|---:|---|---:|
+| agenda-kaizen | 40 | getState | 10 (processes, steps, items, checks, outlier_runs, voice_notes, ideas, routine_proposals, outlier_videos, plan_checks) |
+| banco-outliers | 34 | getBank, getFeed | 7 (topics, videos, ads, runs, deliveries, references, decisions) |
+| base-walter | 3 | listNotes | 1 (notes) |
+| funil-ads-e-nomes | 56 | getState | 14 |
+| marca-mundo-e-rotinas | 24 | getState | 11 |
+| painel-de-ofertas | 7 | listOffers | 1 (offers) |
+| sistema-limpeza | 17 | getState | 24 |
+| decisao-nicho-limpeza-x-horta | estático | — | 0 |
+Bloqueio exato: o namespace artifact exposto a este subagente só traz `artifact.restore` — sem list_actions/invoke_action, não consigo chamar getBank/getState/listNotes/listOffers. Registros vivos e contagens por tabela seguem [FALTA]; agente pai/main deve invocar essas 8 ações de leitura e salvar JSON em export/artefatos/. Foto parcial fora do DB: `banco-outliers-dispensa-items.json` = lista com 51 itens (19/12, não é estado vivo).

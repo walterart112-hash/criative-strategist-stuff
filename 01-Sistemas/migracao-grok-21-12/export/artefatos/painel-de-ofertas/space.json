@@ -1,0 +1,8 @@
+{
+  "description": "Painel iOS de ofertas validadas e oferta própria de limpeza para decisão rápida.",
+  "entry": "client/dist/index.html",
+  "name": "Painel de Ofertas",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "painel-de-ofertas"
+}

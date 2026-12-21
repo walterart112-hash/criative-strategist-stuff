@@ -1,0 +1,8 @@
+{
+  "description": "Banco vídeos outliers nichos 2x 92h",
+  "entry": "client/dist/index.html",
+  "name": "Banco Outliers",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "banco-outliers"
+}

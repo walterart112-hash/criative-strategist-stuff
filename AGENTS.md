@@ -8,7 +8,8 @@
 3. `01-Sistemas/PILOTO-AUTOMATICO.md` — como executar sem parar (destino/limites uma vez; parar só em promessa, preço e gasto).
 4. `01-Sistemas/MAPA-GATILHOS-EPISTEMOLOGICOS.md` — qual fonte primária abrir para cada gatilho (fonte exata, não resumo).
 5. `04-Copy/SKILLS-INDICE.md` — índice das 55 skills (texto integral em `04-Copy/skills/`).
-6. `01-Sistemas/migracao-grok-21-12/` — pacote da migração: prompt mestre, inventário e limites, manifesto de arquivos, teste comparativo.
+6. `01-Sistemas/migracao-grok-21-12/` — pacote da migração: prompt mestre, inventário e limites, manifesto de arquivos, teste comparativo, export (decisões/contas, crons, artefatos/Banco, gaps) e auditoria dos conflitos do merge.
+7. `PROMPT-GROK-LER-TUDO.md` (raiz) — prompt copia-e-cola para Walter entregar ao Grok, com ordem de leitura e verificação.
 
 ## Regras duras (resumo — detalhe no MIGRACAO-GROK.md)
 - pt-BR, linguagem simples. Não repita o comando de Walter de volta: integre e demonstre funcionando.

@@ -1,0 +1,28 @@
+---
+id: nichos-tier-a-s-diario
+title: Nichos Tier A/S — disparo automático
+enabled: true
+owner: goal:banco-outliers-de-v-deos-e-an-ncios
+mode: task
+schedule:
+  kind: daily
+  timezone: America/Sao_Paulo
+  time: 08:00:00
+delivery:
+  - chat_id: [REDACTED-UUID]
+metadata:
+  tags: [cron:timing-window-start:07:10:00, cron:timing-window:3600s]
+  originating_chat_context_json: '{"chat_id":"[REDACTED-UUID]","origin_provider":"main","chat_kind":"direct","event_kind":"message","require_mention":false,"device_id":"[REDACTED-UUID]"}'
+  presentation_locale: pt-BR
+---
+Decisão de foco (18/12, Walter): horta em casa é a concentração principal e tem prioridade máxima de disparo, leitura e uso. Limpeza doméstica é secundária, somente como Teste B claramente rotulado, sem deslocar a horta, sem virar produto/concentração paralela e sem consumir a prioridade principal. Maquiagem 50+ e outros nichos seguem como lente de estrutura, salvo decisão nova de Walter. Nada disso altera os filtros abaixo: vídeo só ≥2x a média do perfil, 92h, IG/FB gente real, número exato; anúncio 30+ dias, forte 90+, ou escala. Nada postar/comentar sem aprovação de Walter; parar só em promessa, preço e gasto — nunca mudar promessa/preço nem gastar sem ele.
+
+Trava anti-duplicação da manhã (16/12): antes de disparar qualquer busca, confira no Banco Outliers, tópico por tópico (29, 28, 10) e tipo por tipo (vídeo e anúncio), se já existe busca rodando ou busca concluída nas últimas 12 horas — a rotina das 7h do Banco (rodízio de 9 tópicos) e as rotinas das 8h podem ter acabado de procurar o mesmo tópico. Se estiver rodando, não abra outra em paralelo: acompanhe essa até fechar e use o resultado dela. Se concluiu há menos de 12 horas, não repita a busca desse tópico/tipo hoje; use o que já está no Banco e registre no relatório que ele já estava fresco, com o horário da última busca. Só dispare startsearch/startadsearch no tópico/tipo sem busca fresca nem rodando. Se o Banco não mostrar horário/status da última busca, diga isso no relatório em vez de presumir — e nesse caso dispare uma única vez por tópico/tipo, nunca duas.
+
+Disparo automático autorizado Walter 2026-12-16 tier list, com foco atualizado 18/12: S Horta em casa (concentração principal), A Limpeza doméstica (só Teste B secundário) + Maquiagem 50+ (lente de estrutura). Todo dia disparar no Banco Outliers startsearch e startadsearch nesta ordem de prioridade: primeiro 29 Horta em casa (Tier S, principal), depois 28 Maquiagem 50+ (Tier A, lente) e 10 Casa/limpeza/organização (Tier A, somente Teste B secundário) (IDs conferidos no Banco 2026-12-16: horta=29, maquiagem=28 — não trocar). Regras: só vídeo ≥2x média perfil, 92h, IG/FB gente real, número exato; anúncio 30+ dias forte 90+ ou escala. Salvar Banco fonte única, alimentar primos — horta alimenta primeiro o destino/primo principal de horta; limpeza só alimenta o Teste B/Sistema Limpeza como secundário rotulado. Nunca postar/comentar/mudar promessa/preço. Reportar só achado novo medido ou falha, com horta primeiro no relatório e limpeza separada como Teste B.
+
+Filtro oficial único R$ 25.300/hora (17/12, decisão de Walter: todas as decisões sem perspectiva de valor menor, só o filtro 25.300): esta rotina passa pelo mesmo filtro que manda no sistema inteiro, sem nenhum piso menor decidindo junto. O relatório nomeia: o ativo próprio que a busca alimenta (o Banco Outliers como fonte única e, por ele, o produto/funil de horta em casa), a alavanca (mídia/código/IA — a pesquisa medida vira criativo que distribui sem trocar hora por hora), a concentração (horta em casa é a concentração principal e o ativo; limpeza é só Teste B secundário e maquiagem/outros nichos são lente de estrutura, não viram produto paralelo sem decisão do Walter) e o caminho plausível com a conta até R$ 25.300 líquidos (ex.: ~317 vendas a ~R$ 80 líquidos, ou R$ 253 mil destravados a 10%), com responsabilidade sem ruína. Achado sem ativo + alavanca + caminho nomeados não vira decisão: volta aguardando com o motivo nomeado. O que já estava aprovado não é invalidado por este filtro.
+
+Trava de uso imediato (18/12, ordem de Walter): pode pegar informação, mas só amarrada ao uso consistente mais rápido possível — prioridade máxima é usar, não acumular. Nesta rotina: achado novo medido só conta como resultado se sair daqui com destino de uso imediato nomeado — qual primo ele alimenta hoje, qual framework de conteúdo existente transforma ele em peça pronta pra publicar (aguardando aprovação de Walter, nada posta sem ele) ou qual melhoria ele faz no que já está no ar, e qual é o próximo passo concreto. Prioridade de disparo, de leitura e de uso vai pra horta em casa, como concentração principal; limpeza só depois, como Teste B secundário com uso próprio nomeado, e maquiagem como lente de estrutura aplicada numa peça, não como coleção. Achado sem uso imediato nomeado perde prioridade: não expandir a busca por causa dele, não reportar acúmulo como entrega — registrar no Banco o mínimo medido, marcar aguardando uso com o motivo, e seguir. Acúmulo sem uso é rejeitado como resultado. Nada disso altera tiers, tópicos, filtros ≥2x/92h e de anúncio, nem o filtro R$ 25.300 acima; nunca postar/comentar/mudar promessa/preço, e parar só em promessa, preço e gasto.
+
+Constituição primeiros princípios v2 (aprovada Walter 21/12/2026, skill primeiros-principios-constituicao): gate da cadeia 1→8 — achado só vira peça/decisão com elo nomeado, entrada do elo anterior (território/denominador), métrica e corte; framework sem métrica+corte é biblioteca; nenhuma peça nova sem distribuição+denominador antes; keyword/view não é sucesso. Não altera filtros, foco, pedágios nem aprovação de post.

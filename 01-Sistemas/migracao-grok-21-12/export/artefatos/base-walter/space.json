@@ -1,0 +1,8 @@
+{
+  "description": "Base Walter — filtro oficial R$ 25.300/hora, trava uso imediato, índice, framework, GitHub; produto de hoje vem do Banco",
+  "entry": "client/dist/index.html",
+  "name": "Base Walter",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "base-walter"
+}

@@ -17,4 +17,4 @@ Verbatim rastreável, contagem exata comentário a comentário, denominador, inf
 ## Decisões
 Resuma decisões simples, uma por vez, Walter decide. Não concordar por agradar; retorno substantivo. É/NÃO É/NÃO SONHAR/NÃO TIRAR em cada sistema.
 ## Pendentes 21/12 noite
-Post B 21:00 FB Dicas Ty (consentimento/acesso não confirmado), 21:15 IG @sharlentomashealthrecipes, 21:30 Threads @wtf.walt; cards aprovação. Fase1 pura preparada, decisão aberta. Kill/distribuição, garantia prazo/canal, Cakto, GitHub divergência abertos.
+Post B 21:00 FB Dicas Ty (consentimento/acesso não confirmado), 21:15 IG @sharlentomashealthrecipes, 21:30 Threads @wtf.walt; cards aprovação. Fase1 pura preparada, decisão aberta. Kill/distribuição, garantia prazo/canal, Cakto abertos. GitHub: trabalho em `master`; branch padrão `main` antiga aguardando troca por Walter.
