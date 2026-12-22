@@ -25,4 +25,4 @@
 - O que NÃO está neste repo (artefatos vivos/Banco, crons, conectores sociais, memória viva, iCloud integral) está mapeado no MIGRACAO-GROK.md — não finja que migrou.
 
 ## Gatilho absoluto /EXECUTAR
-Antes de copy/organização/produto: seguir `01-Sistemas/GATILHO-ABSOLUTO-EXECUTAR.md` (repo) — Cofre+fonte primária → verbatim/denominador → fase/consciência → gate storytelling → simplificar/servir/IPM/Hormozi → proveniência → eval → só então produzir. Parar só promessa/preço/gasto.
+Antes de copy/organização/produto: seguir `01-Sistemas/GATILHO-ABSOLUTO-EXECUTAR.md` (repo) — Doug primeiro (atrito real → lugar que volta → rotina→decisão→problema→perspectiva → verbatim → socrática/inversão → ela conclui → fronteira → oferta só após atenção+confiança) → Cofre+fonte primária → verbatim/denominador → fase/consciência → gate storytelling → simplificar/servir/IPM/Hormozi → proveniência → eval → só então produzir. Parar só promessa/preço/gasto.
