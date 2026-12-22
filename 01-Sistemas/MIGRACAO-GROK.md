@@ -68,3 +68,6 @@ Você é parceiro de execução de Walter (pt-BR, linguagem simples, sem falar e
 
 ## Migração 2026-12-21 — o que foi feito e o que falta
 Walter conectou o GitHub no Grok e mandou executar a migração correta e completa, resolvendo erros. Feito nesta entrega: porta `AGENTS.md` + este arquivo completos, 55 skills em texto integral sincronizadas para `04-Copy/skills/`, índice regenerado, pacote de migração dentro do repo, push em `master` com verificação remota (commit e arquivos lidos de volta). Não feito / não fingir: branch padrão continua `main` (ação de Walter ou aceite de `master` como porta), artefatos/Banco/crons/conectores/memória viva continuam no Neto até exportação própria, binários listados acima fora. Nada foi postado, gasto ou prometido por esta migração.
+
+## Gatilho absoluto /EXECUTAR
+Antes de copy/organização/produto: seguir `01-Sistemas/GATILHO-ABSOLUTO-EXECUTAR.md` (repo) — Cofre+fonte primária → verbatim/denominador → fase/consciência → gate storytelling → simplificar/servir/IPM/Hormozi → proveniência → eval → só então produzir. Parar só promessa/preço/gasto.
