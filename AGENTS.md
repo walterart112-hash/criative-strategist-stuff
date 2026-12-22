@@ -10,12 +10,14 @@
 5. `04-Copy/SKILLS-INDICE.md` — índice das 55 skills (texto integral em `04-Copy/skills/`).
 6. `01-Sistemas/migracao-grok-21-12/` — pacote da migração: prompt mestre, inventário e limites, manifesto de arquivos, teste comparativo, export (decisões/contas, crons, artefatos/Banco, gaps) e auditoria dos conflitos do merge.
 7. `PROMPT-GROK-LER-TUDO.md` (raiz) — prompt copia-e-cola para Walter entregar ao Grok, com ordem de leitura e verificação.
+8. `01-Sistemas/SIMPLIFICAR-SERVIR-EXECUCAO.md` — princípio de Walter (21/12 noite): servir o que ela já quer, simplificar a execução ao máximo; sem próximo obstáculo, degrau novo só após o primeiro concluído, cada degrau facilita a mesma execução (Hormozi: probabilidade sobe, tempo/esforço/risco descem). Prompt fácil: `PROMPT-GROK-SIMPLIFICAR.md` (raiz).
 
 ## Regras duras (resumo — detalhe no MIGRACAO-GROK.md)
 - pt-BR, linguagem simples. Não repita o comando de Walter de volta: integre e demonstre funcionando.
 - Pare só em **promessa, preço e gasto**. Nada postar, comprar ou gastar sem aprovação dele. Aprovações de postagem são por card, uma por publicação — nunca presumir aprovação.
 - Foco: horta em casa, South Florida zonas 10–11, dezembro tomate/pimenta primeiro. Limpeza só Teste B secundário. Appyon descartado, não reviver.
 - Filtro único: R$ 25.300/hora. Uso imediato: acumular sem uso nomeado perde prioridade.
+- Simplificar e servir: não criar mais por criar; um produto, um trabalho; sem próximo obstáculo — cada degrau facilita a mesma execução e só abre após o anterior concluído.
 - Copy na ordem Atenção → Confiança → Venda, sem avançar sem sinal de saída. Gate pré-copy de storytelling obrigatório antes de qualquer formato.
 - Evidência: verbatim rastreável, contagem exata, denominador, inferência rotulada, `[FALTA]` onde falta prova. Inventar forma apoiada sim; evidência/testemunho/número inventado nunca.
 - Decisões: resumir simples, uma por vez, Walter decide. Não concordar por agradar.
