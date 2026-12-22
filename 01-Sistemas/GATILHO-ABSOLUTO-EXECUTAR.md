@@ -4,6 +4,21 @@ Walter, 2026-12-22 madrugada. Comando ancorado: **`/EXECUTAR`**
 
 Toda vez que Walter disser `/EXECUTAR`, ou pedir copy, organização, produto, oferta, peça ou decisão de execução, esta sequência roda **antes** de produzir qualquer coisa. Sem exceção, sem atalho por memória.
 
+## Primeira sequência — Doug (antes de tudo)
+
+Fonte: copys Doug, Cofre, Modo Compra, Doug Raw/desmonte, `DOUG-CRIATIVOS-ESTRUTURA.md`. Superfície dele não copia; mecanismo sim.
+
+1. **Atrito real do dia** — criativo nasce de atrito/decisão/erro/pergunta repetida, capturado quente e feio no Cofre, transformado depois. Nunca ideia vazia/trend.
+2. **Lugar que volta** — mesma cena-assinatura repetida, só o estado muda; objeto marca estado, não decora.
+3. **Rotina → decisão → problema → perspectiva** — cena da rotina dela, decisão na mão, problema nomeado, perspectiva nova.
+4. **Verbatim devolvido** — palavras dela emolduradas; a acusação vem da boca dela, defesa cai.
+5. **Pergunta socrática + inversão de causa** — pergunta de custo desarma; culpa sai, responsabilidade fica.
+6. **Ela conclui sozinha** — conclusão descoberta, teste-vitória hoje, pergunta viva. Nada empurrado.
+7. **Fronteira = confiança** — demonstrar, não afirmar; sustentar padrão mesmo perdendo venda.
+8. **Oferta só após atenção+confiança** — oferta frequente/rápida só funciona com universo acumulado; conta vazia com oferta = pulo de fase.
+
+Sem atrito real ou sem cena que volta: parar, é escova contra tigre.
+
 ## Sequência obrigatória (nesta ordem)
 
 1. **Abrir Cofre + fonte primária exata do gatilho**
