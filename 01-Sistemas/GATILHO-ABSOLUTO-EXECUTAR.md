@@ -4,6 +4,17 @@ Walter, 2026-12-22 madrugada. Comando ancorado: **`/EXECUTAR`**
 
 Toda vez que Walter disser `/EXECUTAR`, ou pedir copy, organização, produto, oferta, peça ou decisão de execução, esta sequência roda **antes** de produzir qualquer coisa. Sem exceção, sem atalho por memória.
 
+## Critério utilizável/resolver (Walter, 2026-12-23)
+
+Harness+Loop+Graph não é enfeite: é a máquina de resolver. Todo sistema, peça, organização ou material novo só passa se responder, antes de produzir:
+
+1. **Trabalho nomeado:** o que exatamente do Walter isso resolve? (peça, cliente, decisão, entrega — nome concreto, não "organizar melhor")
+2. **Utilizável hoje:** o que ele usa hoje, na mão, sem depender de frente nova, ferramenta nova ou promessa futura?
+3. **Métrica/corte:** como sabemos que resolveu, e qual resultado corta/arquiva sem dó?
+4. **Sem complexidade decorativa:** cada nó/agente/etapa precisa provar melhora mensurável (critério Anthropic); nó que não muda a entrega sai.
+
+Falhou um dos quatro: não entra no núcleo, não vira peça, volta pro Radar/arquivo. Captura não é sistema; sistema é o que resolve trabalho nomeado hoje. O verificador do Loop reprova entrega bonita que não resolve, e o contrato do Harness carrega os quatro campos (trabalho/utilizável/métrica/corte) junto da trava SPEC.
+
 ## Primeira sequência — Doug (antes de tudo)
 
 Fonte: copys Doug, Cofre, Modo Compra, Doug Raw/desmonte, `DOUG-CRIATIVOS-ESTRUTURA.md`. Superfície dele não copia; mecanismo sim.
