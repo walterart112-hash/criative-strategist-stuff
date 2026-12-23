@@ -74,6 +74,10 @@ Guide antes, sensor depois. Computational (determinístico, barato) roda **antes
 
 Reprovou: repara só o defeito preciso e roda de novo; verificador caro não julga erro mecânico. Erro repetido 2x vira item novo do sensor/guide (steering loop registrado no workspace estrategista). Behaviour nenhum sensor interno prova: mercado/denominador é o sensor final.
 
+## Padrões Anthropic — nome do que já roda (2026-12-22 noite)
+
+Fonte: Anthropic, "Building effective agents" (anthropic.com/research/building-effective-agents). Não entra framework novo; entra o critério: **solução mais simples, complexidade só quando provar melhora mensurável** — é a trava da limpeza. Mapa padrão → nosso nó, sem duplicar: prompt chaining com gate = sequência /EXECUTAR com sensor entre nós · routing = gatilho epistemológico escolhe fonte/skill especializada · parallelization sectioning = nós independentes (verbatim × swipe) em paralelo, voting = verificadores por aspecto quando risco high · orchestrator-workers = coordenador quebra e delega só quando subtarefa não é previsível · evaluator-optimizer = nosso Loop (verificador separado, defeito preciso) · agente autônomo = só problema aberto sem caminho fixo, com ground truth a cada passo e parada nomeada. Graph (leopardracer, 22/12) é a mesma fiação nós+arestas+estado compartilhado — roda aqui sem Grok Bot; graph só quando um loop único não basta, senão é complexidade que a Anthropic manda cortar.
+
 ## Regra de parada
 
 Se qualquer passo 1–7 falhar ou estiver `[FALTA]`: parar, nomear o buraco em linguagem simples, corrigir ou medir. Nunca compensar com produção bonita, resumo ou média lembrada.
