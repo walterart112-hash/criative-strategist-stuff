@@ -40,7 +40,7 @@ Cada nó entrega um artefato que o próximo consome. Paralelo só quando entrada
 | **2. Qualificação** | Lista 20 | Ranking: já gasta em anúncio, oferta clara, dor repetida, contato alcançável | Pontos por critério nomeado, sem nota inventada | Sem gasto visível ou sem oferta clara → espera; não vira pitch |
 | **3. Outlier hook** | Empresa qualificada + Banco Outliers/swipe | Hook fonteado: link, views/média/multiplicador ou dias/variação do anúncio, estrutura invisível | ≥2x média (vídeo) ou 90+ dias/escala (anúncio); abaixo = rotulado fraco | Sem fonte medida → hook não nasce; keyword/interesse ≠ compra |
 | **4. Conceitos (3)** | Hook fonteado + contrato | 3 conceitos: personagem, cena que volta, trava/contraste 1s, roteiro curto, CTA | 3/3 com proveniência (referência→parte→forma→risco→métrica) | Produto no bloco 1, sem personagem ou centro inventado → volta ao Loop |
-| **5. Verificador** | Conceitos + contrato | Aceito / defeitos precisos numerados | Defeitos abertos por rodada (meta: cair até 0) | Mesmo defeito 2x sem evidência nova → esgotado: estreitar ou escalar a Walter |
+| **5. Sensor computational → Verificador** | Conceitos + contrato | `computational: X/7` (script workspace-estrategista) e só depois aceito / defeitos precisos numerados | Computational 7/7 antes do inferential; defeitos abertos por rodada (meta: cair até 0) | Computational <7/7 repara defeito mecânico sem chamar verificador; mesmo defeito 2x sem evidência nova → esgotado: estreitar ou escalar a Walter |
 | **6. Pitch** | Conceitos aceitos | Pitch curto performance: problema dela, conceito demonstrado, teste proposto, risco dela = só anúncio | Pitch aprovado por Walter antes de enviar | Percentual/preço/promessa sem Walter → bloqueado no checkpoint |
 | **7. Follow-up** | Pitch enviado (com aprovação) | Registro de envio/resposta por empresa, denominador completo | Respostas / enviados; reuniões / respostas | Sem resposta após cadência combinada → arquiva com motivo; não insistir sem novo ângulo |
 | **8. Call diagnóstico** | Resposta positiva | Diagnóstico: oferta, margem, rastreio, orçamento de anúncio dela, critério de sucesso do teste | Critérios nomeados antes do teste | Sem rastreio ou sem critério de sucesso → não fechar teste cego |
@@ -107,3 +107,6 @@ Dia é ordem de dependência, não garantia de calendário: nó bloqueado nomeia
 Toda entrega deste sistema mostra, curto: contrato, prova de anúncio, hook fonteado com número, conceitos com proveniência, defeitos do Loop e reparos, denominador da rodada (enviados/respostas/calls/testes), etapa do bowtie e próximo nó. Sem isso, não executou — é rascunho.
 
 É: sistema de aquisição performance com verificação. Não é: agência genérica, mensalidade upfront, promessa de retorno, frente nova fora de Mapa 3 + Tie + cliente performance.
+
+
+Workspace estrategista (1 fluxo empresa→conceito→pitch, guide/sensor/verificador/fontes/decisões): `01-Sistemas/workspace-estrategista/README.md`.

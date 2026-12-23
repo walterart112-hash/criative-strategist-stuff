@@ -63,6 +63,15 @@ Fonte: @thedelost, "Harness, Loops and Graphs" (X, 2026-12-09). Não é modelo m
 
 Fonte: @densancar, 8 formas com Claude (X, 2026-12-22), números dele não verificados. Entra **só como lente** sobre o foco vivo (Mapa 3 + portfólio Tie): sistema pronto e instalável vale mais que prompt solto; distribuição decide (conteúdo/ads com retorno visível); oferta de performance é mais fácil de aceitar que mensalidade. **Não** abre frente de app, dropshipping, TikTok Shop, freelance genérico nem venda de código agora — isso seria perder foco. Uso hoje: portfólio Tie demonstra o sistema (processo = produto), Mapa 3 continua a peça que prova demanda.
 
+
+## Sensor computational pré-verificador (Böckeler, 2026-12-22)
+
+Guide antes, sensor depois. Computational (determinístico, barato) roda **antes** do verificador inferential (modelo julgando tensão/significado). Script: `01-Sistemas/workspace-estrategista/sensor_computational.py peca.json` → relatório abre com `computational: X/7`.
+
+7 checagens: 1 campos obrigatórios (personagem/cena/fase/sinal/trava/contraste) · 2 verbatim com fonte/link + denominador numérico · 3 Fase 1 sem preço/produto/método · 4 número com fonte na mesma linha · 5 proveniência completa (referência→parte→forma→risco→métrica) · 6 contrato empresa link anúncio+data+dias+variações · 7 registro da rodada com empresa+resultado, negativa incluída.
+
+Reprovou: repara só o defeito preciso e roda de novo; verificador caro não julga erro mecânico. Erro repetido 2x vira item novo do sensor/guide (steering loop registrado no workspace estrategista). Behaviour nenhum sensor interno prova: mercado/denominador é o sensor final.
+
 ## Regra de parada
 
 Se qualquer passo 1–7 falhar ou estiver `[FALTA]`: parar, nomear o buraco em linguagem simples, corrigir ou medir. Nunca compensar com produção bonita, resumo ou média lembrada.
