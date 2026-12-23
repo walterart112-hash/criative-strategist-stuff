@@ -102,6 +102,8 @@ Antes de conceito, pitch ou qualquer peça: Doug primeiro (atrito real do Cofre 
 
 Dia é ordem de dependência, não garantia de calendário: nó bloqueado nomeia o buraco e para, sem pular etapa.
 
+Lente Loic (22/12, skill alta renda 30 dias + primeiro cliente): a skill já é esta (performance com referências); os 30 dias são o relógio da aquisição até o nó-teste, não um curso antes de vender — prática deliberada = conceitos reais por empresa com feedback do verificador/mercado, não estudo solto. Sem cliente/nó, não dominou.
+
 ## 7. Prova de execução
 
 Toda entrega deste sistema mostra, curto: contrato, prova de anúncio, hook fonteado com número, conceitos com proveniência, defeitos do Loop e reparos, denominador da rodada (enviados/respostas/calls/testes), etapa do bowtie e próximo nó. Sem isso, não executou — é rascunho.
