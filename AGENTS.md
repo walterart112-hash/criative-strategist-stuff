@@ -28,3 +28,5 @@
 
 ## Gatilho absoluto /EXECUTAR
 Antes de copy/organização/produto: seguir `01-Sistemas/GATILHO-ABSOLUTO-EXECUTAR.md` (repo) — Doug primeiro (atrito real → lugar que volta → rotina→decisão→problema→perspectiva → verbatim → socrática/inversão → ela conclui → fronteira → oferta só após atenção+confiança) → Cofre+fonte primária → verbatim/denominador → fase/consciência → gate storytelling → simplificar/servir/IPM/Hormozi → proveniência → eval → só então produzir. Pré-copy roda Harness/Loop/Graph (contrato antes de escrever, defeito preciso repara só o defeito, verificador separado aprova; Deniz só lente sistema/distribuição, sem frente nova). Parar só promessa/preço/gasto. Sensor computational Böckeler+SPEC 8/8 (risco/fora de escopo/critério dado-quando-então; sensor read-only pra quem produz) antes do verificador: `01-Sistemas/workspace-estrategista/` (workspace estrategista, 1 fluxo performance empresa→conceito→pitch).
+
+Limpeza 22/12: núcleo vivo e arquivados em `01-Sistemas/LIMPEZA-SISTEMA.md`; nada apagado.
