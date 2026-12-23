@@ -35,3 +35,5 @@ Checklist 7 dias registrado: 1 portfólio Tie enviado · 2 lista 20 empresas com
 Foco vivo continua: **Mapa 3** (produto próprio, South 10–11) + **portfólio Tie** (porta) + **cliente performance** (caixa sem orçamento). Não abrir app, dropshipping, TikTok Shop, freelance genérico nem venda de código agora. Bowtie fechado é o critério: toda ação nomeia em qual etapa entra e qual métrica com denominador move; ação que não aproxima o nó (compromisso medido) é acúmulo e perde prioridade (trava uso imediato + filtro R$ 25.300/hora).
 
 Parar só em promessa, preço e gasto.
+
+Sistema operacional desta escolha: `SISTEMA-DIGITAL-MARKETING-PERFORMANCE.md` (Harness/Loop/Graph + nós com métrica/corte + registro único + 7 dias).
