@@ -1,14 +1,46 @@
 {
- "personagem":"Sharlen, 42, South Florida 10a",
- "cena_que_volta":"carrinho na loja, pacote de semente na mão",
- "fase":"1 Atenção","sinal_saida":"comentário com cidade/zona + o que ia comprar",
- "trava":"dezembro é começo, então semente é o começo certo",
- "contraste":"semente no lixo x muda viva no carrinho",
- "verbatim":[{"texto":"Winter is our summer for tomatoes","fonte":"comentário Venice 10a, denominador South"}],
- "denominador":"compra guia 0/168 social",
- "texto":"South Florida 10a — December seeds, fresh start?\nWinter is our summer for tomatoes. Fonte: comentário Venice 10a",
- "numeros_permitidos_sem_fonte":["10a"],
- "proveniencia":{"referencia":"verbatim South","parte":"inversão calendário","forma":"pergunta na cena","risco":"silêncio conta vazia","metrica":"comentários fortes South"},
- "empresa":{"nome":"EXEMPLO","link_anuncio":"https://example.com/ad","data_coleta":"2026-12-22","dias_ativo":"635","variacoes":"17"},
- "registro_rodada":{"empresa":"EXEMPLO","resultado":"sem pitch ainda"}
+ "personagem": "Sharlen, 42, South Florida 10a",
+ "cena_que_volta": "carrinho na loja, pacote de semente na mão",
+ "fase": "1 Atenção",
+ "sinal_saida": "comentário com cidade/zona + o que ia comprar",
+ "trava": "dezembro é começo, então semente é o começo certo",
+ "contraste": "semente no lixo x muda viva no carrinho",
+ "verbatim": [
+  {
+   "texto": "Winter is our summer for tomatoes",
+   "fonte": "comentário Venice 10a, denominador South"
+  }
+ ],
+ "denominador": "compra guia 0/168 social",
+ "texto": "South Florida 10a — December seeds, fresh start?\nWinter is our summer for tomatoes. Fonte: comentário Venice 10a",
+ "numeros_permitidos_sem_fonte": [
+  "10a"
+ ],
+ "proveniencia": {
+  "referencia": "verbatim South",
+  "parte": "inversão calendário",
+  "forma": "pergunta na cena",
+  "risco": "silêncio conta vazia",
+  "metrica": "comentários fortes South"
+ },
+ "empresa": {
+  "nome": "EXEMPLO",
+  "link_anuncio": "https://example.com/ad",
+  "data_coleta": "2026-12-22",
+  "dias_ativo": "635",
+  "variacoes": "17"
+ },
+ "registro_rodada": {
+  "empresa": "EXEMPLO",
+  "resultado": "sem pitch ainda"
+ },
+ "spec": {
+  "risco": "med",
+  "fora_de_escopo": [
+   "não promete colheita",
+   "não vende nesta peça",
+   "não abre frente nova"
+  ],
+  "criterio_aceite": "dado South Florida 10a em dezembro, quando ela lê a peça, então responde cidade/zona e o que ia comprar"
+ }
 }

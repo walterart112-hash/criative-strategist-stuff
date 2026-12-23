@@ -66,9 +66,11 @@ Fonte: @densancar, 8 formas com Claude (X, 2026-12-22), números dele não verif
 
 ## Sensor computational pré-verificador (Böckeler, 2026-12-22)
 
-Guide antes, sensor depois. Computational (determinístico, barato) roda **antes** do verificador inferential (modelo julgando tensão/significado). Script: `01-Sistemas/workspace-estrategista/sensor_computational.py peca.json` → relatório abre com `computational: X/7`.
+Guide antes, sensor depois. Computational (determinístico, barato) roda **antes** do verificador inferential (modelo julgando tensão/significado). Script: `01-Sistemas/workspace-estrategista/sensor_computational.py peca.json` → relatório abre com `computational: X/8`.
 
-7 checagens: 1 campos obrigatórios (personagem/cena/fase/sinal/trava/contraste) · 2 verbatim com fonte/link + denominador numérico · 3 Fase 1 sem preço/produto/método · 4 número com fonte na mesma linha · 5 proveniência completa (referência→parte→forma→risco→métrica) · 6 contrato empresa link anúncio+data+dias+variações · 7 registro da rodada com empresa+resultado, negativa incluída.
+8 checagens (7 Böckeler + trava SPEC Pythonando 22/12): 1 campos obrigatórios (personagem/cena/fase/sinal/trava/contraste) · 2 verbatim com fonte/link + denominador numérico · 3 Fase 1 sem preço/produto/método · 4 número com fonte na mesma linha · 5 proveniência completa (referência→parte→forma→risco→métrica) · 6 contrato empresa link anúncio+data+dias+variações · 7 registro da rodada com empresa+resultado, negativa incluída · 8 trava SPEC: risco low/med/high + fora de escopo explícito + critério de aceite testável dado/quando/então.
+
+**Trava SPEC no contrato:** risco high = Walter revisa plano antes de produzir (low/med não afrouxa post/preço/promessa/gasto); fora de escopo mata frente nova disfarçada; verificador julga contra o critério dado/quando/então, não contra gosto. **Sensor/verificador read-only pra quem produz:** quem escreve não edita sensor, template nem critério pra passar; erro no sensor vira steering loop registrado, nunca conserto silencioso no meio da rodada.
 
 Reprovou: repara só o defeito preciso e roda de novo; verificador caro não julga erro mecânico. Erro repetido 2x vira item novo do sensor/guide (steering loop registrado no workspace estrategista). Behaviour nenhum sensor interno prova: mercado/denominador é o sensor final.
 
