@@ -10,7 +10,8 @@
 5. `04-Copy/SKILLS-INDICE.md` — índice das 55 skills (texto integral em `04-Copy/skills/`).
 6. `01-Sistemas/migracao-grok-21-12/` — pacote da migração: prompt mestre, inventário e limites, manifesto de arquivos, teste comparativo, export (decisões/contas, crons, artefatos/Banco, gaps) e auditoria dos conflitos do merge.
 7. `PROMPT-GROK-LER-TUDO.md` (raiz) — prompt copia-e-cola para Walter entregar ao Grok, com ordem de leitura e verificação.
-8. `01-Sistemas/SIMPLIFICAR-SERVIR-EXECUCAO.md` — princípio de Walter (21/12 noite): servir o que ela já quer, simplificar a execução ao máximo; sem próximo obstáculo, degrau novo só após o primeiro concluído, cada degrau facilita a mesma execução (Hormozi: probabilidade sobe, tempo/esforço/risco descem). Prompt fácil: `PROMPT-GROK-SIMPLIFICAR.md` (raiz).
+8. `01-Sistemas/BOWTIE-FECHADO-MAKE-MONEY.md` — bowtie fechado (aquisição→cliente→retenção/expansão→indicação→novo cliente) + escolha make money 22/12: digital marketing performance (tempo todo necessário, orçamento nada, venda/pesquisa estrategista com referências, posta sem aparecer, topa empresas); foco Mapa 3 + Tie + cliente performance, sem frente nova.
+9. `01-Sistemas/SIMPLIFICAR-SERVIR-EXECUCAO.md` — princípio de Walter (21/12 noite): servir o que ela já quer, simplificar a execução ao máximo; sem próximo obstáculo, degrau novo só após o primeiro concluído, cada degrau facilita a mesma execução (Hormozi: probabilidade sobe, tempo/esforço/risco descem). Prompt fácil: `PROMPT-GROK-SIMPLIFICAR.md` (raiz).
 
 ## Regras duras (resumo — detalhe no MIGRACAO-GROK.md)
 - pt-BR, linguagem simples. Não repita o comando de Walter de volta: integre e demonstre funcionando.
