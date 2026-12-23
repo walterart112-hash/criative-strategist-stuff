@@ -89,6 +89,21 @@ Reprovou: repara só o defeito preciso e roda de novo; verificador caro não jul
 
 Fonte: Anthropic, "Building effective agents" (anthropic.com/research/building-effective-agents). Não entra framework novo; entra o critério: **solução mais simples, complexidade só quando provar melhora mensurável** — é a trava da limpeza. Mapa padrão → nosso nó, sem duplicar: prompt chaining com gate = sequência /EXECUTAR com sensor entre nós · routing = gatilho epistemológico escolhe fonte/skill especializada · parallelization sectioning = nós independentes (verbatim × swipe) em paralelo, voting = verificadores por aspecto quando risco high · orchestrator-workers = coordenador quebra e delega só quando subtarefa não é previsível · evaluator-optimizer = nosso Loop (verificador separado, defeito preciso) · agente autônomo = só problema aberto sem caminho fixo, com ground truth a cada passo e parada nomeada. Graph (leopardracer, 22/12) é a mesma fiação nós+arestas+estado compartilhado — roda aqui sem Grok Bot; graph só quando um loop único não basta, senão é complexidade que a Anthropic manda cortar.
 
+## AL4 + RAS — quem lidera, quem decide, como o harness evolui (2026-12-23)
+
+Fonte: PDF de Walter `RSI_Forte_Aprofundado_Dezembro_2026.pdf` (síntese 23/12/2026 de relatórios públicos/declaracões/X). **Números e previsões do PDF não verificados** (aceleração ~1,5–2,2×, 51–75% AL4, gasto ~100×, janelas 2027/2028, probabilidades): entram rotulados como alegação da fonte, nunca como fato, promessa ou base de preço/gasto. O que entra no núcleo é só o modo de trabalho utilizável hoje; RSI forte, swarms em escala, self-editing de pesos e impacto societal ficam no Radar IA Outliers.
+
+**AL4 — IA lidera a execução, Walter supervisiona e decide.** É o nome do nosso piloto automático: Neto/agentes executam nós, pesquisa, peça, organização e verificação sem pedir permissão a cada passo; Walter é o gerente — define objetivo e decide **objetivo, promessa, preço e gasto** (e postagem, por card). Tarefa de "decidir o que fazer" não delega; tarefa de executar com contrato claro delega inteira. Se a IA precisa decidir objetivo/promessa/preço/gasto pra continuar: para e pergunta simples, uma decisão por vez.
+
+**RAS / harness evolution — o harness só melhora com eval.** Melhorar o próprio harness (prompt, memória, ferramenta, workflow, sensor, skill) é permitido e esperado, mas nunca por gosto nem autoaprovação:
+1. **Eval antes e depois:** mudança no harness só entra se um eval nomeado (sensor 8/8, peça-teste, defeitos abertos, denominador de mercado) mostrar melhora mensurável contra a versão anterior. Sem eval, é complexidade decorativa — Radar/arquivo.
+2. **Negative flip / locality:** antes de aceitar, rodar o que já estava certo (peça-exemplo, casos aceitos) e provar que a mudança não quebrou resposta boa. Melhorou um caso e piorou outro = não entrou, ou entra estreitada ao caso.
+3. **Waiting period:** mudança de harness não vira regra permanente no mesmo fôlego em que foi criada; roda em teste/rodada real primeiro e só promove ao núcleo após passar no eval + negative flip. Urgência não pula quarentena de regra.
+4. **Verificador não autoaprova:** quem propõe/edita o harness não aprova a própria mudança; verificador separado (sensor computational + nó verificador) julga contra critério dado/quando/então. Sensor/verificador seguem read-only pra quem produz.
+5. **Steering loop:** erro repetido 2x vira guide/sensor novo por este caminho — nunca conserto silencioso no meio da rodada.
+
+Uso imediato hoje: AL4 nomeia a divisão Walter×Neto que já roda; RAS trava a evolução do `/EXECUTAR`/sensor/skills contra autoaprovação e regressão. Métrica/corte: mudança de harness sem eval+negative flip registrados é revertida/arquivada na limpeza seguinte.
+
 ## Regra de parada
 
 Se qualquer passo 1–7 falhar ou estiver `[FALTA]`: parar, nomear o buraco em linguagem simples, corrigir ou medir. Nunca compensar com produção bonita, resumo ou média lembrada.

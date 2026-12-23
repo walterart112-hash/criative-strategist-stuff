@@ -36,6 +36,8 @@ Leitura diária = núcleo 1–7 acima. Resto 01-Sistemas = referência por gatil
 | Anthropic effective agents | Núcleo 1: critério simplicidade + mapa padrões→nós | Framework/SDK fora; padrão sem uso nomeado não entra |
 | cynth1a11 "vários" | Radar IA (lane X) | Não identificado/duplicado não entra no núcleo; só repetição com uso imediato promove |
 
+| RSI Forte PDF (Walter, 23/12) — AL4 + RAS | Núcleo 1 `/EXECUTAR`: AL4 = IA lidera execução, Walter supervisiona e decide objetivo/promessa/preço/gasto; RAS/harness evolution = harness só melhora com eval antes/depois + negative flip/locality + waiting period, verificador não autoaprova | RSI forte/fechado, swarms em escala, self-editing de pesos, previsões e impacto societal → Radar IA Outliers. Números do PDF (aceleração, % AL4, gasto, janelas 2027/28) não verificados: alegação rotulada, nunca fato/promessa |
+
 Regra de promoção: material novo só entra no núcleo 1–7 se mudar decisão/peça hoje (uso imediato) ou repetir ≥3 independente com uso nomeado. Senão fica no Radar/arquivo — captura não é sistema.
 
 Critério utilizável/resolver (Walter, 2026-12-23): todo sistema/peça rodando Harness+Loop+Graph só passa se (1) resolve trabalho nomeado do Walter, (2) entrega utilizável hoje, (3) tem métrica/corte, (4) sem complexidade decorativa — cada nó prova melhora mensurável ou sai. Instalado como gate zero do `/EXECUTAR` (contrato do Harness carrega trabalho/utilizável/métrica/corte; verificador do Loop reprova bonito-que-não-resolve). Sistema que não resolve trabalho nomeado hoje desce pra referência/arquivo na próxima limpeza, mesmo se for interessante.
