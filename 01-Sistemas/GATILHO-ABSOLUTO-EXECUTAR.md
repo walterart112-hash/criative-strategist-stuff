@@ -49,10 +49,24 @@ Sem atrito real ou sem cena que volta: parar, é escova contra tigre.
    - Parar só em **promessa, preço e gasto** — decisão de Walter.
    - Nada postar/comprar/gastar sem aprovação. Grok escreve, Neto posta com card.
 
+## Pré-copy — Harness / Loop / Graph (delost, 2026-12-22)
+
+Fonte: @thedelost, "Harness, Loops and Graphs" (X, 2026-12-09). Não é modelo mais esperto, é sistema que detecta quando a resposta não está pronta. Aplica **antes** de escrever, dentro da sequência acima — não substitui Doug/Cofre/verbatim.
+
+**Harness — contrato antes do trabalhador.** Antes da primeira linha, contrato pequeno e verificável: personagem claro, cena que volta, dor específica com verbatim+denominador, fase/consciência, trava/contraste, produto tarde (só após atenção+confiança), proibido inventar evidência/depoimento/número, definição de pronto. Permissão fora do prompt: quem escreve não posta, não promete, não precifica — isso é card/decisão de Walter. Estado fora da conversa: contrato, fontes abertas e defeitos abertos ficam no arquivo da peça, não na memória do chat.
+
+**Loop — falha útil, não variação.** Eval não devolve "escreve melhor"; devolve defeitos precisos (ex.: sem personagem, produto no bloco 1, centro sem verbatim) + contrato + rascunho. Repara só o defeito, preserva o que passou. Quem produz não decide sozinho que terminou — verificador separado aprova. Três paradas: **aceito** (evidência+checks presentes), **bloqueado** (falta acesso/informação/autorização — nomear, não inventar), **esgotado** (mesmo defeito 2x sem evidência nova — estreitar tarefa ou escalar, nunca entregar última versão como aprovada). Mede defeitos abertos entre rodadas, não movimento.
+
+**Graph — nós com contrato de informação.** Pré-copy em nós, cada um entrega artefato que o próximo consome: (1) atrito/Cofre → (2) verbatim+denominador → (3) swipe/outlier estrutura invisível → (4) síntese/copy → (5) verificador (proveniência+eval) → aprova ou volta só ao nó defeituoso, preservando o resto válido. Paralelo só quando entradas prontas e saídas não colidem; dependência não é otimização, é especulação. Mais agentes ≠ melhor; separação de responsabilidade sim.
+
+## Lente Deniz — sem abrir frente nova (2026-12-22)
+
+Fonte: @densancar, 8 formas com Claude (X, 2026-12-22), números dele não verificados. Entra **só como lente** sobre o foco vivo (Mapa 3 + portfólio Tie): sistema pronto e instalável vale mais que prompt solto; distribuição decide (conteúdo/ads com retorno visível); oferta de performance é mais fácil de aceitar que mensalidade. **Não** abre frente de app, dropshipping, TikTok Shop, freelance genérico nem venda de código agora — isso seria perder foco. Uso hoje: portfólio Tie demonstra o sistema (processo = produto), Mapa 3 continua a peça que prova demanda.
+
 ## Regra de parada
 
 Se qualquer passo 1–7 falhar ou estiver `[FALTA]`: parar, nomear o buraco em linguagem simples, corrigir ou medir. Nunca compensar com produção bonita, resumo ou média lembrada.
 
 ## Prova de execução
 
-Toda entrega sob `/EXECUTAR` mostra, curto: atrito do Cofre, fonte aberta, verbatim+denominador, fase/consciência, trava/contraste, simplificação IPM, linha de proveniência, eval. Sem isso, não executou.
+Toda entrega sob `/EXECUTAR` mostra, curto: contrato (harness), atrito do Cofre, fonte aberta, verbatim+denominador, fase/consciência, trava/contraste, simplificação IPM, linha de proveniência, defeitos do loop e como foram reparados, nó verificador aprovando. Sem isso, não executou.
